@@ -7,7 +7,7 @@ Every paycheck, overtime and time card calculator on [https://payrollfigures.com
 [![CI](https://github.com/payrollfigures/payroll-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/payrollfigures/payroll-engine/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d9a6c.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-532-1d9a6c.svg)](tests)
-[![Data checked](https://img.shields.io/badge/rates%20checked-2026-12-13-1d9a6c.svg)](docs/DATA-SOURCES.md)
+[![Data checked](https://img.shields.io/badge/rates%20checked-2026--12--13-1d9a6c.svg)](docs/DATA-SOURCES.md)
 
 **[Try the live demo](https://payrollfigures.github.io/payroll-engine/)** · **[Use the calculators on PayrollFigures](https://payrollfigures.com)** · [How we calculate](https://payrollfigures.com/methodology) · [Sources](https://payrollfigures.com/sources) · [Corrections log](https://payrollfigures.com/corrections)
 
