@@ -1,2 +1,6 @@
-# LF everywhere, so data/CHECKSUMS.sha256 matches on every OS.
+# LF for code and docs.
 * text=auto eol=lf
+
+# Data files are stored byte for byte, exactly as payrollfigures.com uses them,
+# so data/CHECKSUMS.sha256 matches on every OS. Never convert their line endings.
+data/** -text
