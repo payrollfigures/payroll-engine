@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Use the calculators
+    url: https://payrollfigures.com
+    about: The free paycheck, overtime and time card calculators built on this engine.
+  - name: Corrections log
+    url: https://payrollfigures.com/corrections
+    about: Every confirmed error and when it was fixed.

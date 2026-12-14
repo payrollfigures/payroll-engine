@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "jurisdiction": "FL",
+    "topic": "Florida wage taxes and minimum wage 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "The Florida Constitution – Art. VII, s. 5 (no tax on the income of natural persons) and Art. X, s. 24 (minimum wage)",
+        "url": "https://www.flsenate.gov/Laws/Constitution",
+        "revision": "Checked Dec 13, 2026: $15.00 on Sept 30, 2026; CPI adjustment calculated each Sept 30 from 2027, taking effect the following Jan 1",
+        "kind": "official"
+      },
+      {
+        "title": "Florida Statutes s. 448.110 – State minimum wage; annual wage adjustment (2026)",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/448.110",
+        "revision": "2026 Florida Statutes: adjusted rate published by Oct 15, effective the following Jan 1",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Wages for Tipped Employees",
+        "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+        "revision": "Last revised Nov 5, 2026: Florida $15.00, maximum tip credit $3.02, cash wage $11.98; annual updates from Jan 1, 2028",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – State Minimum Wage Laws (Florida)",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+        "revision": "Last updated Nov 5, 2026: Florida $15.00",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Fla. Const. Art. X s. 24; s. 448.110 F.S. (2026); US DOL tables (Nov 5, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Florida has no state income tax on wages (Fla. Const. Art. VII, s. 5), so nothing is withheld for state income tax. The minimum wage reached $15.00 on Sept 30, 2026 and stays there for all of 2027: the first CPI adjustment is calculated on Sept 30, 2027 and takes effect on Jan 1, 2028. Tipped employees: the tip credit is fixed at the 2003 FLSA tip credit ($3.02), so the cash wage is $11.98. FloridaCommerce's minimum wage notice could not be loaded from our network on Dec 13, 2026.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 15.0,
+    "minimum_wage_note": "In force from Sept 30, 2026 through Dec 31, 2027. The next rate, adjusted for inflation, takes effect on Jan 1, 2028.",
+    "tipped_cash_wage": 11.98,
+    "max_tip_credit": 3.02,
+    "minimum_wage_change": null,
+    "next_change": "2028-01-01"
+  }
+}

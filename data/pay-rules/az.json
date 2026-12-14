@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "jurisdiction": "AZ",
+    "topic": "Arizona pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Arizona Revised Statutes § 23-351 – Designation of paydays",
+        "url": "https://www.azleg.gov/ars/23/00351.htm",
+        "revision": "Current statute text, read Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Revised Statutes § 23-353 – Payment of wages of discharged employee",
+        "url": "https://www.azleg.gov/ars/23/00353.htm",
+        "revision": "Current statute text, read Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Industrial Commission of Arizona – Substantive Policy: Hours Worked",
+        "url": "https://www.azica.gov/labor-substantive-policy-hours-worked",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "ARS 23-351 and 23-353 (current text); breaks per ICA hours-worked policy",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pay frequency and final pay read in the statute text on azleg.gov. Arizona has no meal or rest break statute for adults; the ICA follows federal hours-worked rules. The ICA page could not be opened directly (bot check), so the breaks entry has not been confirmed against it.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "At least twice a month, on fixed paydays no more than 16 days apart (ARS 23-351). Out-of-state employers with a centralised payroll may pay exempt and supervisory staff monthly. Overtime must be paid within 16 days after the end of the pay period.",
+    "final_pay": "If you are fired, within 7 working days or by the end of the next regular pay period, whichever is sooner. If you quit, by the regular payday for the period in which you left, by mail if you ask (ARS 23-353).",
+    "breaks": "Not required for adults. Arizona has no meal or rest break law and follows federal rules: short breaks an employer chooses to give are paid; bona fide meal periods when you are fully relieved can be unpaid."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "jurisdiction": "NV",
+    "topic": "Nevada wage taxes and minimum wage 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Nevada Labor Commissioner – State of Nevada Minimum Wage 2026 Annual Bulletin",
+        "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20-%202026%20Minimum%20Wage%20Bulletin.pdf",
+        "revision": "Posted June 29, 2026: $12.00 from July 1, 2026, for all employees regardless of health benefits",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Labor Commissioner – State of Nevada Daily Overtime 2026 Annual Bulletin",
+        "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20Annual%20Bulletin%20-%20Daily%20Overtime.pdf",
+        "revision": "Posted June 29, 2026: employees earning less than $18.00 an hour get 1.5× over 8 hours in a 24-hour period",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Labor Commissioner – Rules to be Observed by Employers",
+        "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Rules%20to%20be%20Observed%20by%20Employers%2001.16.2025.pdf",
+        "revision": "Revised Jan 16, 2025: tips may not be credited against the minimum wage",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Department of Taxation – Nevada Tax Notes, Issue 194",
+        "url": "https://tax.nv.gov/wp-content/uploads/2024/05/01-2023-Tax-Notes-Issue-194-compressed.pdf",
+        "revision": "January 2023: “The State of Nevada does not impose an individual or business income tax.”",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Department of Taxation – Modified Business Tax",
+        "url": "https://tax.nv.gov/tax-types/modified-business-tax/",
+        "revision": "Checked Dec 13, 2026: rates effective July 1, 2023 (general business 1.17% of quarterly wages over $50,000)",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Department of Taxation – Modified Business Tax (MBT) FAQs",
+        "url": "https://tax.nv.gov/faqs/modified-business-tax-faqs/",
+        "revision": "Checked Dec 13, 2026: the tax may not be deducted from employees' wages",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Labor Commissioner 2026 minimum wage and daily overtime bulletins (June 29, 2026); NV Taxation MBT pages",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Nevada has no state income tax on wages, so nothing is withheld for state income tax. The Modified Business Tax is an employer tax and may not be deducted from wages. Minimum wage: $12.00 for all employees from July 1, 2026 (the two-tier rate tied to health benefits ended July 1, 2024); it applies from Jan 1, 2027 until the Labor Commissioner's 2027 bulletin, expected around June 2027 for July 1, 2027. Nevada allows no tip credit. Daily overtime threshold (1.5× the minimum wage): $18.00 an hour.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 12.0,
+    "minimum_wage_note": "All employees, regardless of health benefits, from July 1, 2026. The rate from July 1, 2027 will be set in the Labor Commissioner's 2027 bulletin.",
+    "tip_credit_allowed": false,
+    "daily_overtime_rate_below": 18.0,
+    "daily_overtime_after_hours": 8
+  }
+}

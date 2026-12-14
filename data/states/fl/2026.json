@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "jurisdiction": "FL",
+    "topic": "Florida wage taxes and minimum wage 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "The Florida Constitution – Art. VII, s. 5 (no tax on the income of natural persons) and Art. X, s. 24 (minimum wage)",
+        "url": "https://www.flsenate.gov/Laws/Constitution",
+        "revision": "Checked Dec 13, 2026: $10.00 on Sept 30, 2021, rising $1.00 each Sept 30 to $15.00 on Sept 30, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Wages for Tipped Employees",
+        "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+        "revision": "Last revised Nov 5, 2026: Florida maximum tip credit $3.02",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Fla. Const. Art. X s. 24; US DOL tipped minimum wage table (Nov 5, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Florida has no state income tax on wages. Minimum wage in 2026: $14.00 (set on Sept 30, 2025) until Sept 29, 2026, then $15.00 from Sept 30, 2026. Tipped cash wage = minimum wage − $3.02: $10.98, then $11.98.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 14.0,
+    "minimum_wage_note": "Jan 1 – Sept 29, 2026. Rose to $15.00 on Sept 30, 2026.",
+    "tipped_cash_wage": 10.98,
+    "max_tip_credit": 3.02,
+    "minimum_wage_change": { "effective": "2026-09-30", "minimum_wage": 15.0, "tipped_cash_wage": 11.98 },
+    "next_change": "2026-09-30"
+  }
+}

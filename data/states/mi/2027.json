@@ -1,0 +1,427 @@
+{
+  "meta": {
+    "jurisdiction": "MI",
+    "topic": "Michigan income tax withholding and city income taxes 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Michigan Department of Treasury – Form 446, 2026 Michigan Income Tax Withholding Guide",
+        "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
+        "revision": "446 (Rev. 02-26): withholding rate 4.25%, personal exemption $5,900",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan Department of Treasury – Withholding Tax Information by Calendar Year",
+        "url": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information",
+        "revision": "Lists 2020–2026 only (2026: 4.25%, $5,900); no 2027 entry as of 13 Dec 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan Department of Treasury – Withholding tax forms by year (2026 page; no 2027 page published)",
+        "url": "https://www.michigan.gov/taxes/biz-forms/withholding/2026-withholding-tax-forms",
+        "revision": "Checked 13 Dec 2026: /2027-withholding-tax-forms returns 404",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan LEO Wage and Hour – Minimum Wage and Overtime FAQ",
+        "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/frequently-asked-questions/wage-and-hour/minimum-wage-and-overtime-faq",
+        "revision": "Table: Feb 21, 2025 $12.48; Jan 1, 2026 $13.73; Jan 1, 2027 $15.00",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan Department of Treasury – Which cities impose an income tax?",
+        "url": "https://www.michigan.gov/taxes/citytax/what-cities-impose-an-income-tax",
+        "revision": "Undated web page; lists the 24 cities that levy an income tax (no rates). Read 13 Dec 2026.",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan Department of Treasury news – City of Flint tax processing partnership beginning in 2027",
+        "url": "https://www.michigan.gov/treasury/news/2026/10/22/tax-processing-partnership-beginning-in-2027",
+        "revision": "October 22, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Battle Creek: Battle Creek, Michigan Income Tax Ordinance and Uniform Rules and Regulations",
+        "url": "https://www.battlecreekmi.gov/DocumentCenter/View/155/City-Income-Tax-Ordinance-PDF",
+        "revision": "No date printed. Sec. 11: 1% resident / 1/2% nonresident. Sec. 31(3): $750 'for taxable years beginning in 2004 to current'.",
+        "kind": "official"
+      },
+      {
+        "title": "Battle Creek: Instructions 2025 - English (individual return instructions)",
+        "url": "https://www.battlecreekmi.gov/DocumentCenter/View/18524/Instructions-2025---English",
+        "revision": "Tax year 2025: 'Exemptions are $750.00 per person'; rates .01 / .005",
+        "kind": "official"
+      },
+      {
+        "title": "Detroit: Form 5469, 2026 City of Detroit Income Tax Withholding Guide (Michigan Department of Treasury)",
+        "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/City-Withholding/TY2026/5469_ty2026.pdf",
+        "revision": "5469 (Rev. 05-25), tax year 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Detroit: Form 5527, Employee's Withholding Exemption Certificate for the City of Detroit (DW-4)",
+        "url": "https://www.michigan.gov/taxes/citytax/forms/withholding/about5527",
+        "revision": "undated",
+        "kind": "official"
+      },
+      {
+        "title": "East Lansing: 2026 Employer's Withholding Tax Forms and Instructions (2026 Employer Withholding Packet)",
+        "url": "https://www.cityofeastlansing.com/DocumentCenter/View/16965/2026-Employer-Withholding-Packet-PDF",
+        "revision": "Calendar year 2026. Gives the rates; gives no exemption dollar amount.",
+        "kind": "official"
+      },
+      {
+        "title": "East Lansing: East Lansing, Michigan Withholding Tax Guide",
+        "url": "https://www.cityofeastlansing.com/DocumentCenter/View/7708/Withholding-Guide-East-Lansing-10292018",
+        "revision": "Undated (filename 10/29/2018): 'THE PERSONAL EXEMPTION RATE ... IS $600 PER EXEMPTION'",
+        "kind": "official"
+      },
+      {
+        "title": "Flint: 2025 City of Flint Employer's Withholding Tax Forms and Instructions",
+        "url": "https://cityofflint.com/wp-content/uploads/2025/01/2025-City-of-Flint-Employers-Withholding-Forms-and-Instruction-Booklet.pdf",
+        "revision": "Calendar year 2025. Gives rates and rules; gives no exemption amount.",
+        "kind": "official"
+      },
+      {
+        "title": "Flint: 2025 F-1040 Individual Return booklet",
+        "url": "https://www.cityofflint.com/wp-content/uploads/2026/01/2025-F-1040-Complete-Booklet.pdf",
+        "revision": "Tax year 2025: 'multiply this number by $600'; 1% / 0.5%",
+        "kind": "official"
+      },
+      {
+        "title": "Grand Rapids: Income Tax Guide for Withholders",
+        "url": "https://www.grandrapidsmi.gov/departments/fiscal-services/income-tax/employers-and-withholders/income-tax-guide-for-withholders/",
+        "revision": "Undated (c) 2026. Rate table 'July 1, 2010 to present': residents 1.5%, nonresidents 0.75%.",
+        "kind": "official"
+      },
+      {
+        "title": "Grand Rapids: City of Grand Rapids Withholding Tax Tables effective July 1, 2010",
+        "url": "https://www.grandrapidsmi.gov/media/rjtig3c0/13264_withholding-tax-tables-effective-07-01-10.pdf",
+        "revision": "Effective 07-01-2010: rates 1.5% / 0.75%; exemption $600",
+        "kind": "official"
+      },
+      {
+        "title": "Grayling: 2025 City of Grayling Individual Income Tax Instructions, Form GR-1040",
+        "url": "https://www.cityofgrayling.org/formsandpermits",
+        "revision": "Tax year 2025: 'Resident: 1% / Nonresident: 0.5% / Exemption value: $3000'. Opens in an embedded viewer with no stable direct URL.",
+        "kind": "official"
+      },
+      {
+        "title": "Grayling: GR W-4 Employee's Withholding Certificate For City of Grayling Income Tax",
+        "url": "https://www.cityofgrayling.org/formsandpermits",
+        "revision": "Undated: 'Regular $3000 exemption', additional $3,000 for 65 or over, etc.",
+        "kind": "official"
+      },
+      {
+        "title": "Hamtramck: 2025 Hamtramck Individual Income Tax Forms and Instructions (H-1040)",
+        "url": "https://hamtramckcity.gov/wp-content/uploads/2026/01/H-1040-Individual-Tax-Booklet-with-1040-Tax-Form-and-Instructions-2025-Copy.pdf",
+        "revision": "Tax year 2025: 'TAX RATES Resident: 1% Nonresident: 0.5% Exemption value: $600'",
+        "kind": "official"
+      },
+      {
+        "title": "Hamtramck: HW-4 Employee's Withholding Certificate for City of Hamtramck Income Tax",
+        "url": "https://hamtramckcity.gov/wp-content/uploads/2024/06/HW4-Employee-Withholding-Certificate-1.pdf",
+        "revision": "Undated scan: 'Regular $600 personal exemption'",
+        "kind": "official"
+      },
+      {
+        "title": "Highland Park: City Income Tax page (City of Highland Park)",
+        "url": "https://www.highlandparkmi.gov/incometax/",
+        "revision": "Undated (c) 2026: residents and businesses 2.0%; nonresidents working in the city 1.0%",
+        "kind": "official"
+      },
+      {
+        "title": "Highland Park: 2025 Highland Park Individual Income Tax Forms and Instructions (HP-1040)",
+        "url": "https://highlandparkmi.gov/media/v1vavnzl/hp-1040-individual-tax-booklet.pdf",
+        "revision": "Tax year 2025: 'TAX RATES Resident: 2% Nonresident: 1% Exemption value: $600'",
+        "kind": "official"
+      },
+      {
+        "title": "Hudson: Income Tax Office general information (City of Hudson)",
+        "url": "https://www.ci.hudson.mi.us/_files/ugd/6c24f6_9dee134a5bb24cecbee1a773aaf17560.pdf",
+        "revision": "Created January 14, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Hudson: Questions & Answers (City of Hudson)",
+        "url": "https://www.ci.hudson.mi.us/_files/ugd/6c24f6_ba260ac308f94038802a47c94a6423e2.pdf",
+        "revision": "Undated: 'When completing the HU-W4 ... it is a straight 1% for residents, 1/2% for non-residents. Your exemptions are calculated when you file your City tax re",
+        "kind": "official"
+      },
+      {
+        "title": "Ionia: City Income Tax page (City of Ionia)",
+        "url": "https://cityofionia.org/229/City-Income-Tax",
+        "revision": "Undated: 1% residents; 1/2% nonresidents; '$700 is allowed for each exemption.'",
+        "kind": "official"
+      },
+      {
+        "title": "Ionia: 2026 City of Ionia Employer's Withholding Tax Forms and Instructions",
+        "url": "https://cityofionia.org/DocumentCenter/View/2311/Employer-Withholding-Tax-Forms-and-Instructions-2026-PDF",
+        "revision": "Tax year 2026; no exemption amount stated",
+        "kind": "official"
+      },
+      {
+        "title": "Jackson: Income Tax Division page (City of Jackson)",
+        "url": "https://www.cityofjackson.org/224/Income-Tax-Division",
+        "revision": "Undated: residents 1%; nonresidents working in the city 0.5%",
+        "kind": "official"
+      },
+      {
+        "title": "Jackson: JW-4 Employee's Withholding Certificate for City of Jackson Income Tax",
+        "url": "https://www.cityofjackson.org/DocumentCenter/View/14216",
+        "revision": "Undated: 'Regular $600 exemption'",
+        "kind": "official"
+      },
+      {
+        "title": "Lapeer: Lapeer Michigan Withholding Tax Guide (City of Lapeer Income Tax Department)",
+        "url": "https://cms4files.revize.com/lapeermi/Forms-IT/withholding%20tax%20guide1.pdf",
+        "revision": "Undated (PDF created January 25, 2016): 1.0% / .5%; 'Each exemption is valued at $600.00 per year.'",
+        "kind": "official"
+      },
+      {
+        "title": "Lapeer: City of Lapeer Chapter 23 Income Tax Ordinance (Act 284 with regulations)",
+        "url": "https://cms4files.revize.com/lapeermi/Forms%20-%20Income%20Tax/Michigan%20PA%20284%20of%201964%20with%20regulations%2011-29-18.pdf",
+        "revision": "11-29-18: $600 per exemption",
+        "kind": "official"
+      },
+      {
+        "title": "Muskegon: 2025 Muskegon Individual Income Tax Return Forms and Instructions, Form CF-M1040",
+        "url": "https://muskegon-mi.gov/cresources/2025-CF-M1040-Form-and-Instructions-PROOF-3.pdf-final.pdf",
+        "revision": "Tax year 2025: 1% / .5%; exemption value $600",
+        "kind": "official"
+      },
+      {
+        "title": "Muskegon: 2026 Declaration of Estimated Income Tax M-1040ES",
+        "url": "https://muskegon-mi.gov/cresources/Income-Tax-Payment-Voucher-2026-PROOF-2.pdffinal.pdf",
+        "revision": "Tax year 2026: $600 per exemption; 1/2% nonresident, 1% others",
+        "kind": "official"
+      },
+      {
+        "title": "Pontiac: City of Pontiac Income Tax 2025 resident return instructions (1040R; City of Pontiac revize CMS)",
+        "url": "https://cms3.revize.com/revize/pontiacminew/1040r-2025-instructions.pdf",
+        "revision": "Tax year 2025 (PDF modified December 10, 2025). 'Each exemption is $600.00.' Tax: 'resident rate of 1% (0.01) or the non-resident rate of one-half percent (0.00",
+        "kind": "official"
+      },
+      {
+        "title": "Port Huron: City of Port Huron Income Tax Withholding Guide For Employers",
+        "url": "https://cms9files.revize.com/porthuronminw/Documents/Government/Departments/Finance/Income%20Tax/Employer%20Information%20and%20Income%20Tax%20Forms/Withholding%20Guide%202.pdf",
+        "revision": "Undated (PDF created December 10, 2019): 'Each exemption has a value of $600/year. Resident tax rate is 1%. Nonresident tax rate is .5%.'",
+        "kind": "official"
+      },
+      {
+        "title": "Port Huron: 2025 Instructions for Form PH-1040",
+        "url": "https://cms9files.revize.com/porthuronminw/Documents/Government/Departments/Finance/Income%20Tax/2025/1040%20instructions%202025.pdf",
+        "revision": "Tax year 2025: exemption $600; 1% (.01) / 1/2 of 1% (.005)",
+        "kind": "official"
+      },
+      {
+        "title": "Saginaw: Saginaw Withholding Tax Guide",
+        "url": "https://www.saginaw-mi.com/DocumentCenter/View/711/2020-Withholding-Tax-Guide-PDF",
+        "revision": "No tax year printed; PDF metadata December 2024. '1.5% (multiply by .015) ... nonresidents is 0.75% (multiply by .0075)'; 'Each exemption is valued at $750.00 p",
+        "kind": "official"
+      },
+      {
+        "title": "Saginaw: 2025 Instructions for Filing",
+        "url": "https://www.saginaw-mi.com/DocumentCenter/View/4689",
+        "revision": "Tax year 2025: '$750 FOR EACH EXEMPTION'; 1.50% / 0.75%",
+        "kind": "official"
+      },
+      {
+        "title": "Walker: Walker Withholding Tax Guide",
+        "url": "https://www.walker.city/DocumentCenter/View/997/Employer-Withholding-Tax-Guide-PDF",
+        "revision": "Undated: '$600 PER EXEMPTION'",
+        "kind": "official"
+      },
+      {
+        "title": "Walker: Withholding Tax Tables",
+        "url": "https://www.walker.city/DocumentCenter/View/994/Withholding-Tax-Tables-PDF",
+        "revision": "Changes effective July 1, 2010: 1.0% / 0.50%; exemption $600",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 Form 446 not yet published: the 2026 rate (4.25%), 2026 personal exemption ($5,900) and 2026 supplemental rate (4.25%) are carried forward. City rates and exemptions are carried forward from the 2026 city documents (no city has published 2027 figures). The 2027 minimum wage ($15.00) is verified.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Treasury had not posted the 2027 Form 446 or a 2027 entry on its calendar-year page as of 13 Dec 2026. The personal exemption is indexed each year, so the 2027 amount will likely be higher than $5,900; the rate can also change under the statutory revenue trigger (it was 4.05% for 2023). Update this file when Treasury publishes 2027 figures. From 1 January 2027 Treasury administers the Flint income tax (rates unchanged per Treasury’s 22 Oct 2026 release). City withholding follows the Uniform City Income Tax Ordinance (MCL 141.601 et seq.; Detroit has its own ordinance with matching rules): residents are withheld at the resident rate on all wages; nonresidents at the nonresident rate on wages earned in the city when it is their predominant place of employment (25% rule); a resident of one taxing city working in another is withheld for both, the work city at its nonresident rate and the home city at its resident rate minus the work city's nonresident rate, not below the home city's nonresident rate (Detroit Form 5469, Saginaw, Port Huron, Walker, East Lansing, Ionia guides). Exemption per period = annual exemption ÷ pay periods (daily: ÷ 365, as printed in the Detroit, Walker and East Lansing guides). City wages are taken as federal taxable (Box 1) wages, which the city returns use.",
+    "status": "pending"
+  },
+  "data": {
+    "rate": 0.0425,
+    "personal_exemption": 5900,
+    "supplemental_rate": 0.0425,
+    "minimum_wage": 15,
+    "minimum_wage_note": "Effective 1 January 2027 (Improved Workforce Opportunity Wage Act as amended by 2025 PA 1). Workers under 18 may be paid 85%; tipped workers $6.30 cash wage.",
+    "city_daily_exemption_days": 365,
+    "cities": [
+      {
+        "id": "battle_creek",
+        "name": "Battle Creek",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 750
+      },
+      {
+        "id": "detroit",
+        "name": "Detroit",
+        "resident_rate": 0.024,
+        "nonresident_rate": 0.012,
+        "exemption": 600,
+        "note": "Administered by the Michigan Department of Treasury (Form 5469). Exemption per period printed in the guide: $11.54 weekly, $23.08 biweekly, $25.00 semi-monthly, $50.00 monthly, $1.64 daily."
+      },
+      {
+        "id": "east_lansing",
+        "name": "East Lansing",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600,
+        "note": "Voter-approved for 12 years from 1 January 2019."
+      },
+      {
+        "id": "flint",
+        "name": "Flint",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600,
+        "note": "From 1 January 2027 the Michigan Department of Treasury administers the Flint income tax; Treasury confirmed the rates are unchanged."
+      },
+      {
+        "id": "grand_rapids",
+        "name": "Grand Rapids",
+        "resident_rate": 0.015,
+        "nonresident_rate": 0.0075,
+        "exemption": 600,
+        "note": "Voter-approved temporary rate (base 1.3% / 0.65%), extended through 30 June 2030."
+      },
+      {
+        "id": "grayling",
+        "name": "Grayling",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 3000,
+        "note": "Exemption is $3,000 per exemption for withholding and the return."
+      },
+      {
+        "id": "hamtramck",
+        "name": "Hamtramck",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600
+      },
+      {
+        "id": "highland_park",
+        "name": "Highland Park",
+        "resident_rate": 0.02,
+        "nonresident_rate": 0.01,
+        "exemption": 600
+      },
+      {
+        "id": "hudson",
+        "name": "Hudson",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 0,
+        "note": "Hudson tells employers to withhold a straight 1% / 0.5% with no exemptions; exemptions ($1,000 each) are credited on the annual return."
+      },
+      {
+        "id": "ionia",
+        "name": "Ionia",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 700,
+        "note": "$700 per exemption (city income tax page and 2025 return)."
+      },
+      {
+        "id": "jackson",
+        "name": "Jackson",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600
+      },
+      {
+        "id": "lapeer",
+        "name": "Lapeer",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600
+      },
+      {
+        "id": "muskegon",
+        "name": "Muskegon",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600
+      },
+      {
+        "id": "pontiac",
+        "name": "Pontiac",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600
+      },
+      {
+        "id": "port_huron",
+        "name": "Port Huron",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600,
+        "note": "Port Huron resident whose predominant place of employment is another taxing city: withhold Port Huron at 0.5% and also withhold for the other city."
+      },
+      {
+        "id": "saginaw",
+        "name": "Saginaw",
+        "resident_rate": 0.015,
+        "nonresident_rate": 0.0075,
+        "exemption": 750,
+        "note": "Saginaw resident working in another taxing city: 1.5% minus the other city’s nonresident rate, but not below 0.75%."
+      },
+      {
+        "id": "walker",
+        "name": "Walker",
+        "resident_rate": 0.01,
+        "nonresident_rate": 0.005,
+        "exemption": 600
+      }
+    ],
+    "not_covered": [
+      {
+        "id": "albion",
+        "name": "Albion",
+        "reason": "The city website could not be read, so its rate and exemption could not be confirmed from an official document."
+      },
+      {
+        "id": "benton_harbor",
+        "name": "Benton Harbor",
+        "reason": "The city website could not be read, so its rate and exemption could not be confirmed from an official document."
+      },
+      {
+        "id": "big_rapids",
+        "name": "Big Rapids",
+        "reason": "The newest official Big Rapids document we could read is for tax year 2022."
+      },
+      {
+        "id": "lansing",
+        "name": "Lansing",
+        "reason": "The City of Lansing income tax pages could not be read, so its rate and exemption could not be confirmed from an official document."
+      },
+      {
+        "id": "muskegon_heights",
+        "name": "Muskegon Heights",
+        "reason": "Muskegon Heights does not publish its rates or exemption amount on its website or tax portal."
+      },
+      {
+        "id": "portland",
+        "name": "Portland",
+        "reason": "Portland publishes its 1% / 0.5% rates for 2026 and 2027, but no Portland withholding document states the exemption amount employers should use."
+      },
+      {
+        "id": "springfield",
+        "name": "Springfield",
+        "reason": "The city website could not be read, so its rate and exemption could not be confirmed from an official document."
+      }
+    ]
+  }
+}

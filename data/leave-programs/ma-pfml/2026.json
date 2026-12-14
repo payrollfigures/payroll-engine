@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "jurisdiction": "MA",
+    "topic": "Massachusetts Paid Family and Medical Leave contributions 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Massachusetts DFML – Paid Family and Medical Leave employer contribution rates and calculator (2026 section)",
+        "url": "https://www.mass.gov/info-details/paid-family-and-medical-leave-employer-contribution-rates-and-calculator",
+        "revision": "Last updated Oct 1, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DFML – Wage contributions & reporting for Paid Family and Medical Leave",
+        "url": "https://www.mass.gov/info-details/wage-contributions-reporting-for-paid-family-and-medical-leave",
+        "revision": "Last updated Oct 21, 2024: “Individual contributions are capped by the Social Security taxable maximum.”",
+        "kind": "official"
+      },
+      {
+        "title": "SSA – Contribution and Benefit Base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "2026 base $184,500",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "DFML contribution rates page, 2026 section (last updated Oct 1, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Total 0.88% of eligible wages: family leave 0.18% and medical leave 0.70%. Employers with 25 or more covered individuals may withhold up to 100% of family (0.18%) and 40% of medical (0.28%) = 0.46% from the employee, and pay the other 0.42%. Employers with fewer than 25 covered individuals send an effective 0.46% and have no employer share; the maximum employee withholding is still 0.18% + 0.28% = 0.46%. So employer size changes the total, not the employee deduction. Capped at the Social Security wage base.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "MA PFML",
+    "name": "Massachusetts Paid Family and Medical Leave",
+    "total_rate": 0.0088,
+    "employee_rate": 0.0046,
+    "wage_cap": 184500,
+    "family_rate": 0.0018,
+    "medical_rate": 0.007,
+    "employee_family_rate": 0.0018,
+    "employee_medical_rate": 0.0028,
+    "employer_rate": 0.0042,
+    "small_employer_total_rate": 0.0046,
+    "small_employer_threshold": 25
+  }
+}

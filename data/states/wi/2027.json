@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "jurisdiction": "WI",
+    "topic": "Wisconsin income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Wisconsin Department of Revenue – Publication W-166, Withholding Tax Guide (Alternate Method of Withholding Wisconsin Income Tax, pp. 25–27)",
+        "url": "https://www.revenue.wi.gov/DOR%20Publications/pb166.pdf",
+        "revision": "Publication W-166 (1/26) – carried forward to 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Wisconsin Department of Revenue – Withholding Tax Update 2026-1 (WTU-001)",
+        "url": "https://www.revenue.wi.gov/WithholdingTaxUpdate/26-1.pdf",
+        "revision": "October 2026: \"there are no plans to change the withholding tax rates\"; current rates are in W-166",
+        "kind": "official"
+      },
+      {
+        "title": "Wisconsin Department of Workforce Development – Minimum Wage",
+        "url": "https://dwd.wisconsin.gov/er/labor-standards/wages-deductions/minimum-wage",
+        "revision": "Rates as of 7/24/09; checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "No 2027 edition of W-166 published as of Dec 13, 2026. Carried forward from W-166 (1/26): the standard-deduction formula ($6,702 single phased out at 12% from $17,780 to $73,630; $9,461 married phased out at 20% from $25,727 to $73,032), the $400 exemption, the 3.54% / 4.65% / 5.30% / 7.65% withholding schedule and the supplemental flat percentages. The October 2026 Withholding Tax Update says no rate change is planned.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pending: DOR had not published 2027 withholding figures on Dec 13, 2026. Its October 2026 Withholding Tax Update says there are no plans to change the withholding tax rates and points to W-166, so the 2026 figures are used. Update this file if a 2027 W-166 appears.",
+    "status": "pending"
+  },
+  "data": {
+    "deduction": {
+      "single": {
+        "max": 6702,
+        "phase_out_start": 17780,
+        "phase_out_rate": 0.12,
+        "zero_at": 73630
+      },
+      "married": {
+        "max": 9461,
+        "phase_out_start": 25727,
+        "phase_out_rate": 0.2,
+        "zero_at": 73032
+      }
+    },
+    "exemption": 400,
+    "brackets": [
+      {
+        "over": 0,
+        "base": 0,
+        "rate": 0.0354
+      },
+      {
+        "over": 12760,
+        "base": 451.7,
+        "rate": 0.0465
+      },
+      {
+        "over": 25520,
+        "base": 1045.04,
+        "rate": 0.053
+      },
+      {
+        "over": 280950,
+        "base": 14582.83,
+        "rate": 0.0765
+      }
+    ],
+    "supplemental_flat": [
+      {
+        "at_least": 0,
+        "rate": 0.0354
+      },
+      {
+        "at_least": 12760,
+        "rate": 0.0465
+      },
+      {
+        "at_least": 25520,
+        "rate": 0.053
+      },
+      {
+        "at_least": 280950,
+        "rate": 0.0765
+      }
+    ],
+    "minimum_wage": 7.25,
+    "minimum_wage_note": "Adult and minor rate since Jul 24, 2009 (Wis. Admin. Code DWD 272); tipped employees $2.33. No change announced for 2027."
+  }
+}

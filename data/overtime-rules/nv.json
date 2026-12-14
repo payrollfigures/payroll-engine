@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "jurisdiction": "NV",
+    "topic": "Nevada daily overtime",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "Nevada Labor Commissioner – Daily overtime 2026 annual bulletin", "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20Annual%20Bulletin%20-%20Daily%20Overtime.pdf", "revision": "Posted June 29, 2026: under $18.00 an hour", "kind": "official" }
+    ],
+    "source_revision": "NRS 608.018; 2026 daily overtime bulletin",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Daily overtime over 8 hours in a 24-hour period applies only to employees paid less than 1.5× the state minimum wage, which the 2026 bulletin sets at $18.00 an hour. The calculator asks the user whether it applies rather than testing the rate.",
+    "status": "verified"
+  },
+  "data": {
+    "weekly_overtime_after_hours": 40,
+    "daily_overtime_after_hours": 8,
+    "daily_double_time_after_hours": null,
+    "seventh_day_rule": false,
+    "conditional": "rate_below_1_5x_state_minimum_wage"
+  }
+}

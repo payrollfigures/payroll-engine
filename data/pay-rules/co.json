@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "jurisdiction": "CO",
+    "topic": "Colorado pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Colorado Wage Act, C.R.S. 8-4-103 (pay frequency) and 8-4-109 (final pay) – CDLE Division of Labor Standards and Statistics",
+        "url": "https://cdle.colorado.gov/wage-and-hour-law",
+        "kind": "official"
+      },
+      {
+        "title": "Colorado Overtime and Minimum Pay Standards (COMPS) Order, Rule 5 (meal and rest periods) – CDLE",
+        "url": "https://cdle.colorado.gov/dlss/labor-laws-by-topic",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Statute and COMPS Order text (current); not re-read on Dec 13, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from the Colorado Wage Act and the COMPS Order. The CDLE website refused automated access on 13 Dec 2026, so the wording has not been re-checked against the current text. Verify before relying on it.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "At least monthly, or on regular paydays no more than one month apart, and no later than 10 days after the end of each pay period (C.R.S. 8-4-103).",
+    "final_pay": "If the employer ends the job, final wages are due immediately (with a short grace period when the payroll office is closed or off-site). If you quit, final wages are due by the next regular payday (C.R.S. 8-4-109).",
+    "breaks": "A 30-minute uninterrupted, duty-free meal period for shifts over 5 hours (paid and on duty if a break is impractical), and a paid 10-minute rest period for each 4 hours worked or major fraction of 4 hours (COMPS Order Rule 5)."
+  }
+}

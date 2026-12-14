@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "jurisdiction": "WA",
+    "topic": "Washington pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Washington L&I – Getting paid",
+        "url": "https://lni.wa.gov/workers-rights/wages/getting-paid/",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Washington L&I – Rest breaks, meal periods and schedules",
+        "url": "https://lni.wa.gov/workers-rights/workplace-policies/rest-breaks-meal-periods-and-schedules",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "L&I worker-rights pages (checked Dec 13, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Rules for adult, non-agricultural workers (WAC 296-126). Health care and agricultural workers have different break rules.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "At least once a month, on a regular, scheduled payday.",
+    "final_pay": "If you quit or are fired, your final paycheck is due on or before the next regularly scheduled payday.",
+    "breaks": "A paid rest break of at least 10 minutes for every 4 hours worked, with no more than 3 hours of work without one. A meal period of at least 30 minutes when you work more than 5 hours, starting between the second and fifth hour of the shift."
+  }
+}

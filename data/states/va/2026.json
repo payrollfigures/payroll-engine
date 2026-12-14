@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "jurisdiction": "VA",
+    "topic": "Virginia income tax withholding 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Virginia Tax – Withholding table for wages paid Jul 1, 2025 to Dec 31, 2026",
+        "url": "https://www.tax.virginia.gov/sites/default/files/taxforms/withholding/any/employer-withholding-tables-july-2025-december-2026-any.pdf",
+        "revision": "Effective for wages paid after Jul 1, 2025",
+        "kind": "official"
+      },
+      {
+        "title": "Virginia Form VA-4",
+        "url": "https://www.tax.virginia.gov/withholding-tax",
+        "revision": "Rev. 04/26",
+        "kind": "official"
+      },
+      {
+        "title": "Code of Virginia §40.1-28.10 – Minimum wage",
+        "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.10/",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Withholding table Jul 2025 – Dec 2026",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Same formula as 2027 with an $8,750 standard deduction.",
+    "status": "verified"
+  },
+  "data": {
+    "standard_deduction": 8750,
+    "personal_exemption": 930,
+    "age_blind_exemption": 800,
+    "daily_periods": 300,
+    "brackets": [
+      {
+        "over": 0,
+        "base": 0,
+        "rate": 0.02
+      },
+      {
+        "over": 3000,
+        "base": 60,
+        "rate": 0.03
+      },
+      {
+        "over": 5000,
+        "base": 120,
+        "rate": 0.05
+      },
+      {
+        "over": 17000,
+        "base": 720,
+        "rate": 0.0575
+      }
+    ],
+    "minimum_wage": 12.77,
+    "minimum_wage_note": "Jan 1, 2026 to Dec 31, 2026."
+  }
+}

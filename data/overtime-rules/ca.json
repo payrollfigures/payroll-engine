@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "jurisdiction": "CA",
+    "topic": "California overtime",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "California DIR – Overtime FAQ", "url": "https://www.dir.ca.gov/dlse/faq_overtime.htm", "kind": "official" },
+      { "title": "California DIR – Overtime exceptions", "url": "https://www.dir.ca.gov/dlse/FAQ_OvertimeExceptions.htm", "kind": "official" }
+    ],
+    "source_revision": "Labor Code §510; DLSE Overtime FAQ (current web page)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "1.5× over 8 hours in a workday and over 40 in a workweek; 2× over 12 hours in a workday; on the 7th consecutive day of a workweek the first 8 hours are 1.5× and hours over 8 are 2×. Alternative workweek schedules and some industries are exceptions the calculator does not model.",
+    "status": "verified"
+  },
+  "data": {
+    "weekly_overtime_after_hours": 40,
+    "daily_overtime_after_hours": 8,
+    "daily_double_time_after_hours": 12,
+    "seventh_day_rule": true
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "jurisdiction": "MD",
+    "topic": "Maryland pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Maryland Department of Labor – Frequency of Pay (Maryland Guide to Wage Payment and Employment Standards)",
+        "url": "https://www.labor.maryland.gov/labor/wagepay/wpfrequency.shtml",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Maryland Department of Labor – Termination Pay",
+        "url": "https://www.labor.maryland.gov/labor/wagepay/wppayonterm.shtml",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Maryland Department of Labor – Breaks, Benefits and Days Off",
+        "url": "https://www.labor.maryland.gov/labor/wagepay/wpbreaks.shtml",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Maryland Department of Labor – Healthy Retail Employee Act (Shift Breaks)",
+        "url": "https://www.labor.maryland.gov/labor/wagepay/wphealthy.shtml",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Agency guidance pages, checked Dec 13, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from MD Labor's Guide to Wage Payment and Employment Standards. Retail shift-break rules have exemptions; see the Healthy Retail Employee Act FAQs.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "At least once every two weeks or twice a month. Executive, administrative and professional employees may be paid less often.",
+    "final_pay": "All wages for work done before the job ended are due on or before the day you would have been paid if you had not left, which is the next regular payday.",
+    "breaks": "No break or lunch is required for adults, except shift breaks for employees of certain retail establishments (Healthy Retail Employee Act). Workers under 18 must get a 30-minute break for every 5 hours worked."
+  }
+}

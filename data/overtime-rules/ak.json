@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "jurisdiction": "AK",
+    "topic": "Alaska overtime",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "Alaska Department of Labor – Wage and Hour FAQ", "url": "https://labor.alaska.gov/lss/whfaq.htm", "kind": "official" }
+    ],
+    "source_revision": "AS 23.10.060; Wage and Hour FAQ (current web page)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "1.5× over 8 hours a day or 40 a week. Does not apply to employers with fewer than 4 employees.",
+    "status": "verified"
+  },
+  "data": {
+    "weekly_overtime_after_hours": 40,
+    "daily_overtime_after_hours": 8,
+    "daily_double_time_after_hours": null,
+    "seventh_day_rule": false,
+    "applies_from_employer_size": 4
+  }
+}

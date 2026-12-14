@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "jurisdiction": "TX",
+    "topic": "Texas pay frequency, final pay, breaks and employee payroll deductions",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "U.S. Department of Labor – State Payday Requirements (Texas, footnote 21)",
+        "url": "https://www.dol.gov/agencies/whd/state/payday",
+        "revision": "Updated Jan 1, 2023",
+        "kind": "official"
+      },
+      {
+        "title": "Texas Workforce Commission – Texas Guidebook for Employers: Final Pay",
+        "url": "https://efte.twc.texas.gov/final_pay.html",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; wording taken from the agency's search listing",
+        "kind": "official"
+      },
+      {
+        "title": "Texas Workforce Commission – Texas Payday Law",
+        "url": "https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; wording taken from the agency's search listing",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Paid Rest Period Requirements Under State Law",
+        "url": "https://www.dol.gov/agencies/whd/state/rest-periods",
+        "revision": "Revised Jan 1, 2023: Texas not listed (“States not listed do not require paid rest periods”)",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Length of Meal Period Required under State Law",
+        "url": "https://www.dol.gov/agencies/whd/state/meal-breaks",
+        "revision": "Revised Jan 1, 2023: Texas not listed",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Breaks and Meal Periods",
+        "url": "https://www.dol.gov/general/topic/workhours/breaks",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Texas Workforce Commission – Unemployment Tax Basics",
+        "url": "https://www.twc.texas.gov/programs/unemployment-tax/unemployment-tax-basics",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; wording taken from the agency's search listing",
+        "kind": "official"
+      },
+      {
+        "title": "Texas Comptroller – Texas is open for small business (Fiscal Notes, 2025)",
+        "url": "https://comptroller.texas.gov/economy/fiscal-notes/industry/2025/small-biz-info/",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; “no state income tax” taken from the agency's search listing",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "US DOL state tables (Jan 1, 2023); TWC and Comptroller pages via search listing only",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pay frequency and breaks were confirmed on U.S. Department of Labor pages. The final-pay deadlines (Texas Labor Code s. 61.014), the statement that unemployment tax is employer-paid and may not be deducted from wages, and the Comptroller's no-income-tax statement come from TWC and Comptroller pages that could not be loaded from our network on Dec 13, 2026 (texas.gov did not resolve); they match the agencies' search listings but are still to be checked on the pages themselves.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "At least twice a month. Employees who are exempt from overtime under the federal FLSA may be paid once a month. Semi-monthly pay periods must contain as nearly as possible an equal number of days.",
+    "final_pay": "If you are laid off or fired, your final pay is due within 6 calendar days of the discharge. If you quit, it is due by the next regularly scheduled payday.",
+    "breaks": "Texas law does not require meal or rest breaks for adults. If your employer gives short breaks (about 5 to 20 minutes), federal law counts them as paid work time; a meal period of 30 minutes or more when you are fully relieved of duty can be unpaid.",
+    "employee_payroll_taxes": "None. Texas has no state income tax, and state unemployment tax is paid by employers only: it may not be deducted from wages."
+  }
+}

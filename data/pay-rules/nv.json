@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "jurisdiction": "NV",
+    "topic": "Nevada pay frequency, final pay, breaks and employee payroll deductions",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Nevada Labor Commissioner – Rules to be Observed by Employers",
+        "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Rules%20to%20be%20Observed%20by%20Employers%2001.16.2025.pdf",
+        "revision": "Revised Jan 16, 2025 (paydays, final pay, tips)",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Labor Commissioner – Frequently Asked Questions",
+        "url": "https://www.labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.04.21%20Frequently%20Asked%20Questions.pdf",
+        "revision": "Rev. 4/2026",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Labor Commissioner – State of Nevada Requirements for Meals and Rest Periods (NRS 608.019, NAC 608.145)",
+        "url": "https://www.labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Meals%20and%20Rest%20Periods%2011.2023.pdf",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Department of Taxation – Modified Business Tax (MBT) FAQs",
+        "url": "https://tax.nv.gov/faqs/modified-business-tax-faqs/",
+        "revision": "Checked Dec 13, 2026: the MBT may not be deducted from employees' wages",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada DETR Employment Security Division – Notice to Employees (unemployment insurance)",
+        "url": "https://detr.nv.gov/content/media/Notice_To_Employees_ENG.pdf",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; “No part of the contribution is deducted from the wages of employees” taken from the agency's search listing",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Labor Commissioner Rules (Jan 16, 2025), FAQ (Rev. 4/2026), meal and rest period notice; NV Taxation MBT FAQ; DETR notice via search listing only",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Paydays, final pay and breaks were confirmed on Labor Commissioner documents; the MBT rule on the Department of Taxation FAQ. Only the statement that unemployment insurance is employer-paid comes from a DETR page that could not be loaded from our network on Dec 13, 2026 (Access Denied); it is still to be checked on the page itself. The small-employer exemption in NRS 608.019 was not confirmed and is not stated.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "At least twice a month (semi-monthly or more often).",
+    "final_pay": "If you are fired, your wages are due immediately; they are not considered late until 3 days after your last day worked. If you quit, they are due on your next regular payday or 7 days after you quit, whichever is earlier.",
+    "breaks": "A 30-minute uninterrupted meal period for a continuous 8 hours of work, and a paid 10-minute rest period for every 4 hours worked or major fraction of 4 hours (one for 3½ to under 7 hours, two for 7 to under 11 hours).",
+    "employee_payroll_taxes": "None. Nevada has no state income tax; the Modified Business Tax is paid by employers and may not be deducted from wages, and unemployment insurance contributions are paid by employers."
+  }
+}

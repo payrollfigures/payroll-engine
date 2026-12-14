@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "jurisdiction": "MA",
+    "topic": "Massachusetts pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Massachusetts Attorney General – Pay and recordkeeping",
+        "url": "https://www.mass.gov/guides/pay-and-recordkeeping",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts Attorney General – Breaks and time off",
+        "url": "https://www.mass.gov/guides/breaks-and-time-off",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "M.G.L. c. 149, §§ 100–101 – Meal breaks",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter149/Section100",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Attorney General guides (checked Dec 13, 2026); M.G.L. c. 149, § 148 and §§ 100–101",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pay-frequency rule quoted for hourly workers; salaried workers may be paid on other schedules under M.G.L. c. 149, § 148.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "Hourly workers must be paid every week or every other week, within 6 days after the pay period ends (7 days if they worked 1–4 or 7 days that week).",
+    "final_pay": "If you are fired or laid off, you must be paid in full on your last day of work. If you quit, you must be paid in full on the next regular payday (or by the first Saturday after you quit if there is no regular payday).",
+    "breaks": "A 30-minute meal break if you work more than 6 hours in a calendar day. It may be unpaid if you are relieved of all duties; if you agree to work through it, you must be paid."
+  }
+}

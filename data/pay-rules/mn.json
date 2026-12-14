@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "jurisdiction": "MN",
+    "topic": "Minnesota pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Minnesota Statutes § 181.101 (wages; how often paid)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/181.101",
+        "revision": "Read on revisor.mn.gov, Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Statutes § 181.13 (discharged employees)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/181.13",
+        "revision": "Read on revisor.mn.gov, Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Statutes § 181.14 (employees who quit or resign)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/181.14",
+        "revision": "Read on revisor.mn.gov, Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Statutes § 177.253 (rest breaks)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/177.253",
+        "revision": "Read on revisor.mn.gov, Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Statutes § 177.254 (meal breaks)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/177.254",
+        "revision": "Read on revisor.mn.gov, Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Minnesota Statutes, current text on revisor.mn.gov",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from the current statute text. Collective bargaining agreements, school employers, migrant workers and employees who handle money or property have special timing rules that are not covered here.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "At least once every 31 days, on a regular payday set in advance. Commissions must be paid at least once every three months (Minn. Stat. 181.101).",
+    "final_pay": "If you are fired, earned wages are due immediately on your demand, and the employer is in default if it has not paid within 24 hours of a written demand (181.13). If you quit, wages are due by the next regular payday; if that payday is less than five days after your last day, by the second payday, but no later than 20 calendar days after your last day (181.14).",
+    "breaks": "A paid rest break of at least 15 minutes, or enough time to use the nearest restroom if longer, within each four consecutive hours of work (177.253), and a meal break of at least 30 minutes for employees working six or more consecutive hours (177.254)."
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "jurisdiction": "MA",
+    "topic": "Massachusetts income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Massachusetts DOR – Circular M: Income Tax Withholding Tables at 5.0% Effective January 1, 2026 (percentage method, p. 12–13)",
+        "url": "https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download",
+        "revision": "Rev. 12/25 (2026 edition; carried forward)",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – Withholding tax forms (no 2027 Circular M listed)",
+        "url": "https://www.mass.gov/lists/withholding-tax-forms",
+        "revision": "List updated March 20, 2026; checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – Form M-4, Employee’s Withholding Exemption Certificate",
+        "url": "https://www.mass.gov/doc/form-m-4-massachusetts-employees-withholding-exemption-certificate/download",
+        "revision": "Rev. 3/24",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – 4% surtax on taxable income",
+        "url": "https://www.mass.gov/info-details/massachusetts-4-surtax-on-taxable-income",
+        "revision": "Updated June 1, 2026: lists thresholds through tax year 2026 only; no 2027 threshold yet",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – Tax treatment of non-government pensions (401(k) elective deferrals excluded)",
+        "url": "https://www.mass.gov/info-details/tax-treatment-of-non-government-pensions",
+        "revision": "Updated April 3, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "830 CMR 62B.2.1 – Withholding of taxes on wages and other payments",
+        "url": "https://www.mass.gov/regulations/830-CMR-62B21-withholding-of-taxes-on-wages-and-other-payments",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts Attorney General – Pay and recordkeeping (minimum wage)",
+        "url": "https://www.mass.gov/guides/pay-and-recordkeeping",
+        "revision": "Checked Dec 13, 2026: “For most employees, the minimum wage is: $15.00 per hour”",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 Circular M not yet published; every 2026 Circular M figure carried forward, including the $1,107,750 surtax threshold (2027 threshold not yet announced)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "As of Dec 13, 2026 the DOR withholding forms list (updated March 20, 2026) still offers only the 2026 Circular M, and the 4% surtax page lists thresholds only through tax year 2026 ($1,107,750). The surtax threshold is indexed for inflation each year, so the 2027 figure will change; until DOR publishes it and the 2027 Circular M, the 2026 parameters are used: 5% rate, $2,000 FICA/retirement deduction cap, the 2026 exemption factors, head-of-household and blindness tax values and low-wage thresholds. No 2027 change to the $15.00 minimum wage had been announced. Update this file when the 2027 Circular M is out.",
+    "status": "pending"
+  },
+  "data": {
+    "rate": 0.05,
+    "surtax_rate": 0.04,
+    "surtax_threshold": 1107750,
+    "fica_deduction_cap": 2000,
+    "exemption_factors": {
+      "weekly": { "one": 85, "per": 19, "plus": 66 },
+      "biweekly": { "one": 169, "per": 38, "plus": 131 },
+      "semimonthly": { "one": 183, "per": 42, "plus": 141 },
+      "monthly": { "one": 367, "per": 83, "plus": 284 },
+      "daily": { "one": 12, "per": 3, "plus": 9 },
+      "annual": { "one": 4400, "per": 1000, "plus": 3400 }
+    },
+    "hoh_tax_value": { "weekly": 2.31, "biweekly": 4.62, "semimonthly": 5, "monthly": 10, "daily": 0.33, "annual": 120 },
+    "blind_tax_value": { "weekly": 2.12, "biweekly": 4.23, "semimonthly": 4.58, "monthly": 9.17, "daily": 0.3, "annual": 110 },
+    "no_withholding_below": { "weekly": 154, "biweekly": 308, "semimonthly": 333, "monthly": 667, "daily": 22, "annual": 8000 },
+    "supplemental_rate": 0.05,
+    "minimum_wage": 15,
+    "minimum_wage_note": "Most employees; no 2027 change announced as of Dec 13, 2026. Tipped service employees may be paid the lower service rate if tips bring them to at least the minimum wage."
+  }
+}

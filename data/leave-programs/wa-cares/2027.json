@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "jurisdiction": "WA",
+    "topic": "WA Cares Fund premium 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "WA Cares Fund – Employer information",
+        "url": "https://wacaresfund.wa.gov/employers",
+        "revision": "Checked Dec 13, 2026: “The premium is 0.58% of an employee's gross wages”; premiums “are not capped at the taxable maximum for social security”",
+        "kind": "official"
+      },
+      {
+        "title": "WA Cares Fund – How it works",
+        "url": "https://wacaresfund.wa.gov/how-it-works",
+        "revision": "Checked Dec 13, 2026: contribute 0.58% of each paycheck",
+        "kind": "official"
+      },
+      {
+        "title": "RCW 50B.04.080 – Premium assessment",
+        "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=50B.04.080",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "WA Cares employer page (checked Dec 13, 2026); statutory rate",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Employee-paid, 0.58% of gross wages, no wage cap. Employers do not pay a share unless they choose to. Employees with an ESD-approved exemption (and who have given the approval letter to their employer) pay nothing.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "WA Cares",
+    "name": "WA Cares Fund (long-term care)",
+    "total_rate": 0.0058,
+    "employee_rate": 0.0058,
+    "wage_cap": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Federal overtime (FLSA)",
+    "tax_year": null,
+    "effective_from": "1938-10-24",
+    "effective_to": null,
+    "source_urls": [
+      { "title": "U.S. Department of Labor – Overtime Pay", "url": "https://www.dol.gov/agencies/whd/overtime", "kind": "official" },
+      { "title": "29 CFR 785.48 – Use of time clocks (rounding)", "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-785/subpart-D/section-785.48", "kind": "official" },
+      { "title": "29 CFR 785.18 – Rest periods", "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-785/subpart-C/section-785.18", "kind": "official" },
+      { "title": "29 CFR 785.19 – Meal periods", "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-785/subpart-C/section-785.19", "kind": "official" }
+    ],
+    "source_revision": "FLSA §7; 29 CFR Part 785 (current eCFR)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "1.5× the regular rate for hours over 40 in a workweek. Short breaks of about 5–20 minutes are paid work time; bona fide meal periods (usually 30+ minutes, fully relieved of duty) are not.",
+    "status": "verified"
+  },
+  "data": {
+    "weekly_overtime_after_hours": 40,
+    "daily_overtime_after_hours": null,
+    "daily_double_time_after_hours": null,
+    "seventh_day_rule": false,
+    "short_break_paid_under_minutes": 20
+  }
+}

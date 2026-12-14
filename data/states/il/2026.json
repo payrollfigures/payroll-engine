@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "jurisdiction": "IL",
+    "topic": "Illinois income tax withholding 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Illinois Department of Revenue – Booklet IL-700-T (2026)",
+        "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
+        "revision": "R-12/25, effective Jan 1, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Illinois Form IL-W-4",
+        "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-w-4.pdf",
+        "revision": "R-07/23",
+        "kind": "official"
+      },
+      {
+        "title": "Illinois Department of Labor – Minimum Wage Law",
+        "url": "https://labor.illinois.gov/laws-rules/fls/minimum-wage-law.html",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Booklet IL-700-T (R-12/25)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Tax withheld = 4.95% × (wages − (Line 1 allowances × $2,925 + Line 2 allowances × $1,000) ÷ pay periods), plus any IL-W-4 Line 3 amount.",
+    "status": "verified"
+  },
+  "data": {
+    "rate": 0.0495,
+    "basic_allowance": 2925,
+    "additional_allowance": 1000,
+    "minimum_wage": 15,
+    "minimum_wage_note": "Workers 18 and over, since Jan 1, 2025."
+  }
+}

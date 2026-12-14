@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "jurisdiction": "CA",
+    "topic": "California pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "California Labor Code §204 – paydays",
+        "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=204.&lawCode=LAB",
+        "kind": "official"
+      },
+      {
+        "title": "California Labor Code §§201–203 – final wages",
+        "url": "https://www.dir.ca.gov/dlse/faq_paydays.htm",
+        "kind": "official"
+      },
+      {
+        "title": "California DIR – Meal periods FAQ",
+        "url": "https://www.dir.ca.gov/dlse/faq_mealperiods.htm",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Statute text (current)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from the statutes; the wording has not yet been re-checked against the current statute text. Verify before relying on it.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "Most employees must be paid at least twice a month on regular paydays set in advance.",
+    "final_pay": "If you are fired, final wages are due immediately. If you quit without notice, within 72 hours; with at least 72 hours’ notice, on your last day. Late final pay can trigger waiting-time penalties.",
+    "breaks": "A 30-minute meal period for shifts over 5 hours and a paid 10-minute rest break for each 4 hours worked (or major part)."
+  }
+}

@@ -1,0 +1,1777 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "2027 payroll tax changes by state",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "US DOL Wage and Hour Division - State Minimum Wage Laws",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+        "revision": "Updated November 5, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Official state revenue, labor and leave-program pages read on or before 13 Dec 2026; US DOL State Minimum Wage Laws (updated 5 Nov 2026). Per-state sources are listed in each row.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "top_rate_* is the top marginal state personal income tax rate on wages for that tax year (includes state surtaxes on wages, e.g. Maine's 2% surcharge; excludes local taxes); flat states show the flat rate, no-wage-tax states 0. null means the rate could not be read on an official page and the row is pending. min_wage_2026 and min_wage_2027 are the standard statewide rates in effect on 1 Jan of each year (NY: remainder-of-state rate; OR: standard rate; multi-tier states: main/large-employer rate, other tiers in min_wage_note); where the state has no minimum wage or one below the federal rate, 7.25 is shown. Where a 2027 figure could not be confirmed on an official page, the 2026 figure is repeated, the change text says it is not yet announced or not confirmed, and the row is pending. Washington taxes capital gains only and is shown as none for 2027. The federal Social Security wage base is in the FICA data, not here.",
+    "status": "pending"
+  },
+  "data": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.05,
+      "top_rate_2027": 0.05,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "No state minimum wage law; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Alabama Department of Revenue - Individual Income Tax",
+          "url": "https://www.revenue.alabama.gov/individual-corporate/taxes-administered-by-individual-corporate-income-tax/individual-income-tax/",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 13,
+      "min_wage_2027": 14,
+      "min_wage_note": "Rose from $13.00 to $14.00 on 1 Jul 2026; rises to $15.00 on 1 Jul 2027, then CPI-indexed from 1 Jan 2028.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Alaska DOLWD - Wage and Hour (minimum wage notice)",
+          "url": "https://www.labor.alaska.gov/lss/whhome.htm",
+          "kind": "official"
+        },
+        {
+          "title": "Alaska DOLWD press release 25-11: Minimum wage will increase July 1, 2025",
+          "url": "https://labor.alaska.gov/news/2025/news25-11.htm",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "income_tax": "flat",
+      "income_tax_change": "Flat 2.5%. Employees choose a withholding percentage on Form A-4; the 2027 form is still being confirmed with the state.",
+      "top_rate_2026": 0.025,
+      "top_rate_2027": 0.025,
+      "min_wage_2026": 15.15,
+      "min_wage_2027": 15.65,
+      "min_wage_note": "Statewide from 1 Jan 2027, as printed on the Industrial Commission's 2027 poster (CPI-indexed each 1 Jan under A.R.S. 23-363). Flagstaff sets a higher local minimum.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "Industrial Commission of Arizona - 2027 Fair Wages and Healthy Families Act poster",
+          "url": "https://www.azica.gov/sites/default/files/2026-09/2027%20THE%20FAIR%20WAGES%20AND%20HEALTHY%20FAMILIES%20ACT_1.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "A.R.S. 23-363 Minimum wage (Arizona Legislature)",
+          "url": "https://www.azleg.gov/ars/23/00363.htm",
+          "kind": "official"
+        },
+        {
+          "title": "Arizona DOR – Form A-4 (2026)",
+          "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4_f.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "A.R.S. 43-1011 / 43-401",
+          "url": "https://www.azleg.gov/ars/43/00401.htm",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.037,
+      "top_rate_2027": 0.037,
+      "min_wage_2026": 11,
+      "min_wage_2027": 11,
+      "min_wage_note": "Applies to employers with 4+ employees. Still being confirmed with the state; US DOL lists $11.00 with no scheduled increase.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Arkansas House of Representatives - Tax Cuts Passed in Special Session (8 May 2026)",
+          "url": "https://www.arkansashouse.org/news/post/35262/tax-cuts-passed-in-special-session",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "income_tax": "graduated",
+      "income_tax_change": "Top rate (2026 and 2027) still being confirmed with the state.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 16.9,
+      "min_wage_2027": 17.4,
+      "min_wage_note": null,
+      "leave_program_change": "SDI withholding rate rises from 1.3% (2026) to 1.4% (2027); no taxable wage limit.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "DIR News Release 2026-66 (13 Aug 2026)",
+          "url": "https://dir.ca.gov/DIRNews/2026/2026-66.html",
+          "kind": "official"
+        },
+        {
+          "title": "DLSE Minimum Wage FAQ",
+          "url": "https://www.dir.ca.gov/dlse/faq_minimumwage.htm",
+          "kind": "official"
+        },
+        {
+          "title": "EDD - Rates and Withholding",
+          "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "income_tax": "graduated",
+      "income_tax_change": "Amendment 87 replaces the 4.4% flat rate with six brackets from 3.7% to 8.4% (over $1M) starting tax year 2027; 2027 DR 1098 withholding uses the graduated table.",
+      "top_rate_2026": 0.044,
+      "top_rate_2027": 0.084,
+      "min_wage_2026": 15.16,
+      "min_wage_2027": 15.71,
+      "min_wage_note": "Statewide from 1 Jan 2027 (CDLE 2027 PAY CALC Order; press release 13 Aug 2026). Tipped employees $12.69. Denver, Boulder and some other cities set higher local minimums.",
+      "leave_program_change": "FAMLI premium falls from 0.88% (2026) to 0.86% of wages on 1 Jan 2027.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "CDLE - 2027 PAY CALC Order, 7 CCR 1103-14",
+          "url": "https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/adopted_2027_pay_calc_order_7_ccr_1103-14_11.5.2026.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "CDOR DR 1098 2027 Colorado Withholding Worksheet for Employers (11/17/26)",
+          "url": "https://tax.colorado.gov/sites/default/files/2026-11/DR_1098_2027.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "CDOR 2027 DR 1098 page",
+          "url": "https://tax.colorado.gov/2027-DR1098-Drafts",
+          "kind": "official"
+        },
+        {
+          "title": "CDOR DR 0104EP 2026 Estimated Income Tax Payment Form",
+          "url": "https://tax.colorado.gov/sites/default/files/documents/DR_0104EP_2026.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Legislative Council Blue Book - Amendment 87: Graduated Income Tax",
+          "url": "https://leg.colorado.gov/ballots/graduated-income-tax-2/files/blue-book",
+          "kind": "official"
+        },
+        {
+          "title": "CDLE FAMLI Business Brief (21 Oct 2026)",
+          "url": "https://content.govdelivery.com/accounts/CODLE/bulletins/42ffc1a",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "income_tax": "graduated",
+      "income_tax_change": "2026 and 2027 rates still being confirmed with the state.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 16.94,
+      "min_wage_2027": 16.94,
+      "min_wage_note": "2027 rate still being confirmed with the state; indexed each 1 Jan.",
+      "leave_program_change": "CT Paid Leave contribution stays at 0.5% of wages for 2027 (up to the Social Security wage base).",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "CT Paid Leave - How contributions work",
+          "url": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions",
+          "kind": "official"
+        },
+        {
+          "title": "CT Paid Leave - Before You Apply",
+          "url": "https://www.ctpaidleave.org/claims/before-you-apply",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.066,
+      "top_rate_2027": 0.066,
+      "min_wage_2026": 15,
+      "min_wage_2027": 15,
+      "min_wage_note": null,
+      "leave_program_change": "2027 Paid Leave contribution rate (0.8% total in 2025-2026; set by DOL from 2027) not yet announced; benefits began 1 Jan 2026.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Delaware Division of Revenue - Personal Income Tax FAQs",
+          "url": "https://revenue.delaware.gov/frequently-asked-questions/personal-income-tax-faqs/",
+          "kind": "official"
+        },
+        {
+          "title": "Delaware Division of Industrial Affairs - Wage & Hour",
+          "url": "https://industrialaffairs.delaware.gov/wage-hour?hsLang=en-us",
+          "kind": "official"
+        },
+        {
+          "title": "Delaware DOL - Delaware Paid Leave",
+          "url": "https://labor.delaware.gov/delaware-paid-leave",
+          "kind": "official"
+        },
+        {
+          "title": "19 Del. C. ch. 37 (Healthy Delaware Families Act) - 3705 Contributions",
+          "url": "https://delcode.delaware.gov/title19/c037/index.html",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.1075,
+      "top_rate_2027": 0.1075,
+      "min_wage_2026": 17.95,
+      "min_wage_2027": 18.4,
+      "min_wage_note": "Rose from $17.95 to $18.40 on 1 Jul 2026; rises again 1 Jul 2027 (amount not yet announced).",
+      "leave_program_change": "2027 PFL employer rate not yet announced (0.75% in 2026); from 1 Jan 2027 Medical Leave benefits are treated as third-party sick pay subject to FICA.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "DC OTR - Individual and Fiduciary Income Tax Rates",
+          "url": "https://otr.cfo.dc.gov/page/dc-individual-and-fiduciary-income-tax-rates",
+          "kind": "official"
+        },
+        {
+          "title": "DOES - 2026 Minimum Wage Increase Notice",
+          "url": "https://does.dc.gov/sites/default/files/dc/sites/does/publication/attachments/2026%20Minimum%20Wage%20Increase%20Notice.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "DC Paid Family Leave - Tax Calculators (rate history)",
+          "url": "https://dcpaidfamilyleave.dc.gov/tax-calculators/",
+          "kind": "official"
+        },
+        {
+          "title": "DC Paid Family Leave - Employer Information",
+          "url": "https://dcpaidfamilyleave.dc.gov/employer-information/",
+          "kind": "official"
+        },
+        {
+          "title": "DC Paid Family Leave - 2026 Program Changes",
+          "url": "https://dcpaidfamilyleave.dc.gov/program-updates/",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 14,
+      "min_wage_2027": 15,
+      "min_wage_note": "Rose from $14.00 to $15.00 on 30 Sep 2026 (final $1 step under Art. X s.24); CPI indexing resumes with first adjustment effective 1 Jan 2028.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Florida Constitution, Article X, Section 24 (Florida Senate)",
+          "url": "https://www.flsenate.gov/Laws/Constitution",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "Florida Constitution, Art. VII s.5(a) (Florida Senate)",
+          "url": "https://www.flsenate.gov/Laws/Constitution",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "income_tax": "flat",
+      "income_tax_change": "Flat rate fell from 5.19% to 4.99% for 2026 (HB 463); HB 463 schedules a further 0.125-pt cut on 1 Jan 2027 (to 4.865%) unless delayed by revenue triggers - 2027 rate not yet announced.",
+      "top_rate_2026": 0.0499,
+      "top_rate_2027": 0.0499,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "State rate is $5.15 (employers of 6+); federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Georgia DOR - Important Tax Updates (2026 Income Tax Changes)",
+          "url": "https://dor.georgia.gov/taxes/important-tax-updates",
+          "kind": "official"
+        },
+        {
+          "title": "Gov. Kemp press release, 11 May 2026: signs HB 463",
+          "url": "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth",
+          "kind": "official"
+        },
+        {
+          "title": "HB 463 (2026) as passed / signed",
+          "url": "https://gov.georgia.gov/document/2026-signed-legislation/hb-463/download",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "income_tax": "graduated",
+      "income_tax_change": "Act 24 (2026) adds a 13% top bracket from tax year 2027 (over $500k single / $750k HoH / $1M joint) and cuts brackets 2-3 to 2.5% and 5%; Act 46 bracket widening applies only at lower incomes.",
+      "top_rate_2026": 0.11,
+      "top_rate_2027": 0.13,
+      "min_wage_2026": 16,
+      "min_wage_2027": 16,
+      "min_wage_note": "$16.00 since 1 Jan 2026; no step in 2027; rises to $18.00 on 1 Jan 2028.",
+      "leave_program_change": "TDI maximum weekly wage base rises from $1,500.21 (2026) to $1,564.18 (2027); max weekly employee deduction (0.5%) rises from $7.50 to $7.82.",
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Hawaii DOTAX Announcement No. 2026-06 (Tax Law Changes from the 2026 Session)",
+          "url": "https://files.hawaii.gov/tax/news/announce/ann26-06.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Hawaii DOTAX - Tax Review Commission Legislative Update (26 May 2026)",
+          "url": "https://files.hawaii.gov/tax/stats/trc/docs2025/2026-05-Karacaovali_Presentation_TRC_Legislative_Update.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Hawaii DLIR Wage Standards - Minimum Wage",
+          "url": "https://labor.hawaii.gov/wsd/minimum-wage/",
+          "kind": "official"
+        },
+        {
+          "title": "Hawaii DLIR DCD - 2026 Maximum Weekly Wage Base and Benefit Amount",
+          "url": "https://labor.hawaii.gov/dcd/files/2025/12/2026-Maximum-Weekly-Wage-Base.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Hawaii DLIR DCD - 2027 Maximum Weekly Wage Base and Benefit Amount",
+          "url": "https://labor.hawaii.gov/dcd/files/2026/12/2027-Maximum-Weekly-Wage-Base-Weekly-Benefit-Amount.pdf",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "income_tax": "flat",
+      "income_tax_change": "2026 and 2027 rates still being confirmed with the state.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "income_tax": "flat",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0495,
+      "top_rate_2027": 0.0495,
+      "min_wage_2026": 15,
+      "min_wage_2027": 15,
+      "min_wage_note": "Tipped workers may be paid 60% of the minimum ($9); under-18 rate $13.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Illinois Department of Revenue - Income Tax Rates",
+          "url": "https://tax.illinois.gov/research/taxrates/income.html",
+          "kind": "official"
+        },
+        {
+          "title": "Illinois Department of Labor - Minimum Wage Law",
+          "url": "https://labor.illinois.gov/laws-rules/fls/minimum-wage-law.html",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "income_tax": "flat",
+      "income_tax_change": "Flat rate falls from 2.95% to 2.90% on 1 Jan 2027.",
+      "top_rate_2026": 0.0295,
+      "top_rate_2027": 0.029,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": "County income tax rates for 1 Jan 2027 not yet announced (latest DOR county rate notice is effective 1 Oct 2026); from 2028 cities and towns may levy their own local income tax of up to 1.2% (SEA 1, 2025).",
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Indiana DOR - Rates, Fees & Penalties",
+          "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+          "kind": "official"
+        },
+        {
+          "title": "Indiana DOR - Departmental Notice #1 (effective 1 Oct 2026)",
+          "url": "https://www.in.gov/dor/files/dn01.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Indiana DOR - 2025 Legislative Synopsis",
+          "url": "https://www.in.gov/dor/files/legislative-synopsis-2025.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Indiana Department of Labor - Indiana Minimum Wage Law poster",
+          "url": "https://secure.in.gov/dol/files/updated-pdfs-4-7-2026/Indiana2009MinimumWage.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "income_tax": "flat",
+      "income_tax_change": null,
+      "top_rate_2026": 0.038,
+      "top_rate_2027": 0.038,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Iowa DOR press release, 21 Oct 2025: 2026 individual income tax and interest rates",
+          "url": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
+          "kind": "official"
+        },
+        {
+          "title": "Iowa Code 2026, ch. 422 (s.422.5)",
+          "url": "https://www.legis.iowa.gov/docs/code/2026/422.html",
+          "kind": "official"
+        },
+        {
+          "title": "Iowa DOR - 2027 Withholding Formula and Instructions (effective 1 Jan 2027)",
+          "url": "https://revenue.iowa.gov/media/61/download?inline",
+          "kind": "official"
+        },
+        {
+          "title": "Iowa Code 2026, s.91D.1 (minimum wage)",
+          "url": "https://www.legis.iowa.gov/docs/code/91D.1.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "income_tax": "graduated",
+      "income_tax_change": "2027 rates still being confirmed with the state: possible trigger-based cut under K.S.A. 79-32,110c (KDOR notice 26-11, Oct 2026) is still being checked.",
+      "top_rate_2026": 0.0558,
+      "top_rate_2027": 0.0558,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "K.S.A. 79-32,110 (Kansas Legislature)",
+          "url": "https://www.kslegislature.gov/li/b2025_26/statute/079_000_0000_chapter/079_032_0000_article/079_032_0110_section/079_032_0110_k/",
+          "kind": "official"
+        },
+        {
+          "title": "K.S.A. 79-32,110c (rate reduction trigger)",
+          "url": "https://www.kslegislature.gov/li/b2025_26/statute/079_000_0000_chapter/079_032_0000_article/079_032_0110c_section/079_032_0110c_k/",
+          "kind": "official"
+        },
+        {
+          "title": "K.S.A. 44-1203 (Kansas minimum wage)",
+          "url": "https://www.kslegislature.gov/li_2022/b2021_22/statute/044_000_0000_chapter/044_012_0000_article/044_012_0003_section/044_012_0003_k/",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "income_tax": "flat",
+      "income_tax_change": null,
+      "top_rate_2026": 0.035,
+      "top_rate_2027": 0.035,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Kentucky DOR - 2026 Withholding Formula",
+          "url": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Kentucky DOR - Employer Payroll Withholding",
+          "url": "https://revenue.ky.gov/Business/Pages/Employer-Payroll-Withholding.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "income_tax": "flat",
+      "income_tax_change": null,
+      "top_rate_2026": 0.03,
+      "top_rate_2027": 0.03,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "No state minimum wage law; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Louisiana DOR Revenue Information Bulletin 25-012 (Individual Income Tax Reform)",
+          "url": "https://dam.ldr.la.gov/lawspolicies/RIB-25-012-Louisiana-Individual-Income-Tax-Reform-1.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Louisiana DOR - 2026 Regular Session Legislative Summaries",
+          "url": "https://dam.ldr.la.gov/publications/6.26.26%202026%20Legislative%20Summaries%20Final_Posting_1.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0915,
+      "top_rate_2027": 0.0915,
+      "min_wage_2026": 15.1,
+      "min_wage_2027": 15.1,
+      "min_wage_note": "Indexed each 1 Jan; 2027 rate still being confirmed with the state.",
+      "leave_program_change": "No statutory change for 2027: PFML premium remains capped at 1.0% of wages up to the Social Security wage base; annual department rate-setting begins with 2028.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Maine Revised Statutes 36 §5111 (income tax rates; 2% surcharge from 2026)",
+          "url": "https://legislature.maine.gov/statutes/36/title36sec5111.html",
+          "kind": "official"
+        },
+        {
+          "title": "Maine DOL bulletin: Maine's Minimum Wage $15.10 Per Hour Beginning Tomorrow (31 Dec 2025)",
+          "url": "https://content.govdelivery.com/accounts/MEDOL/bulletins/402455d",
+          "kind": "official"
+        },
+        {
+          "title": "Maine Revised Statutes 26 §850-F (PFML premiums)",
+          "url": "https://legislature.maine.gov/statutes/26/title26sec850-F.html",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.065,
+      "top_rate_2027": 0.065,
+      "min_wage_2026": 15,
+      "min_wage_2027": 15,
+      "min_wage_note": "Statewide $15.00 not indexed; higher county rates since 1 Jul 2026: Montgomery $18.00 (51+ employees), Howard $16.00, Prince George's $15.30.",
+      "leave_program_change": "FAMLI contributions begin 1 Jan 2027 at 0.9% of wages up to the Social Security cap (employee share up to 0.45%; employers with fewer than 15 employees remit only 50%); benefits begin January 2028.",
+      "local_tax_change": "Montgomery County moves to graduated local income tax rates topping at 3.3% (on taxable income over $150,000) effective 1 Jan 2027.",
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Maryland Code, Tax-General §10-105 (income tax rates)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-105&enactments=false",
+          "kind": "official"
+        },
+        {
+          "title": "Comptroller of Maryland - 2026 Maryland State and Local Income Tax Withholding Information (4 Feb 2026)",
+          "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Maryland Code, Labor and Employment §3-413 (minimum wage)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-413&enactments=false",
+          "kind": "official"
+        },
+        {
+          "title": "Maryland Department of Labor - Minimum Wage and Overtime facts",
+          "url": "https://www.labor.maryland.gov/labor/wages/wagehrfacts.shtml",
+          "kind": "official"
+        },
+        {
+          "title": "Maryland FAMLI - About the Program",
+          "url": "https://paidleave.maryland.gov/about-the-program/",
+          "kind": "official"
+        },
+        {
+          "title": "Maryland FAMLI FAQs (April 2026)",
+          "url": "https://paidleave.maryland.gov/files/famli-faqs-april-2026.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Dept. of Legislative Services - Factors Affecting Local Fiscal Capacity (30 Oct 2026)",
+          "url": "https://mgaleg.maryland.gov/meeting_material/2026/mms%20-%20134377693355794174%20-%20DLS2%20-%20Factors%20Affecting%20Local%20Fiscal%20Capacity.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "income_tax": "graduated",
+      "income_tax_change": "5% flat rate plus the 4% surtax on income over $1,107,750 (2026). The 2027 surtax threshold, which is indexed, has not been published yet.",
+      "top_rate_2026": 0.09,
+      "top_rate_2027": 0.09,
+      "min_wage_2026": 15,
+      "min_wage_2027": 15,
+      "min_wage_note": "2027 rate still being confirmed with the state.",
+      "leave_program_change": "PFML stays at 0.88% for employers with 25 or more covered individuals; employees pay up to 0.46%, at any employer size. From 2027 the employer share moves from medical to family leave (family 0.70%, medical 0.18%). Wage cap $192,300.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "Mass. DOR – Circular M, Income Tax Withholding Tables (effective 1 Jan 2026)",
+          "url": "https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download",
+          "kind": "official"
+        },
+        {
+          "title": "Mass. DOR – 4% surtax on taxable income",
+          "url": "https://www.mass.gov/info-details/massachusetts-4-surtax-on-taxable-income",
+          "kind": "official"
+        },
+        {
+          "title": "Mass. DFML – PFML employer contribution rates and calculator",
+          "url": "https://www.mass.gov/info-details/paid-family-and-medical-leave-employer-contribution-rates-and-calculator",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "income_tax": "flat",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0425,
+      "top_rate_2027": 0.0425,
+      "min_wage_2026": 13.73,
+      "min_wage_2027": 15,
+      "min_wage_note": "Effective 1 Jan 2027 (Improved Workforce Opportunity Wage Act as amended by 2025 PA 1). Workers under 18 may be paid 85%; tipped workers $6.30 cash wage.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "Michigan LEO Wage and Hour - Minimum Wage and Overtime FAQ",
+          "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/frequently-asked-questions/wage-and-hour/minimum-wage-and-overtime-faq",
+          "kind": "official"
+        },
+        {
+          "title": "Michigan Department of Treasury - Withholding Tax Information by Calendar Year",
+          "url": "https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0985,
+      "top_rate_2027": 0.0985,
+      "min_wage_2026": 11.41,
+      "min_wage_2027": 11.87,
+      "min_wage_note": "90-day training wage (under 20) rises from $9.31 to $9.68.",
+      "leave_program_change": "Paid Leave premium unchanged at 0.88% of covered wages for 2027 (employee share up to 0.44%).",
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Minnesota Statutes §290.06 (rates of tax)",
+          "url": "https://www.revisor.mn.gov/statutes/cite/290.06",
+          "kind": "official"
+        },
+        {
+          "title": "Minnesota Session Laws 2026, Chapter 128",
+          "url": "https://www.revisor.mn.gov/laws/2026/0/Session+Law/Chapter/128/",
+          "kind": "official"
+        },
+        {
+          "title": "MN Dept. of Revenue - Tax Year 2027 Inflation-Adjusted Amounts",
+          "url": "https://www.revenue.state.mn.us/sites/default/files/2026-12/inflation-adjusted-amounts-2027.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "MN DLI - Minimum wage rate adjusted for inflation Jan. 1, 2027 (19 Aug 2026)",
+          "url": "https://dli.mn.gov/news/minimum-wage-rate-adjusted-inflation-jan-1-2027",
+          "kind": "official"
+        },
+        {
+          "title": "MN DLI - Minimum wage in Minnesota",
+          "url": "https://dli.mn.gov/business/employment-practices/minimum-wage-minnesota",
+          "kind": "official"
+        },
+        {
+          "title": "MN DEED bulletin - Paid Leave Premium Rate Unchanged for 2027 (31 Jul 2026)",
+          "url": "https://content.govdelivery.com/accounts/MNDEED/bulletins/422fdf7",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "income_tax": "flat",
+      "income_tax_change": "Flat rate on taxable income over $10,000 falls from 4% to 3.75% on 1 Jan 2027 (HB 1, 2025 Build Up Mississippi Act).",
+      "top_rate_2026": 0.04,
+      "top_rate_2027": 0.0375,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "No state minimum wage law; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Mississippi Legislature - 2025 HB 1 (Build Up Mississippi Act), SG version",
+          "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/0001-0099/HB0001SG.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "income_tax": "graduated",
+      "income_tax_change": "Still being confirmed with the state.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 15,
+      "min_wage_2027": 15,
+      "min_wage_note": "2027 rate (any CPI indexing) still being confirmed with the state.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "income_tax": "graduated",
+      "income_tax_change": "Top rate falls from 5.65% to 5.4% on 1 Jan 2027 and brackets widen (4.7% on first $65,000 single / $130,000 joint) under HB 337 (2025).",
+      "top_rate_2026": 0.0565,
+      "top_rate_2027": 0.054,
+      "min_wage_2026": 10.85,
+      "min_wage_2027": 11.2,
+      "min_wage_note": "Businesses not covered by the FLSA with gross annual sales of $110,000 or less may pay $4.00.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Montana DOR - Employer and Information Agent Guide with Withholding Tax Tables (2026)",
+          "url": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Montana Code Annotated 2025, §15-30-2103 (rate of tax)",
+          "url": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0300/part_0210/section_0030/0150-0300-0210-0030.html",
+          "kind": "official"
+        },
+        {
+          "title": "Montana DLI - State Minimum Wage",
+          "url": "https://erd.dli.mt.gov/labor-standards/wage-and-hour-payment-act/state-minimum-wage",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "income_tax": "graduated",
+      "income_tax_change": "Still being confirmed with the state.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 15,
+      "min_wage_2027": 15,
+      "min_wage_note": "2027 rate (any CPI indexing) still being confirmed with the state.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 12,
+      "min_wage_2027": 12,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Nevada Office of the Labor Commissioner",
+          "url": "https://labor.nv.gov/",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "No higher state rate; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.1075,
+      "top_rate_2027": 0.1075,
+      "min_wage_2026": 15.92,
+      "min_wage_2027": 16.48,
+      "min_wage_note": "Small (<6 employees) and seasonal employers: $15.23 -> $16.25; farm workers $14.20 -> $15.00; tipped cash wage $6.05 -> $6.61 on 1 Jan 2027.",
+      "leave_program_change": "Employee TDI rate rises from 0.19% to 0.24% and FLI from 0.23% to 0.24%; worker taxable wage base rises from $171,100 to $177,100 in 2027.",
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "NJ Division of Taxation - Tax Rate Tables (rate schedules 2020 and after)",
+          "url": "https://www.nj.gov/treasury/taxation/taxtables.shtml",
+          "kind": "official"
+        },
+        {
+          "title": "NJ Tax Rate Schedules (NJ-1040)",
+          "url": "https://www.nj.gov/treasury/taxation/pdf/current/njtaxratesch.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "NJDOL press release 29 Sep 2026 - minimum wage 2027",
+          "url": "https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml",
+          "kind": "official"
+        },
+        {
+          "title": "NJDOL - Rate information, contributions, and due dates",
+          "url": "https://www.nj.gov/labor/ea/employer-services/rate-info/index.shtml",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.059,
+      "top_rate_2027": 0.059,
+      "min_wage_2026": 12,
+      "min_wage_2027": 12,
+      "min_wage_note": "2027 rate still being confirmed with the state; US DOL lists $12.00 with no scheduled change. Some cities are higher (Albuquerque $13.00 from 1 Jan 2027).",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "NM Governor / Tax & Rev signing release on HB 252 (6 Mar 2024)",
+          "url": "https://www.tax.newmexico.gov/wp-content/uploads/2024/03/Signing-release.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "NM Taxation & Revenue Dept - Legislative Summary 2026 (LS-2026, 13 Apr 2026)",
+          "url": "https://klvg4oyd4j.execute-api.us-west-2.amazonaws.com/prod/PublicFiles/34821a9573ca43e7b06dfad20f5183fd/7b5532e4-19ad-483a-b8d3-1ac6da6fa0d5/LS-2026.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "City of Albuquerque - Minimum Wage Information",
+          "url": "https://www.cabq.gov/legal/albuquerque-minimum-wage-information",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "income_tax": "graduated",
+      "income_tax_change": "Lower-bracket rates cut again on 1 Jan 2027 (bottom rate 3.9% to 3.8%) under Ch. 59 of Laws of 2025; top rate stays 10.9% (now through 2032); new 2027 withholding tables.",
+      "top_rate_2026": 0.109,
+      "top_rate_2027": 0.109,
+      "min_wage_2026": 16,
+      "min_wage_2027": 16,
+      "min_wage_note": "Remainder of state. NYC, Long Island & Westchester $17.00 in 2026 and 2027; no inflation increase on 1 Jan 2027 (off-ramp met). Governor proposes $16.55 / $17.60 from 1 Mar 2027 if approved by the Legislature.",
+      "leave_program_change": "PFL employee contribution rises from 0.432% of wages (max $411.91) in 2026 to 0.452% (max $451.81) in 2027.",
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "NY Tax Law section 601 (NY Senate)",
+          "url": "https://www.nysenate.gov/legislation/laws/TAX/601",
+          "kind": "official"
+        },
+        {
+          "title": "NYS DTF - NYS-50-T-NYS withholding tables (effective 1 Jan 2027)",
+          "url": "https://www.tax.ny.gov/forms/publications/wt/nys50-t-nys.htm",
+          "kind": "official"
+        },
+        {
+          "title": "NYS DOL - Minimum Wage",
+          "url": "https://dol.ny.gov/minimum-wage-0",
+          "kind": "official"
+        },
+        {
+          "title": "NY Governor - New York State Minimum Wage for 2027",
+          "url": "https://governor.ny.gov/new-york-state-minimum-wage-2027",
+          "kind": "official"
+        },
+        {
+          "title": "NY Governor press release 22 Dec 2025 - minimum wage increase 1 Jan 2026",
+          "url": "https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-reminds-new-yorkers-minimum-wage-increase-january-1",
+          "kind": "official"
+        },
+        {
+          "title": "NY Paid Family Leave - 2027 updates",
+          "url": "https://paidfamilyleave.ny.gov/2027",
+          "kind": "official"
+        },
+        {
+          "title": "NY Paid Family Leave - 2026 updates",
+          "url": "https://paidfamilyleave.ny.gov/2026",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "income_tax": "flat",
+      "income_tax_change": "Flat rate falls from 3.99% to 3.49% for tax year 2027 per the State Budget Office; not yet confirmed on the NCDOR rate page, which still shows 3.99% with possible 2027 trigger cuts.",
+      "top_rate_2026": 0.0399,
+      "top_rate_2027": 0.0349,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "NCDOR - Tax Rate Schedules",
+          "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/tax-rate-schedules",
+          "kind": "official"
+        },
+        {
+          "title": "NC OSBM - Scheduled Income Tax Cuts to Mostly Benefit High-Income Households",
+          "url": "https://www.osbm.nc.gov/scheduled-income-tax-cuts-mostly-benefit-high-income-households",
+          "kind": "official"
+        },
+        {
+          "title": "NC DOL - Minimum Wage in NC",
+          "url": "https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/minimum-wage-nc",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.025,
+      "top_rate_2027": 0.025,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "ND Century Code ch. 57-38 (section 57-38-30.3)",
+          "url": "https://ndlegis.gov/cencode/t57c38.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "ND Century Code ch. 34-06 (section 34-06-22)",
+          "url": "https://ndlegis.gov/cencode/t34c06.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "income_tax": "flat",
+      "income_tax_change": "Flat 2.75% rate on nonbusiness income over $26,050 took effect for 2026; 2027 rate still being confirmed with the state.",
+      "top_rate_2026": 0.0275,
+      "top_rate_2027": 0.0275,
+      "min_wage_2026": 11,
+      "min_wage_2027": 11,
+      "min_wage_note": "Rate for employers with annual gross receipts of $405,000 or more; smaller employers $7.25. 2027 rate still being confirmed with the state.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Ohio Dept of Taxation - 2026 IT 1040 instruction booklet (draft)",
+          "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/forms/DRAFTS/2026/it1040-booklet-draft.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.045,
+      "top_rate_2027": 0.045,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "State adopts federal rate by reference for employers with 10+ full-time employees or gross sales over $100,000; $2.00 state minimum for all other employers.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Oklahoma Tax Commission - 2026 Income Tax Withholding Tables (OW-2)",
+          "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Oklahoma Tax Commission - 2027 Income Tax Withholding Tables (OW-2)",
+          "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2027.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.099,
+      "top_rate_2027": 0.099,
+      "min_wage_2026": 15.05,
+      "min_wage_2027": 15.55,
+      "min_wage_note": "Standard rate; rose 1 Jul 2026. Portland metro $16.30 -> $16.80, nonurban $14.05 -> $14.55. Rises again 1 Jul 2027 by CPI (amount not yet announced).",
+      "leave_program_change": "Paid Leave Oregon stays at 1% of wages (employees pay 60%, employers with 25 or more employees pay 40%); the wage cap rises from $184,500 to $192,300.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Oregon DOR - Withholding Tax Formulas 150-206-436 (effective 1 Jan 2026)",
+          "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Oregon BOLI - Minimum wage schedule",
+          "url": "https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "Oregon BOLI - Minimum wage",
+          "url": "https://www.oregon.gov/boli/workers/pages/minimum-wage.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "Paid Leave Oregon - Employers overview",
+          "url": "https://paidleave.oregon.gov/employers-overview/",
+          "kind": "official"
+        },
+        {
+          "title": "Paid Leave Oregon – Contributions calculator",
+          "url": "https://paidleave.oregon.gov/employers/contributions-calculator.html",
+          "kind": "official"
+        },
+        {
+          "title": "Oregon Employment Department – 2027 tax rates press release (16 Nov 2026)",
+          "url": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2026-11-16-Press-Release-UI-tax-rates-decreasing-in-2027.pdf",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "income_tax": "flat",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0307,
+      "top_rate_2027": 0.0307,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "Tied to federal $7.25; H.B. 2189 to raise it passed the House in March 2026 but has not become law.",
+      "leave_program_change": null,
+      "local_tax_change": "Philadelphia Wage Tax is 3.735% resident / 3.425% non-resident from 1 Jul 2026; the city plans further cuts through FY2030, but the 1 Jul 2027 rate is not yet announced.",
+      "status": "pending",
+      "sources": [
+        {
+          "title": "PA Department of Revenue - Personal Income Tax",
+          "url": "https://www.pa.gov/en/agencies/revenue/resources/tax-types-and-information/personal-income-tax.html",
+          "kind": "official"
+        },
+        {
+          "title": "PA Department of Labor & Industry - Pennsylvania's Minimum Wage Act",
+          "url": "https://www.pa.gov/agencies/dli/resources/compliance-laws-and-regulations/labor-management-relations/pennsylvania-s-minimum-wage-act",
+          "kind": "official"
+        },
+        {
+          "title": "Governor Shapiro press release - PA House passes bill to increase minimum wage (24 Mar 2026)",
+          "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/pa-house-passes-bill-to-increase-minimum-wage-following-gov-shap",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "City of Philadelphia - Wage Tax (employers)",
+          "url": "https://www.phila.gov/services/payments-assistance-taxes/taxes/business-taxes/business-taxes-by-type/wage-tax-employers/",
+          "kind": "official"
+        },
+        {
+          "title": "City of Philadelphia - Philly announces tax cuts (18 Jun 2025)",
+          "url": "https://www.phila.gov/2025-06-18-philly-extends-deadline-for-relief-program-announces-tax-cuts/",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "income_tax": "graduated",
+      "income_tax_change": "2026 and 2027 rates still being confirmed with the state.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 16,
+      "min_wage_2027": 16,
+      "min_wage_note": "1 Jan 2027 rate still being confirmed with the state; $16.00 for 2026 is from the US DOL page.",
+      "leave_program_change": "2027 TDI/TCI employee rate and taxable wage base still being confirmed with the state.",
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "income_tax": "graduated",
+      "income_tax_change": "Act 110 of 2026 set two brackets (1.99% and 5.21%) from tax year 2026. Any further cut for 2027 depends on the BEA forecast, which becomes final on 15 Feb 2027, so the 2027 rate is not yet announced.",
+      "top_rate_2026": 0.0521,
+      "top_rate_2027": 0.0521,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "No state minimum wage law; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "SCDOR Information Letter #26-20 - Individual Income Tax Reform (31 Aug 2026)",
+          "url": "https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "SCDOR - Information about H.4216",
+          "url": "https://www.dor.sc.gov/news/information-about-h-4216",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 11.85,
+      "min_wage_2027": 12.3,
+      "min_wage_note": "Indexed annually; tipped cash wage is $5.925 (2026) and $6.15 (2027).",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "SD Department of Labor & Regulation - Minimum Wage",
+          "url": "https://dlr.sd.gov/employment_laws/minimum_wage.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "SD Department of Revenue - Individual taxes",
+          "url": "https://dor.sd.gov/individuals/taxes/",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "No state minimum wage law; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - Minimum Wage (federal $7.25)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "State law adopts the federal rate by reference; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - Minimum Wage (federal $7.25)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "income_tax": "flat",
+      "income_tax_change": "2026 and 2027 rates not confirmed: the Tax Commission page still lists 4.5% \"2025 - current\" and the statute is still being checked.",
+      "top_rate_2026": null,
+      "top_rate_2027": null,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "Utah State Tax Commission - Income tax rates",
+          "url": "https://incometax.utah.gov/paying/tax-rates",
+          "kind": "official"
+        },
+        {
+          "title": "Utah Governor - Gov. Cox signs 87 bills in the 2026 General Legislative Session",
+          "url": "https://governor.utah.gov/?p=21806",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0875,
+      "top_rate_2027": 0.0875,
+      "min_wage_2026": 14.42,
+      "min_wage_2027": 14.42,
+      "min_wage_note": "2027 rate still being confirmed with the state; rate is CPI-adjusted each 1 Jan (max 5%). Tipped/service rate is half the minimum wage.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "32 V.S.A. § 5822 - Tax on income of individuals, estates, and trusts",
+          "url": "https://legislature.vermont.gov/statutes/section/32/151/05822",
+          "kind": "official"
+        },
+        {
+          "title": "21 V.S.A. § 384 - Employment; wages",
+          "url": "https://legislature.vermont.gov/statutes/section/21/005/00384",
+          "kind": "official"
+        },
+        {
+          "title": "32 V.S.A. § 10553 - Child Care Contribution rate",
+          "url": "https://legislature.vermont.gov/statutes/section/32/246/10553",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "income_tax": "graduated",
+      "income_tax_change": "Rates unchanged; standard deduction rises from $8,750 to $9,200 (single) and $17,500 to $18,400 (MFJ) for 2027.",
+      "top_rate_2026": 0.0575,
+      "top_rate_2027": 0.0575,
+      "min_wage_2026": 12.77,
+      "min_wage_2027": 13.75,
+      "min_wage_note": "Rises to $15.00 on 1 Jan 2028 under 2026 legislation.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Code of Virginia § 58.1-320 - Imposition of individual income tax",
+          "url": "https://law.lis.virginia.gov/vacode/58.1-320/",
+          "kind": "official"
+        },
+        {
+          "title": "Virginia Tax - 2026 Legislative Summary (July 6, 2026)",
+          "url": "https://tax.am.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "Code of Virginia § 40.1-28.10 - Minimum wage",
+          "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.10/",
+          "kind": "official"
+        },
+        {
+          "title": "Virginia DOLI - Minimum wage",
+          "url": "https://doli.virginia.gov/?p=23822346",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "income_tax": "none",
+      "income_tax_change": "No tax on wages in 2027 (capital gains only); a new 9.9% tax on income over $1 million (SB 6346) takes effect 1 Jan 2028.",
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 17.13,
+      "min_wage_2027": 17.73,
+      "min_wage_note": "Local governments (e.g. Seattle) can set higher minimums; workers aged 14-15 may be paid 85% ($15.07 in 2027).",
+      "leave_program_change": "PFML premium rises from 1.13% to 1.2% of wages on 1 Jan 2027 (employee share 70.7% of premium, was 71.43%; wage cap $192,300); WA Cares stays 0.58%, uncapped.",
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "WA L&I - Washington's minimum wage rises to $17.73 an hour in 2027 (Sept 30, 2026)",
+          "url": "https://www.lni.wa.gov/news-events/article/26-17",
+          "kind": "official"
+        },
+        {
+          "title": "WA ESD - Paid Family & Medical Leave premium rate increases to 1.2% in 2027 (Oct 16, 2026)",
+          "url": "https://esd.wa.gov/node/3525",
+          "kind": "official"
+        },
+        {
+          "title": "WA ESD - Paid Family & Medical Leave premium rate increases to 1.13% in 2026",
+          "url": "https://esd.wa.gov/node/1109",
+          "kind": "official"
+        },
+        {
+          "title": "WA ESD Employer Newsletter Issue 81 - What to know about Paid Leave in 2027 (Nov 20, 2026)",
+          "url": "https://content.govdelivery.com/accounts/WAESD/bulletins/433525e",
+          "kind": "official"
+        },
+        {
+          "title": "WA Cares Fund - Employer information",
+          "url": "https://wacaresfund.wa.gov/employers",
+          "kind": "official"
+        },
+        {
+          "title": "WA DOR - Income tax",
+          "url": "https://dor.wa.gov/income-tax",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0458,
+      "top_rate_2027": 0.0458,
+      "min_wage_2026": 8.75,
+      "min_wage_2027": 8.75,
+      "min_wage_note": "State rate applies to employers with 6 or more non-exempt employees at one work location.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "WV Tax Division - 2026 Income Tax Rate Cut",
+          "url": "https://tax.wv.gov/Individuals/Pages/PersonalIncomeTaxReductionBill.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "WV Legislature - Enrolled Committee Substitute for SB 392 (2026)",
+          "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2026_SESSIONS/RS/bills/sb392 sub1 enr.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "WV Tax Division - Withholding tax forms",
+          "url": "https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "WV Division of Labor - Minimum wage",
+          "url": "https://labor.wv.gov/wage-hour/jobs-act/minimum-wage",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "income_tax": "graduated",
+      "income_tax_change": null,
+      "top_rate_2026": 0.0765,
+      "top_rate_2027": 0.0765,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": null,
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "verified",
+      "sources": [
+        {
+          "title": "Wisconsin DOR - Tax rates",
+          "url": "https://www.revenue.wi.gov/Pages/FAQS/pcs-taxrates.aspx",
+          "kind": "official"
+        },
+        {
+          "title": "Wisconsin DOR - Withholding Tax Update 2026-1 (October 2026)",
+          "url": "https://www.revenue.wi.gov/WithholdingTaxUpdate/26-1.pdf",
+          "kind": "official"
+        },
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        }
+      ]
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "income_tax": "none",
+      "income_tax_change": null,
+      "top_rate_2026": 0,
+      "top_rate_2027": 0,
+      "min_wage_2026": 7.25,
+      "min_wage_2027": 7.25,
+      "min_wage_note": "State minimum is $5.15; federal $7.25 applies.",
+      "leave_program_change": null,
+      "local_tax_change": null,
+      "status": "pending",
+      "sources": [
+        {
+          "title": "US DOL - State Minimum Wage Laws (updated 5 Nov 2026)",
+          "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+          "kind": "official"
+        },
+        {
+          "title": "Wyoming Department of Revenue",
+          "url": "https://revenue.wyo.gov/",
+          "kind": "official"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "jurisdiction": "WI",
+    "topic": "Wisconsin pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Wisconsin DWD – Wage Payment and Collection Law (Chapter 109, Wis. Stats.)",
+        "url": "https://dwd.wisconsin.gov/er/labor-standards/wages-deductions/payment-collection",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Wisconsin DWD – Breaks and Meal Periods (Wis. Admin. Code DWD 274.02)",
+        "url": "https://dwd.wisconsin.gov/er/labor-standards/ot-breaks-scheduling/breaks-meals",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Agency guidance pages, checked Dec 13, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from DWD's own pages. Logging, farm labor and some public employees have different pay-frequency rules.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "At least monthly, with no more than 31 days between paydays (Chapter 109, Wis. Stats.). Employers may pay more often. Logging and farm labor may be paid quarterly.",
+    "final_pay": "When you leave a job, your final wages are paid on the employer's regular pay schedule, so by the next regular payday.",
+    "breaks": "No breaks or meal periods are required for workers 18 and over. Workers under 18 must get a 30-minute duty-free meal period for every six consecutive hours. Any break shorter than 30 minutes counts as paid work time (DWD 274.02)."
+  }
+}

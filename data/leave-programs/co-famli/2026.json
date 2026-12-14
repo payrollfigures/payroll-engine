@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "jurisdiction": "CO",
+    "topic": "Colorado FAMLI premium 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Colorado Department of Labor and Employment – FAMLI Business Brief: FAMLI & IRS Updates",
+        "url": "https://content.govdelivery.com/accounts/CODLE/bulletins/42ffc1a",
+        "revision": "Oct 21, 2026: 2026 premium rate 0.88% of wages",
+        "kind": "official"
+      },
+      {
+        "title": "SSA – Contribution and Benefit Base (premium wage cap)",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "2026 base $184,500",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "CDLE FAMLI Business Brief (Oct 21, 2026), which states the 2026 rate",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Total premium 0.88% of wages for 2026 (0.9% in 2023–2025). Employers may deduct up to 50% from employee wages (C.R.S. 8-13.3-507), so the employee rate is 0.44%, on wages up to the Social Security wage base. The 50% share and cap are statutory and were not re-read on famli.colorado.gov, which refused automated access on 13 Dec 2026.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "CO FAMLI",
+    "name": "Colorado Paid Family and Medical Leave Insurance (FAMLI) premium",
+    "total_rate": 0.0088,
+    "employee_rate": 0.0044,
+    "wage_cap": 184500
+  }
+}

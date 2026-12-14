@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "jurisdiction": "OR",
+    "topic": "Oregon pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Oregon Bureau of Labor and Industries – Paychecks (ORS 652.120, ORS 652.140, OAR 839-001-0420)",
+        "url": "https://www.oregon.gov/boli/workers/pages/paychecks.aspx",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Oregon Bureau of Labor and Industries – Meals and breaks (ORS 653.261, OAR 839-020-0050)",
+        "url": "https://www.oregon.gov/boli/workers/Pages/meals-and-breaks.aspx",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "BOLI worker guidance pages, checked Dec 13, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from BOLI's own pages. Rules for minors and some agricultural workers differ and are not covered here.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "On a regular payday, and paydays may not be more than 35 days apart (ORS 652.120).",
+    "final_pay": "If you are fired, laid off or leave by mutual agreement, final pay is due by the end of the next business day. If you quit with at least 48 hours' notice (not counting weekends and holidays), it is due on your last day. If you quit with less notice, it is due within five business days or on the next regular payday, whichever comes first (ORS 652.140).",
+    "breaks": "A meal period of at least 30 minutes for adult non-exempt workers who work 6 hours or more, and a paid 10-minute rest break for each 4 hours worked or major part of 4 hours (OAR 839-020-0050)."
+  }
+}

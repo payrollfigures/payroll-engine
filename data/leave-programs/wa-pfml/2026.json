@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "jurisdiction": "WA",
+    "topic": "Washington Paid Family & Medical Leave premium 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Washington ESD – Paid Family & Medical Leave premium rate increases to 1.13% in 2026",
+        "url": "https://esd.wa.gov/about-us/news-release/2025/paid-family-medical-leave-premium-rate-increases-113-2026",
+        "revision": "News release, Oct 29, 2025",
+        "kind": "official"
+      },
+      {
+        "title": "Washington Paid Leave – 2026 paycheck insert",
+        "url": "https://paidleave.wa.gov/app/uploads/2025/12/Paycheck-insert-2026-1.pdf",
+        "revision": "Dec 2025: “1.13% of gross wages, up to the social security cap of $184,500”",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "ESD news release Oct 29, 2025; Paid Leave paycheck insert 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Total premium 1.13% of gross wages up to the Social Security cap ($184,500). Employees pay 71.43% and employers 28.57%, so the employee deduction is 1.13% × 71.43% = 0.807159% of wages. Employers with fewer than 50 employees do not have to pay the employer share.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "WA PFML",
+    "name": "Washington Paid Family & Medical Leave",
+    "total_rate": 0.0113,
+    "employee_rate": 0.00807159,
+    "wage_cap": 184500,
+    "employee_share": 0.7143,
+    "employer_share": 0.2857,
+    "small_employer_threshold": 50
+  }
+}

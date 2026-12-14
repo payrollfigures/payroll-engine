@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "jurisdiction": "GA",
+    "topic": "Georgia income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Georgia Department of Revenue – 2026 Employer’s Withholding Tax Guide",
+        "url": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-september-2026/download",
+        "revision": "Revised September 2026 (Percentage Method Tables E and F, p. 51–52; What’s New for 2026, p. 3)",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Revenue – Employer’s Tax Guide page (lists the 2026 guide; no 2027 guide posted)",
+        "url": "https://dor.georgia.gov/employers-tax-guide",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Revenue – Form G-4 Employee’s Withholding Allowance Certificate",
+        "url": "https://dor.georgia.gov/document/form/tsdemployeeswithholdingallowancecertificateg-4pdf/download",
+        "revision": "G-4 (Rev. 06/03/26)",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Labor – Minimum Wage",
+        "url": "https://dol.georgia.gov/minimum-wage",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Governor of Georgia – HB 463 (2026), Georgia Economic Growth and Tax Relief Act",
+        "url": "https://gov.georgia.gov/document/2026-signed-legislation/hb-463/download",
+        "revision": "Signed May 11, 2026; 0.125-point annual cuts from Jan 1, 2027, conditional on the December 1 tests",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 Employer’s Withholding Tax Guide not yet published; all 2026 figures (4.99% rate, $15,000/$30,000 standard deduction, $5,000 allowance, Table E per-period amounts, supplemental rate) carried forward. HB 463 would set 4.865% and $15,375/$30,750 for 2027 if the December 1, 2026 revenue tests are met; no determination had been published by Dec 13, 2026.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pending: the 2027 guide is not published. As of Dec 13, 2026 the Georgia DOR Employer’s Tax Guide page lists only the 2026 guide (revised September 2026). HB 463 schedules 4.865% and a $15,375/$30,750 deduction for 2027, but the step is delayed a year if any of three December 1 revenue tests fails; the Office of Planning and Budget had published no determination by Dec 13, 2026. Every 2026 figure is carried forward unchanged until the determination or the 2027 guide is out. Minimum wage: no change to the $5.15 state rate or the federal $7.25 found.",
+    "status": "pending"
+  },
+  "data": {
+    "rate": 0.0499,
+    "supplemental_rate": 0.0499,
+    "standard_deduction_annual": {
+      "single": 15000,
+      "mfj_one_income": 30000,
+      "mfs_or_mfj_both": 15000,
+      "hoh": 15000
+    },
+    "allowance_annual": 5000,
+    "table_e": {
+      "weekly": {
+        "mfj": 576.92,
+        "single_hoh": 288.46,
+        "mfs": 288.46,
+        "allowance": 96.15
+      },
+      "biweekly": {
+        "mfj": 1153.85,
+        "single_hoh": 576.92,
+        "mfs": 576.92,
+        "allowance": 192.31
+      },
+      "semimonthly": {
+        "mfj": 1250,
+        "single_hoh": 625,
+        "mfs": 625,
+        "allowance": 208.33
+      },
+      "monthly": {
+        "mfj": 2500,
+        "single_hoh": 1250,
+        "mfs": 1250,
+        "allowance": 416.67
+      },
+      "quarterly": {
+        "mfj": 7500,
+        "single_hoh": 3750,
+        "mfs": 3750,
+        "allowance": 1250
+      },
+      "semiannual": {
+        "mfj": 15000,
+        "single_hoh": 7500,
+        "mfs": 7500,
+        "allowance": 2500
+      },
+      "annual": {
+        "mfj": 30000,
+        "single_hoh": 15000,
+        "mfs": 15000,
+        "allowance": 5000
+      },
+      "daily": {
+        "mfj": 82.19,
+        "single_hoh": 41.1,
+        "mfs": 41.1,
+        "allowance": 13.7
+      }
+    },
+    "rate_before_change": 0.0519,
+    "rate_change_withholding_date": "2026-05-11",
+    "minimum_wage": 5.15,
+    "flsa_minimum_wage": 7.25,
+    "minimum_wage_note": "Georgia’s own minimum wage is $5.15 an hour (O.C.G.A. 34-4-3), but with limited exceptions the federal $7.25 applies, so most Georgia workers must be paid at least $7.25."
+  }
+}

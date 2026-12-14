@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "jurisdiction": "MD",
+    "topic": "Maryland Family and Medical Leave Insurance (FAMLI) contributions 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Maryland Department of Labor, FAMLI Division – Make contributions",
+        "url": "https://paidleave.maryland.gov/employers/make-contributions/",
+        "revision": "Checked Dec 13, 2026: 0.9% of wages up to the Social Security wage cap, split 0.45% / 0.45%, for wages paid Jan 1 – Dec 31, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Maryland Department of Labor – FAMLI Frequently Asked Contribution Questions",
+        "url": "https://paidleave.maryland.gov/files/famli-faqs-contributions-april-2026.pdf",
+        "revision": "April 2026: payroll deductions begin Jan 1, 2027; first quarterly payment due Apr 30, 2027",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "MD Labor FAMLI FAQ (April 2026): payroll deductions begin Jan 1, 2027, so none in 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "No FAMLI contributions in 2026: under the 2025 law (HB 102) payroll deductions begin on January 1, 2027. Nothing is withheld for 2026 (rate 0 in this file).",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "MD FAMLI",
+    "name": "Maryland Family and Medical Leave Insurance (not withheld in 2026)",
+    "total_rate": 0,
+    "employee_rate": 0,
+    "wage_cap": null
+  }
+}

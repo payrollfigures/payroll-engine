@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "jurisdiction": "GA",
+    "topic": "Georgia pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Georgia Department of Labor – Individuals FAQs: Fair Labor Standards Act (breaks and meal periods)",
+        "url": "https://dol.georgia.gov/faqs-individuals/individuals-faqs-fair-labor-standards-act",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Labor – Individuals FAQs: Laws and Regulations (final pay disputes)",
+        "url": "https://dol.georgia.gov/faqs-individuals/individuals-faqs-laws-and-regulations",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Labor – Employment Laws and Rules (O.C.G.A. Title 34)",
+        "url": "https://dol.georgia.gov/employment-laws-and-rules",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "GA DOL FAQs (current); O.C.G.A. 34-7-2 summarised",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Breaks and final pay read on the Georgia DOL FAQ pages. The pay-frequency entry summarises O.C.G.A. 34-7-2; the statute text itself was not re-read (the official code is hosted on LexisNexis and was not retrieved). Verify before relying on it.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "Under O.C.G.A. 34-7-2 most private employers must pay wages at least twice a month (semi-monthly), on dates they choose; farm, sawmill and turpentine work is exempt.",
+    "final_pay": "Georgia has no law setting a deadline for a final paycheck. Wages earned are still owed; the Georgia Department of Labor points workers with unpaid final wages to the US Department of Labor Wage and Hour Division or to small claims (Magistrate) court.",
+    "breaks": "Not required. Neither Georgia law nor the federal FLSA requires breaks or meal periods. If an employer gives short breaks (5 to 20 minutes), they must be paid; meal periods of 30 minutes or more can be unpaid if you are fully relieved of work."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "jurisdiction": "MN",
+    "topic": "Minnesota Paid Leave premium 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Minnesota DEED – Paid Leave Premium Rate Unchanged for 2027",
+        "url": "https://content.govdelivery.com/accounts/MNDEED/bulletins/422fdf7",
+        "revision": "Jul 31, 2026: the 0.88% rate for 2027 is the same as the current (2026) year",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Statutes § 268B.14 (premiums; wage cap; small employer rate)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/268B.14",
+        "revision": "Subd. 4: wage cap equals the Social Security maximum earnings",
+        "kind": "official"
+      },
+      {
+        "title": "SSA – Contribution and Benefit Base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "2026 base $184,500",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "DEED bulletin Jul 31, 2026; Minn. Stat. 268B.14",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Contributions started Jan 1, 2026 at 0.88% of covered wages. Employers may deduct up to 0.44% (half the standard rate) from employees; small employers pay a reduced total of 0.66% but the employee share is still at most 0.44%.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "MN Paid Leave",
+    "name": "Minnesota Paid Leave premium (employee share)",
+    "total_rate": 0.0088,
+    "employee_rate": 0.0044,
+    "wage_cap": 184500
+  }
+}

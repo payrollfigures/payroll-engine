@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "jurisdiction": "CO",
+    "topic": "Colorado FAMLI premium 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Colorado Department of Labor and Employment – FAMLI Business Brief: FAMLI & IRS Updates",
+        "url": "https://content.govdelivery.com/accounts/CODLE/bulletins/42ffc1a",
+        "revision": "Oct 21, 2026: \"The 2027 premium rate will be 0.86% of wages\", down from 0.88% in 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Colorado Department of Labor and Employment – FAMLI Business Brief: Q3 wage reports are due Oct 31",
+        "url": "https://content.govdelivery.com/accounts/CODLE/bulletins/42d3518",
+        "revision": "Sep 30, 2026: 2027 premium rate 0.86% effective Jan 1, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "SSA – Contribution and Benefit Base (premium wage cap)",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "2027 base $192,300",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "CDLE FAMLI Business Briefs (Sep 30 and Oct 21, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Total premium 0.86% of wages for 2027. Employers may deduct up to 50% of the premium from employee wages (C.R.S. 8-13.3-507), so the employee rate is 0.43%; premiums apply to wages up to the Social Security contribution and benefit base. The 50% share and the wage-base cap are statutory and were not re-read on famli.colorado.gov, which refused automated access on 13 Dec 2026. Employers with fewer than 10 employees owe no employer share but may still deduct the employee share. Local government employers that opted out are not covered. The calculator lets the user turn the deduction off for employers that pay the whole premium.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "CO FAMLI",
+    "name": "Colorado Paid Family and Medical Leave Insurance (FAMLI) premium",
+    "total_rate": 0.0086,
+    "employee_rate": 0.0043,
+    "wage_cap": 192300
+  }
+}

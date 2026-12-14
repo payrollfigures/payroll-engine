@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Federal unemployment tax (FUTA) 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "IRS Topic No. 759, Form 940 – Employer's Annual Federal Unemployment (FUTA) Tax Return",
+        "url": "https://www.irs.gov/taxtopics/tc759",
+        "revision": "Page last reviewed or updated Nov 9, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "IRS Instructions for Form 940",
+        "url": "https://www.irs.gov/instructions/i940",
+        "revision": "Instructions for Form 940 (2026)",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – FUTA credit reductions",
+        "url": "https://oui.doleta.gov/unemploy/futa_credit.asp",
+        "revision": "List updated each November for the current year",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "IRS Topic 759 (Nov 9, 2026); Form 940 instructions (2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "The 6.0% rate, the $7,000 per-employee wage base and the 5.4% maximum credit are set by statute (IRC 3301, 3306(b)(1), 3302) and have not changed since 2011; the IRS restates them in Topic 759 and the Form 940 instructions. Employers in a credit reduction state get a smaller credit and pay more; the Department of Labor names those states each November, so they are not listed here. 2027 Form 940 instructions are not published yet.",
+    "status": "verified"
+  },
+  "data": {
+    "rate": 0.06,
+    "wage_base": 7000,
+    "max_credit": 0.054
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "jurisdiction": "TX",
+    "topic": "Texas wage taxes and minimum wage 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "U.S. Department of Labor – State Minimum Wage Laws (Texas)",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+        "revision": "Last updated Nov 5, 2026: Texas $7.25, adopting the federal rate by reference; no scheduled change",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Wages for Tipped Employees",
+        "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+        "revision": "Last revised Nov 5, 2026: Texas cash wage $2.13, maximum tip credit $5.12, tipped employee = more than $20 a month in tips",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "US DOL state minimum wage and tipped minimum wage tables (Nov 5, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Texas has no state income tax on wages, so nothing is withheld for state income tax. The Texas Minimum Wage Act adopts the federal minimum wage by reference ($7.25 an hour) and excludes employment already covered by the federal FLSA. No change was scheduled for 2027 as of Dec 13, 2026. Texas agency pages (TWC, Comptroller) could not be loaded from our network on Dec 13, 2026; the figures here were confirmed on the U.S. Department of Labor tables.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 7.25,
+    "minimum_wage_note": "Texas adopts the federal minimum wage by reference. No increase is scheduled for 2027.",
+    "tipped_cash_wage": 2.13,
+    "max_tip_credit": 5.12,
+    "tipped_employee_monthly_tips": 20
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "jurisdiction": "OR",
+    "topic": "Paid Leave Oregon contributions 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Oregon Employment Department – Oregon Unemployment Insurance tax rates will decrease in 2027 (Paid Leave Oregon rate stays at 1%)",
+        "url": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2026-11-16-Press-Release-UI-tax-rates-decreasing-in-2027.pdf",
+        "revision": "Press release, Nov. 16, 2026: 1% total rate, employees pay 60%, maximum wage $192,300",
+        "kind": "official"
+      },
+      {
+        "title": "Paid Leave Oregon – Calculate your contribution",
+        "url": "https://paidleave.oregon.gov/employers/contributions-calculator.html",
+        "revision": "Checked Dec 13, 2026: 60% employee share of the 1% rate; under-25 employers exempt from the employer share",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "OED press release, Nov. 16, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "The total contribution rate is 1% of subject wages up to the Social Security taxable maximum ($192,300 for 2027). Employees pay 60% of it (0.6% of wages); employers with 25 or more employees pay the other 40%. Employers with fewer than 25 employees do not pay the employer share, but the employee share is still withheld.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "OR Paid Leave",
+    "name": "Paid Leave Oregon (employee contribution)",
+    "total_rate": 0.01,
+    "employee_rate": 0.006,
+    "wage_cap": 192300
+  }
+}

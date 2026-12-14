@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "jurisdiction": "OR",
+    "topic": "Oregon income tax withholding, statewide transit tax and Portland-area local taxes 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Oregon Department of Revenue – Oregon Withholding Tax Formulas, 150-206-436 (2026)",
+        "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
+        "revision": "150-206-436 (Rev. 12-31-25), effective January 1, 2026 – carried forward to 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Oregon Department of Revenue – Oregon Withholding Tax Formulas, 150-206-436 (2027)",
+        "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf",
+        "revision": "Checked Dec 13, 2026: not yet published (HTTP 404); 2027 tables 150-206-430 also not yet published",
+        "kind": "official"
+      },
+      {
+        "title": "Oregon Department of Revenue – Statewide Transit Tax",
+        "url": "https://www.oregon.gov/dor/programs/businesses/Pages/Statewide-Transit-Tax.aspx",
+        "revision": "Checked Dec 13, 2026: Measure 120 did not pass (May 19, 2026); continue to withhold 0.1%",
+        "kind": "official"
+      },
+      {
+        "title": "City of Portland Revenue Division – Personal tax (Metro SHS and Multnomah County PFA rates and thresholds)",
+        "url": "https://www.portland.gov/revenue/personal-tax",
+        "revision": "Checked Dec 13, 2026: Metro SHS thresholds 2027 $132,000 single / $211,000 joint; PFA increase in 2028",
+        "kind": "official"
+      },
+      {
+        "title": "City of Portland Revenue Division – Metro SHS and Multnomah County PFA payroll withholding",
+        "url": "https://www.portland.gov/revenue/withholding",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Multnomah County – Commissioners unanimously delay Preschool for All income tax increase for one year",
+        "url": "https://multco.us/news/news-release-multnomah-county-commissioners-unanimously-delay-preschool-all-income-tax",
+        "revision": "News release, Aug 27, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Oregon Bureau of Labor and Industries – Minimum wage schedule",
+        "url": "https://www.oregon.gov/boli/workers/Pages/minimum-wage-schedule.aspx",
+        "revision": "July 1, 2026 – June 30, 2027 rates; July 1, 2027 rate not yet announced",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 Oregon Withholding Tax Formulas not yet published (checked Dec 13, 2026). Carried forward from the 2026 formulas (150-206-436 Rev. 12-31-25): standard deductions, $263 exemption credit, $8,750 federal tax subtraction and its phase-out, and all four rate schedules. Transit, Metro SHS, PFA and minimum wage figures are 2027 figures read from the sources listed.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pending: the Department of Revenue had not published the 2027 Oregon Withholding Tax Formulas (150-206-436) or Tables (150-206-430) on Dec 13, 2026. Until it does, every income tax withholding figure in this file is the 2026 figure. Update this file when the 2027 formulas are out. The other figures are for 2027: the statewide transit tax stays at 0.1% (Measure 120 failed); Metro SHS thresholds are indexed to $132,000 single / $211,000 joint for 2027; the PFA rate increase was moved from January 1, 2027 to January 1, 2028, so the 2027 PFA rates and thresholds are unchanged; employer withholding for both taxes still starts at $200,000 of wages. Minimum wage: the July 1, 2026 rates apply until June 30, 2027; the July 1, 2027 rate is set by BOLI by April 30, 2027.",
+    "status": "pending"
+  },
+  "data": {
+    "withholding": {
+      "standard_deduction": { "single": 2910, "married": 5820 },
+      "exemption_credit": 263,
+      "low_wage_limit": 50000,
+      "married_schedule_min_allowances": 3,
+      "allowances_zero_over": { "single": 100000, "married": 200000 },
+      "federal_subtraction_phase_out": {
+        "single": [
+          { "wages_at_least": 0, "max": 8750 },
+          { "wages_at_least": 125000, "max": 7000 },
+          { "wages_at_least": 130000, "max": 5250 },
+          { "wages_at_least": 135000, "max": 3500 },
+          { "wages_at_least": 140000, "max": 1750 },
+          { "wages_at_least": 145000, "max": 0 }
+        ],
+        "married": [
+          { "wages_at_least": 0, "max": 8750 },
+          { "wages_at_least": 250000, "max": 7000 },
+          { "wages_at_least": 260000, "max": 5250 },
+          { "wages_at_least": 270000, "max": 3500 },
+          { "wages_at_least": 280000, "max": 1750 },
+          { "wages_at_least": 290000, "max": 0 }
+        ]
+      },
+      "tables": {
+        "under_50k": {
+          "single": [
+            { "over": 0, "base": 263, "rate": 0.0475 },
+            { "over": 4550, "base": 479, "rate": 0.0675 },
+            { "over": 11400, "base": 941, "rate": 0.0875 }
+          ],
+          "married": [
+            { "over": 0, "base": 263, "rate": 0.0475 },
+            { "over": 9100, "base": 695, "rate": 0.0675 },
+            { "over": 22800, "base": 1620, "rate": 0.0875 }
+          ]
+        },
+        "50k_and_over": {
+          "single": [
+            { "over": 11400, "base": 678, "rate": 0.0875 },
+            { "over": 125000, "base": 10618, "rate": 0.099 }
+          ],
+          "married": [
+            { "over": 22800, "base": 1357, "rate": 0.0875 },
+            { "over": 250000, "base": 21237, "rate": 0.099 }
+          ]
+        }
+      },
+      "supplemental_rate": 0.08,
+      "no_certificate_rate": 0.08
+    },
+    "transit": { "rate": 0.001 },
+    "paid_leave_small_employer_under": 25,
+    "metro_shs": {
+      "rate": 0.01,
+      "threshold": { "single": 132000, "joint": 211000 },
+      "withholding_threshold": 200000,
+      "withholding_rate": 0.01
+    },
+    "pfa": {
+      "tiers": [
+        { "rate": 0.015, "threshold": { "single": 125000, "joint": 200000 } },
+        { "rate": 0.015, "threshold": { "single": 250000, "joint": 400000 } }
+      ],
+      "withholding_threshold": 200000,
+      "withholding_table": [
+        { "over": 200000, "base": 0, "rate": 0.015 },
+        { "over": 400000, "base": 3000, "rate": 0.03 }
+      ],
+      "rate_increase_note": "The 0.8% increase that was scheduled for January 1, 2027 now takes effect January 1, 2028 (Multnomah County Board, August 27, 2026)."
+    },
+    "minimum_wage": 15.55,
+    "minimum_wage_portland_metro": 16.8,
+    "minimum_wage_nonurban": 14.55,
+    "minimum_wage_note": "Standard rate from July 1, 2026 through June 30, 2027. The July 1, 2027 rate is set by BOLI by April 30, 2027 from the CPI; the Portland metro rate is $1.25 above the standard rate and the nonurban rate $1 below it."
+  }
+}

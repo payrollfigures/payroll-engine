@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "jurisdiction": "AZ",
+    "topic": "Arizona income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Arizona Department of Revenue – Form A-4, Employee’s Arizona Withholding Election (2026)",
+        "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4_f.pdf",
+        "revision": "2026 Form A-4",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Department of Revenue – Form A-4 Employer’s Instructions (2026)",
+        "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4i.pdf",
+        "revision": "2026 Form A-4 instructions",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Department of Revenue – Withholding Forms (no 2027 Form A-4 listed)",
+        "url": "https://azdor.gov/forms/withholding-forms",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Department of Revenue – Withholding FAQs",
+        "url": "https://azdor.gov/business/withholding-tax/withholding-faqs",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Department of Revenue – Withholding Tax (Individual): 2.5% rate for 2023 and later, 2.0% default withholding",
+        "url": "https://azdor.gov/individuals/withholding-tax-individual",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Revised Statutes § 43-401 – Withholding tax; rates; election by employee",
+        "url": "https://www.azleg.gov/ars/43/00401.htm",
+        "revision": "Current statute text, read Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Industrial Commission of Arizona – 2027 Fair Wages and Healthy Families Act poster",
+        "url": "https://www.azica.gov/sites/default/files/2026-09/2027%20THE%20FAIR%20WAGES%20AND%20HEALTHY%20FAMILIES%20ACT_1.pdf",
+        "revision": "Effective January 1, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Arizona Department of Revenue – Form WEC Employee Withholding Exemption Certificate (residents of CA, IN, OR, VA)",
+        "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2025_WECi.pdf",
+        "revision": "2025 Form WEC instructions",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "No 2027 Form A-4 published as of Dec 13, 2026; the 2026 A-4 percentages (0.5%–3.5% in 0.5-point steps, zero election), the 2.0% default and the 2.5% income tax rate carried forward. 2027 minimum wage $15.65 from the ICA 2027 poster.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Arizona withholding is not a tax calculation: the employee elects on Form A-4 a percentage of gross taxable wages (0.5%, 1.0%, 1.5%, 2.0%, 2.5%, 3.0% or 3.5%), may add an extra dollar amount per paycheck, or may elect zero if no Arizona liability is expected (renewed each year by Feb 15). No A-4 within 5 days of hire, or a zero election not renewed: 2.0% default. \"Gross taxable wages\" are the wages that will be in federal Form W-2 box 1 (IRC 3401 wages), i.e. after pre-tax 401(k), Section 125 premiums and cafeteria-plan HSA contributions. Bonuses are wages under ARS 43-401(A) and take the same elected percentage; ADOR publishes no separate flat supplemental rate. The income tax itself is a flat 2.5% for 2023 and later. No 2027 Form A-4 was listed by ADOR as of Dec 13, 2026, so the 2026 election percentages and default are carried forward. azdor.gov and azica.gov answered our automated fetches with a bot check (HTTP 403), so the PDFs could not be opened directly; the figures were confirmed from the search-index text of those official documents and agree with the statute (ARS 43-401: the employee elects, the default is set by the department). Open the PDFs by hand and set status to \"verified\" once confirmed.",
+    "status": "pending"
+  },
+  "data": {
+    "income_tax_rate": 0.025,
+    "withholding_percentages": [
+      0.005,
+      0.01,
+      0.015,
+      0.02,
+      0.025,
+      0.03,
+      0.035
+    ],
+    "default_percentage": 0.02,
+    "zero_election": true,
+    "minimum_wage": 15.65,
+    "minimum_wage_note": "Statewide from Jan 1, 2027, as printed on the Industrial Commission’s 2027 poster (indexed each year to inflation). Flagstaff sets a higher local minimum."
+  }
+}

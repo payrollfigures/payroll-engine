@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Self-employment tax (Schedule SE) 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "IRS Topic No. 554, Self-employment tax",
+        "url": "https://www.irs.gov/taxtopics/tc554",
+        "revision": "Page last reviewed or updated Nov 9, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "IRS Instructions for Schedule SE (Form 1040)",
+        "url": "https://www.irs.gov/instructions/i1040sse",
+        "revision": "2026 instructions, page updated Nov 4, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "IRS Form 1040-ES, Estimated Tax for Individuals",
+        "url": "https://www.irs.gov/forms-pubs/about-form-1040-es",
+        "revision": "Current revision",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "IRS Topic 554 (Nov 9, 2026); Schedule SE instructions (2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Rates and thresholds are statutory (IRC 1401, 1402) and stated in Topic 554: 12.4% Social Security plus 2.9% Medicare on 92.35% of net earnings, owed when net earnings from self-employment are $400 or more; half of the tax is deductible. Additional Medicare Tax thresholds are not indexed for inflation. The Social Security wage base for 2027 comes from the FICA data file (SSA). Draft 2027 Schedule SE not yet published.",
+    "status": "verified"
+  },
+  "data": {
+    "net_earnings_factor": 0.9235,
+    "social_security_rate": 0.124,
+    "medicare_rate": 0.029,
+    "minimum_net_earnings": 400,
+    "deductible_share": 0.5,
+    "additional_medicare": {
+      "rate": 0.009,
+      "threshold": { "single": 200000, "hoh": 200000, "mfj": 250000, "mfs": 125000 }
+    }
+  }
+}

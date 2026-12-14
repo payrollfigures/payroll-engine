@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "jurisdiction": "IN",
+    "topic": "Indiana state and county income tax withholding 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Departmental Notice #1 - Indiana County Tax Rates: Effective Jan. 1, 2026 (superseded; retrieved from Internet Archive copy of the DOR URL)",
+        "url": "https://web.archive.org/web/20260116121024/https://www.in.gov/dor/files/dn01.pdf",
+        "revision": "Effective Jan. 1, 2026 (R46 / 01-26)",
+        "kind": "official"
+      },
+      {
+        "title": "Departmental Notice #1 - How to Compute Withholding for State and County Income Tax; Indiana County Tax Rates: Effective Oct. 1, 2026 (current live version as of 13 Dec 2026)",
+        "url": "https://www.in.gov/dor/files/dn01.pdf",
+        "revision": "Effective Oct. 1, 2026 (R47 / 10-26)",
+        "kind": "official"
+      },
+      {
+        "title": "Departmental Notice #1 - Indiana County Tax Rates: Effective Oct. 1, 2025 (superseded; Internet Archive copy)",
+        "url": "https://web.archive.org/web/20251108221909/https://www.in.gov/dor/files/dn01.pdf",
+        "revision": "Effective Oct. 1, 2025 (R46 / 10-25)",
+        "kind": "official"
+      },
+      {
+        "title": "DOR Rates, Fees & Penalties page (Income tax rates)",
+        "url": "https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/",
+        "revision": "web page, retrieved 13 Dec 2026 (undated)",
+        "kind": "official"
+      },
+      {
+        "title": "Form WH-4, Employee's Withholding Exemption and County Status Certificate (State Form 48845)",
+        "url": "https://forms.in.gov/Download.aspx?id=2702",
+        "revision": "R10 / 8-23",
+        "kind": "official"
+      },
+      {
+        "title": "Indiana Department of Labor – Indiana Minimum Wage Law poster ($7.25 per hour)",
+        "url": "https://www.in.gov/dol/files/updated-pdfs-4-7-2026/Indiana2009MinimumWage.pdf",
+        "revision": "Poster file updated 4-7-2026; rate $7.25 since July 24, 2009",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Departmental Notice #1 R46 / 01-26 (county rates in effect 1 Jan 2026; state rate 2.95%)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "The 2026 state rate is 2.95% (DN#1 R46/01-26 and R47/10-26: “For 2026, the state adjusted gross income tax rate for individuals is 2.95%.”), not 3.00% (the 2025 rate). County rates are the ones in effect on 1 Jan 2026 (R46/01-26, which changed Carroll, Grant, Greene, Howard, Shelby and Union from the Oct. 1, 2025 table). On 1 Oct 2026 Boone changed from 1.70% to 1.71% (R47/10-26); this file keeps the 1 January rate for the whole year. The Jan. 2026 notice was read from the Internet Archive copy of DOR’s own URL because DOR overwrites dn01.pdf in place. DN#1: deduction constant = exemption amount × number claimed ÷ pay periods, rounded to cents, looked up separately for Table A ($1,000 × WH-4 line 5), Table B ($1,500 × line 6, and again $1,500 × line 7) and Table C ($3,000 × line 8); daily constants are annual ÷ 365 as printed. Taxable wages = gross wages for the period − total deduction constant; state tax = taxable × state rate; county tax = taxable × county rate; each rounded to cents (DN#1 example). One-time payments such as bonuses: withhold without exemptions. County: county of residence on 1 January; an employee living outside Indiana on 1 January pays the county of principal employment on 1 January. Indiana withholding wages are taken as federal taxable (Box 1) wages, so 401(k), Section 125 and HSA payroll deductions excluded federally are excluded (DN#1 does not address this).",
+    "status": "verified"
+  },
+  "data": {
+    "rate": 0.0295,
+    "personal_exemption": 1000,
+    "additional_dependent_exemption": 1500,
+    "first_time_dependent_exemption": 1500,
+    "adopted_dependent_exemption": 3000,
+    "daily_exemption_days": 365,
+    "minimum_wage": 7.25,
+    "minimum_wage_note": "Indiana Minimum Wage Law (IC 22-2-2), $7.25 since 24 July 2009; most employers are also covered by the same federal rate. No change announced for 2026.",
+    "county_rates_effective_from": "2026-01-01",
+    "county_rates_revision": "Departmental Notice #1, R46 / 01-26 (effective Jan. 1, 2026)",
+    "counties": [
+      {
+        "code": "01",
+        "id": "adams",
+        "name": "Adams",
+        "rate": 0.016
+      },
+      {
+        "code": "02",
+        "id": "allen",
+        "name": "Allen",
+        "rate": 0.0159
+      },
+      {
+        "code": "03",
+        "id": "bartholomew",
+        "name": "Bartholomew",
+        "rate": 0.0175
+      },
+      {
+        "code": "04",
+        "id": "benton",
+        "name": "Benton",
+        "rate": 0.0179
+      },
+      {
+        "code": "05",
+        "id": "blackford",
+        "name": "Blackford",
+        "rate": 0.025
+      },
+      {
+        "code": "06",
+        "id": "boone",
+        "name": "Boone",
+        "rate": 0.017
+      },
+      {
+        "code": "07",
+        "id": "brown",
+        "name": "Brown",
+        "rate": 0.025234
+      },
+      {
+        "code": "08",
+        "id": "carroll",
+        "name": "Carroll",
+        "rate": 0.024733
+      },
+      {
+        "code": "09",
+        "id": "cass",
+        "name": "Cass",
+        "rate": 0.0295
+      },
+      {
+        "code": "10",
+        "id": "clark",
+        "name": "Clark",
+        "rate": 0.02
+      },
+      {
+        "code": "11",
+        "id": "clay",
+        "name": "Clay",
+        "rate": 0.0235
+      },
+      {
+        "code": "12",
+        "id": "clinton",
+        "name": "Clinton",
+        "rate": 0.0265
+      },
+      {
+        "code": "13",
+        "id": "crawford",
+        "name": "Crawford",
+        "rate": 0.0165
+      },
+      {
+        "code": "14",
+        "id": "daviess",
+        "name": "Daviess",
+        "rate": 0.015
+      },
+      {
+        "code": "15",
+        "id": "dearborn",
+        "name": "Dearborn",
+        "rate": 0.014
+      },
+      {
+        "code": "16",
+        "id": "decatur",
+        "name": "Decatur",
+        "rate": 0.0245
+      },
+      {
+        "code": "17",
+        "id": "dekalb",
+        "name": "DeKalb",
+        "rate": 0.0213
+      },
+      {
+        "code": "18",
+        "id": "delaware",
+        "name": "Delaware",
+        "rate": 0.015
+      },
+      {
+        "code": "19",
+        "id": "dubois",
+        "name": "Dubois",
+        "rate": 0.012
+      },
+      {
+        "code": "20",
+        "id": "elkhart",
+        "name": "Elkhart",
+        "rate": 0.02
+      },
+      {
+        "code": "21",
+        "id": "fayette",
+        "name": "Fayette",
+        "rate": 0.0282
+      },
+      {
+        "code": "22",
+        "id": "floyd",
+        "name": "Floyd",
+        "rate": 0.0189
+      },
+      {
+        "code": "23",
+        "id": "fountain",
+        "name": "Fountain",
+        "rate": 0.021
+      },
+      {
+        "code": "24",
+        "id": "franklin",
+        "name": "Franklin",
+        "rate": 0.017
+      },
+      {
+        "code": "25",
+        "id": "fulton",
+        "name": "Fulton",
+        "rate": 0.0288
+      },
+      {
+        "code": "26",
+        "id": "gibson",
+        "name": "Gibson",
+        "rate": 0.013
+      },
+      {
+        "code": "27",
+        "id": "grant",
+        "name": "Grant",
+        "rate": 0.0275
+      },
+      {
+        "code": "28",
+        "id": "greene",
+        "name": "Greene",
+        "rate": 0.0235
+      },
+      {
+        "code": "29",
+        "id": "hamilton",
+        "name": "Hamilton",
+        "rate": 0.011
+      },
+      {
+        "code": "30",
+        "id": "hancock",
+        "name": "Hancock",
+        "rate": 0.0194
+      },
+      {
+        "code": "31",
+        "id": "harrison",
+        "name": "Harrison",
+        "rate": 0.01
+      },
+      {
+        "code": "32",
+        "id": "hendricks",
+        "name": "Hendricks",
+        "rate": 0.017
+      },
+      {
+        "code": "33",
+        "id": "henry",
+        "name": "Henry",
+        "rate": 0.0202
+      },
+      {
+        "code": "34",
+        "id": "howard",
+        "name": "Howard",
+        "rate": 0.0235
+      },
+      {
+        "code": "35",
+        "id": "huntington",
+        "name": "Huntington",
+        "rate": 0.0195
+      },
+      {
+        "code": "36",
+        "id": "jackson",
+        "name": "Jackson",
+        "rate": 0.021
+      },
+      {
+        "code": "37",
+        "id": "jasper",
+        "name": "Jasper",
+        "rate": 0.02864
+      },
+      {
+        "code": "38",
+        "id": "jay",
+        "name": "Jay",
+        "rate": 0.025
+      },
+      {
+        "code": "39",
+        "id": "jefferson",
+        "name": "Jefferson",
+        "rate": 0.0103
+      },
+      {
+        "code": "40",
+        "id": "jennings",
+        "name": "Jennings",
+        "rate": 0.025
+      },
+      {
+        "code": "41",
+        "id": "johnson",
+        "name": "Johnson",
+        "rate": 0.014
+      },
+      {
+        "code": "42",
+        "id": "knox",
+        "name": "Knox",
+        "rate": 0.017
+      },
+      {
+        "code": "43",
+        "id": "kosciusko",
+        "name": "Kosciusko",
+        "rate": 0.01
+      },
+      {
+        "code": "44",
+        "id": "lagrange",
+        "name": "LaGrange",
+        "rate": 0.0165
+      },
+      {
+        "code": "45",
+        "id": "lake",
+        "name": "Lake",
+        "rate": 0.015
+      },
+      {
+        "code": "46",
+        "id": "laporte",
+        "name": "LaPorte",
+        "rate": 0.0145
+      },
+      {
+        "code": "47",
+        "id": "lawrence",
+        "name": "Lawrence",
+        "rate": 0.0175
+      },
+      {
+        "code": "48",
+        "id": "madison",
+        "name": "Madison",
+        "rate": 0.0225
+      },
+      {
+        "code": "49",
+        "id": "marion",
+        "name": "Marion",
+        "rate": 0.0202
+      },
+      {
+        "code": "50",
+        "id": "marshall",
+        "name": "Marshall",
+        "rate": 0.0125
+      },
+      {
+        "code": "51",
+        "id": "martin",
+        "name": "Martin",
+        "rate": 0.025
+      },
+      {
+        "code": "52",
+        "id": "miami",
+        "name": "Miami",
+        "rate": 0.0254
+      },
+      {
+        "code": "53",
+        "id": "monroe",
+        "name": "Monroe",
+        "rate": 0.0214
+      },
+      {
+        "code": "54",
+        "id": "montgomery",
+        "name": "Montgomery",
+        "rate": 0.0265
+      },
+      {
+        "code": "55",
+        "id": "morgan",
+        "name": "Morgan",
+        "rate": 0.0272
+      },
+      {
+        "code": "56",
+        "id": "newton",
+        "name": "Newton",
+        "rate": 0.01
+      },
+      {
+        "code": "57",
+        "id": "noble",
+        "name": "Noble",
+        "rate": 0.0175
+      },
+      {
+        "code": "58",
+        "id": "ohio",
+        "name": "Ohio",
+        "rate": 0.02
+      },
+      {
+        "code": "59",
+        "id": "orange",
+        "name": "Orange",
+        "rate": 0.0175
+      },
+      {
+        "code": "60",
+        "id": "owen",
+        "name": "Owen",
+        "rate": 0.025
+      },
+      {
+        "code": "61",
+        "id": "parke",
+        "name": "Parke",
+        "rate": 0.0265
+      },
+      {
+        "code": "62",
+        "id": "perry",
+        "name": "Perry",
+        "rate": 0.014
+      },
+      {
+        "code": "63",
+        "id": "pike",
+        "name": "Pike",
+        "rate": 0.012
+      },
+      {
+        "code": "64",
+        "id": "porter",
+        "name": "Porter",
+        "rate": 0.005
+      },
+      {
+        "code": "65",
+        "id": "posey",
+        "name": "Posey",
+        "rate": 0.0145
+      },
+      {
+        "code": "66",
+        "id": "pulaski",
+        "name": "Pulaski",
+        "rate": 0.0285
+      },
+      {
+        "code": "67",
+        "id": "putnam",
+        "name": "Putnam",
+        "rate": 0.023
+      },
+      {
+        "code": "68",
+        "id": "randolph",
+        "name": "Randolph",
+        "rate": 0.03
+      },
+      {
+        "code": "69",
+        "id": "ripley",
+        "name": "Ripley",
+        "rate": 0.0238
+      },
+      {
+        "code": "70",
+        "id": "rush",
+        "name": "Rush",
+        "rate": 0.0215
+      },
+      {
+        "code": "71",
+        "id": "st_joseph",
+        "name": "St. Joseph",
+        "rate": 0.0175
+      },
+      {
+        "code": "72",
+        "id": "scott",
+        "name": "Scott",
+        "rate": 0.0216
+      },
+      {
+        "code": "73",
+        "id": "shelby",
+        "name": "Shelby",
+        "rate": 0.017
+      },
+      {
+        "code": "74",
+        "id": "spencer",
+        "name": "Spencer",
+        "rate": 0.008
+      },
+      {
+        "code": "75",
+        "id": "starke",
+        "name": "Starke",
+        "rate": 0.0171
+      },
+      {
+        "code": "76",
+        "id": "steuben",
+        "name": "Steuben",
+        "rate": 0.0199
+      },
+      {
+        "code": "77",
+        "id": "sullivan",
+        "name": "Sullivan",
+        "rate": 0.017
+      },
+      {
+        "code": "78",
+        "id": "switzerland",
+        "name": "Switzerland",
+        "rate": 0.0145
+      },
+      {
+        "code": "79",
+        "id": "tippecanoe",
+        "name": "Tippecanoe",
+        "rate": 0.0128
+      },
+      {
+        "code": "80",
+        "id": "tipton",
+        "name": "Tipton",
+        "rate": 0.026
+      },
+      {
+        "code": "81",
+        "id": "union",
+        "name": "Union",
+        "rate": 0.0275
+      },
+      {
+        "code": "82",
+        "id": "vanderburgh",
+        "name": "Vanderburgh",
+        "rate": 0.0125
+      },
+      {
+        "code": "83",
+        "id": "vermillion",
+        "name": "Vermillion",
+        "rate": 0.015
+      },
+      {
+        "code": "84",
+        "id": "vigo",
+        "name": "Vigo",
+        "rate": 0.02
+      },
+      {
+        "code": "85",
+        "id": "wabash",
+        "name": "Wabash",
+        "rate": 0.029
+      },
+      {
+        "code": "86",
+        "id": "warren",
+        "name": "Warren",
+        "rate": 0.0212
+      },
+      {
+        "code": "87",
+        "id": "warrick",
+        "name": "Warrick",
+        "rate": 0.01
+      },
+      {
+        "code": "88",
+        "id": "washington",
+        "name": "Washington",
+        "rate": 0.02
+      },
+      {
+        "code": "89",
+        "id": "wayne",
+        "name": "Wayne",
+        "rate": 0.0125
+      },
+      {
+        "code": "90",
+        "id": "wells",
+        "name": "Wells",
+        "rate": 0.021
+      },
+      {
+        "code": "91",
+        "id": "white",
+        "name": "White",
+        "rate": 0.0232
+      },
+      {
+        "code": "92",
+        "id": "whitley",
+        "name": "Whitley",
+        "rate": 0.016829
+      }
+    ]
+  }
+}

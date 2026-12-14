@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "jurisdiction": "MN",
+    "topic": "Minnesota income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Minnesota Department of Revenue – 2027 Minnesota Income Tax Withholding Instruction Booklet and Tax Tables (Computer Formula, p. 34)",
+        "url": "https://www.revenue.state.mn.us/sites/default/files/2026-12/wh-inst-27.pdf",
+        "revision": "2027 booklet, \"Start using this booklet Jan. 1, 2027\"",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Department of Revenue – Form W-4MN, Minnesota Employee Withholding Certificate",
+        "url": "https://www.revenue.state.mn.us/sites/default/files/2026-04/w-4mn.pdf",
+        "revision": "2026 W-4MN, Rev. 4/26 (latest posted as of Dec 13, 2026)",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Department of Labor and Industry – Minimum wage in Minnesota",
+        "url": "https://www.dli.mn.gov/business/employment-practices/minimum-wage-minnesota",
+        "revision": "Checked Dec 13, 2026: $11.87 from Jan 1, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – State minimum wage laws (Minnesota overtime after 48 hours)",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 Minnesota Withholding Instruction Booklet, Computer Formula",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Computer Formula: annualize wages (daily pay uses 360 periods), subtract $5,500 per W-4MN allowance, apply the single or married chart, divide by the periods. The booklet says the employer 'may' round the result to the nearest dollar; this calculator does not round (cents only). 'Married, but withhold at higher Single rate' uses the single chart. With no W-4MN on file, employers withhold as single with zero allowances. Supplemental payments listed separately may be withheld at the flat 6.25%. Minnesota has not adopted the 2025 federal H.R. 1 changes for withholding.",
+    "status": "verified"
+  },
+  "data": {
+    "allowance": 5500,
+    "daily_periods": 360,
+    "tables": {
+      "single": [
+        { "over": 0, "base": 0, "rate": 0 },
+        { "over": 4800, "base": 0, "rate": 0.0535 },
+        { "over": 39190, "base": 1839.87, "rate": 0.068 },
+        { "over": 117780, "base": 7183.99, "rate": 0.0785 },
+        { "over": 214540, "base": 14779.65, "rate": 0.0985 }
+      ],
+      "married": [
+        { "over": 0, "base": 0, "rate": 0 },
+        { "over": 15100, "base": 0, "rate": 0.0535 },
+        { "over": 65380, "base": 2689.98, "rate": 0.068 },
+        { "over": 214850, "base": 12853.94, "rate": 0.0785 },
+        { "over": 363990, "base": 24561.43, "rate": 0.0985 }
+      ]
+    },
+    "supplemental_rate": 0.0625,
+    "minimum_wage": 11.87,
+    "training_wage": 9.68,
+    "minimum_wage_note": "Statewide rate for all employers from Jan 1, 2027 (inflation-adjusted). A 90-day training wage applies to workers under 20. Minneapolis and St. Paul set higher local minimums.",
+    "state_overtime_after_hours": 48
+  }
+}

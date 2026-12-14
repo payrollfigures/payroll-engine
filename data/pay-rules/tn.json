@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "jurisdiction": "TN",
+    "topic": "Tennessee pay frequency, final pay, breaks and employee payroll deductions",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "U.S. Department of Labor – State Payday Requirements (Tennessee: semi-monthly)",
+        "url": "https://www.dol.gov/agencies/whd/state/payday",
+        "revision": "Updated Jan 1, 2023",
+        "kind": "official"
+      },
+      {
+        "title": "Tennessee Department of Labor and Workforce Development – Wages, Fringe Benefits, Paychecks & Breaks",
+        "url": "https://www.tn.gov/workforce/employees/labor-laws/labor-laws-redirect/wages-breaks.html",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; wording taken from the agency's search listing",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Length of Meal Period Required under State Law (Tennessee)",
+        "url": "https://www.dol.gov/agencies/whd/state/meal-breaks",
+        "revision": "Revised Jan 1, 2023",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Paid Rest Period Requirements Under State Law",
+        "url": "https://www.dol.gov/agencies/whd/state/rest-periods",
+        "revision": "Revised Jan 1, 2023: Tennessee not listed (“States not listed do not require paid rest periods”)",
+        "kind": "official"
+      },
+      {
+        "title": "Tennessee Department of Revenue – Hall Income Tax",
+        "url": "https://www.tn.gov/revenue/taxes/hall-income-tax.html",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; repeal for tax periods beginning on or after Jan 1, 2021 taken from the agency's search listing",
+        "kind": "official"
+      },
+      {
+        "title": "Tennessee Department of Revenue – GEN-34: Income Tax Withholding",
+        "url": "https://revenue.support.tn.gov/hc/en-us/articles/360057595051-GEN-34-Income-Tax-Withholding",
+        "revision": "Could not be loaded from our network on Dec 13, 2026; wording taken from the agency's search listing",
+        "kind": "official"
+      },
+      {
+        "title": "Tennessee Department of Revenue – Professional Privilege Tax",
+        "url": "https://www.tn.gov/revenue/taxes/professional-privilege-tax.html",
+        "revision": "Could not be loaded from our network on Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "US DOL state tables (Jan 1, 2023); TN Labor and TN Revenue pages via search listing only",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pay frequency (semi-monthly) and the meal break were confirmed on U.S. Department of Labor pages. The final-pay rule (T.C.A. 50-2-103(g)), the Hall tax repeal, the no-withholding statement and the professional privilege tax come from tn.gov pages that could not be loaded from our network on Dec 13, 2026; they match the agencies' search listings but are still to be checked on the pages themselves. Search listings also suggest T.C.A. 50-2-103(a) sets a monthly minimum with semi-monthly deadlines, and that a 2024 bill (HB1958) proposed changes to the section: to be checked against the current statute.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "Regular paydays at least twice a month (the U.S. Department of Labor lists Tennessee as a semi-monthly state).",
+    "final_pay": "Whether you quit or are fired, your final pay is due by the next regular payday or within 21 days of leaving, whichever is later.",
+    "breaks": "A 30-minute meal break if you are scheduled to work 6 hours or more in a row, not scheduled during or before your first hour of work. Workplaces that by their nature give ample chance to rest or eat are exempt. No paid rest breaks are required.",
+    "employee_payroll_taxes": "None. Tennessee does not tax wages, so there is no state withholding, and unemployment insurance premiums are paid by employers. The professional privilege tax is billed to certain licensed professionals once a year; it is not a paycheck deduction."
+  }
+}

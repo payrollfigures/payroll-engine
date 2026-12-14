@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "jurisdiction": "MD",
+    "topic": "Maryland state and local income tax withholding 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Comptroller of Maryland – Maryland Employer Withholding Guide (percentage method, effective January 2026)",
+        "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
+        "revision": "Revised December 2025; standard deduction $3,400, exemption $3,200, state withholding rates 4.75%–6.50%",
+        "kind": "official"
+      },
+      {
+        "title": "Comptroller of Maryland – Maryland Income Tax Rates and Brackets (local income tax rates by county)",
+        "url": "https://services.marylandcomptroller.gov/taxes/en/maryland-income-tax-rates-and-brackets?id=kb_article_view&sysparm_article=KB0010014",
+        "revision": "KB0010014, checked Dec 13, 2026 (lists the 2025 and 2026 tax years)",
+        "kind": "official"
+      },
+      {
+        "title": "Comptroller of Maryland, Central Payroll Bureau – 2026 Maryland State and Local Income Tax Withholding Information",
+        "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+        "revision": "Memo dated Feb 4, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Comptroller of Maryland – Tax Alert: Changes to standard and itemized deductions and to state and local income tax rates from the 2025 Legislative Session",
+        "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/alerts/tax-alert-changes-to-standard-and-itemized-deductions-and-to-state-and-local-income-tax-rates-from-the-2025-legislative-session.pdf",
+        "revision": "Revised December 22, 2025",
+        "kind": "official"
+      },
+      {
+        "title": "Comptroller of Maryland – 2026 withholding exemption certificate instructions and Personal Exemptions Worksheet (exemption value by federal AGI)",
+        "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/forms/withholding/2026-instructions-mw507.pdf",
+        "revision": "2026 form, page 2 worksheet",
+        "kind": "official"
+      },
+      {
+        "title": "Maryland Department of Labor – Maryland Minimum Wage and Overtime Law",
+        "url": "https://www.labor.maryland.gov/labor/wages/wagehrfacts.shtml",
+        "revision": "Checked Dec 13, 2026: $15 per hour; county rates as of Jul 1, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Maryland Employer Withholding Guide (Revised December 2025) and the Comptroller local rate table for tax year 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Percentage method: wages − standard deduction − (MW507 exemptions × one exemption) = taxable income, using the per-period amounts printed in the guide (the daily amounts are per day and the daily brackets are the annual brackets ÷ 364, as printed). By law the withholding schedule ignores the state rates below 4.75%, so it starts at 4.75%. Local tax = county rate × the same taxable income; Anne Arundel (marginal brackets) and Frederick (rate set by income band and applied to all taxable income) are graduated. Nonresidents pay the 2.25% special nonresident tax instead of a county rate. Nothing is withheld when gross wages are under the printed minimum ($5,000 a year). Lump-sum annual bonus: 6.50% state plus the county's highest rate.",
+    "status": "verified"
+  },
+  "data": {
+    "standard_deduction": 3400,
+    "exemption": 3200,
+    "per_period": {
+      "1": {
+        "standard_deduction": 3400,
+        "exemption": 3200,
+        "min_wages": 5000,
+        "bracket_divisor": 1
+      },
+      "4": {
+        "standard_deduction": 850,
+        "exemption": 800,
+        "min_wages": 1250,
+        "bracket_divisor": 4
+      },
+      "12": {
+        "standard_deduction": 283.33,
+        "exemption": 266.67,
+        "min_wages": 417,
+        "bracket_divisor": 12
+      },
+      "24": {
+        "standard_deduction": 141.66,
+        "exemption": 133.33,
+        "min_wages": 208,
+        "bracket_divisor": 24
+      },
+      "26": {
+        "standard_deduction": 130.76,
+        "exemption": 123.08,
+        "min_wages": 192,
+        "bracket_divisor": 26
+      },
+      "52": {
+        "standard_deduction": 65.38,
+        "exemption": 61.54,
+        "min_wages": 96,
+        "bracket_divisor": 52
+      },
+      "260": {
+        "standard_deduction": 9.31,
+        "exemption": 8.77,
+        "min_wages": 13.7,
+        "bracket_divisor": 364
+      }
+    },
+    "min_wages_annual": 5000,
+    "brackets": {
+      "single": [
+        {
+          "over": 0,
+          "rate": 0.0475
+        },
+        {
+          "over": 100000,
+          "rate": 0.05
+        },
+        {
+          "over": 125000,
+          "rate": 0.0525
+        },
+        {
+          "over": 150000,
+          "rate": 0.055
+        },
+        {
+          "over": 250000,
+          "rate": 0.0575
+        },
+        {
+          "over": 500000,
+          "rate": 0.0625
+        },
+        {
+          "over": 1000000,
+          "rate": 0.065
+        }
+      ],
+      "joint": [
+        {
+          "over": 0,
+          "rate": 0.0475
+        },
+        {
+          "over": 150000,
+          "rate": 0.05
+        },
+        {
+          "over": 175000,
+          "rate": 0.0525
+        },
+        {
+          "over": 225000,
+          "rate": 0.055
+        },
+        {
+          "over": 300000,
+          "rate": 0.0575
+        },
+        {
+          "over": 600000,
+          "rate": 0.0625
+        },
+        {
+          "over": 1200000,
+          "rate": 0.065
+        }
+      ]
+    },
+    "return_bottom_brackets": [
+      {
+        "over": 0,
+        "rate": 0.02
+      },
+      {
+        "over": 1000,
+        "rate": 0.03
+      },
+      {
+        "over": 2000,
+        "rate": 0.04
+      },
+      {
+        "over": 3000,
+        "rate": 0.0475
+      }
+    ],
+    "bonus_state_rate": 0.065,
+    "exemption_value": {
+      "single": [
+        {
+          "fagi_over": 100000,
+          "value": 1600
+        },
+        {
+          "fagi_over": 125000,
+          "value": 800
+        },
+        {
+          "fagi_over": 150000,
+          "value": 0
+        }
+      ],
+      "joint": [
+        {
+          "fagi_over": 150000,
+          "value": 1600
+        },
+        {
+          "fagi_over": 175000,
+          "value": 800
+        },
+        {
+          "fagi_over": 200000,
+          "value": 0
+        }
+      ]
+    },
+    "age65_blind_amount": 1000,
+    "nonresident_rate": 0.0225,
+    "no_certificate_local_rate": 0.033,
+    "local_rate_cap": 0.033,
+    "counties": [
+      {
+        "id": "allegany",
+        "name": "Allegany County",
+        "rate": 0.032
+      },
+      {
+        "id": "anne_arundel",
+        "name": "Anne Arundel County",
+        "graduated": {
+          "method": "marginal",
+          "single": [
+            {
+              "over": 0,
+              "rate": 0.027
+            },
+            {
+              "over": 50000,
+              "rate": 0.0294
+            },
+            {
+              "over": 400000,
+              "rate": 0.032
+            }
+          ],
+          "joint": [
+            {
+              "over": 0,
+              "rate": 0.027
+            },
+            {
+              "over": 75000,
+              "rate": 0.0294
+            },
+            {
+              "over": 480000,
+              "rate": 0.032
+            }
+          ]
+        }
+      },
+      {
+        "id": "baltimore_city",
+        "name": "Baltimore City",
+        "rate": 0.032
+      },
+      {
+        "id": "baltimore_county",
+        "name": "Baltimore County",
+        "rate": 0.032
+      },
+      {
+        "id": "calvert",
+        "name": "Calvert County",
+        "rate": 0.032
+      },
+      {
+        "id": "caroline",
+        "name": "Caroline County",
+        "rate": 0.032
+      },
+      {
+        "id": "carroll",
+        "name": "Carroll County",
+        "rate": 0.0303
+      },
+      {
+        "id": "cecil",
+        "name": "Cecil County",
+        "rate": 0.0274
+      },
+      {
+        "id": "charles",
+        "name": "Charles County",
+        "rate": 0.0303
+      },
+      {
+        "id": "dorchester",
+        "name": "Dorchester County",
+        "rate": 0.033
+      },
+      {
+        "id": "frederick",
+        "name": "Frederick County",
+        "graduated": {
+          "method": "whole",
+          "single": [
+            {
+              "over": 0,
+              "rate": 0.0225
+            },
+            {
+              "over": 25000,
+              "rate": 0.0275
+            },
+            {
+              "over": 50000,
+              "rate": 0.0296
+            },
+            {
+              "over": 150000,
+              "rate": 0.032
+            }
+          ],
+          "joint": [
+            {
+              "over": 0,
+              "rate": 0.0225
+            },
+            {
+              "over": 25000,
+              "rate": 0.0275
+            },
+            {
+              "over": 100000,
+              "rate": 0.0296
+            },
+            {
+              "over": 250000,
+              "rate": 0.032
+            }
+          ]
+        }
+      },
+      {
+        "id": "garrett",
+        "name": "Garrett County",
+        "rate": 0.0265
+      },
+      {
+        "id": "harford",
+        "name": "Harford County",
+        "rate": 0.0306
+      },
+      {
+        "id": "howard",
+        "name": "Howard County",
+        "rate": 0.032
+      },
+      {
+        "id": "kent",
+        "name": "Kent County",
+        "rate": 0.033
+      },
+      {
+        "id": "montgomery",
+        "name": "Montgomery County",
+        "rate": 0.032
+      },
+      {
+        "id": "prince_georges",
+        "name": "Prince George's County",
+        "rate": 0.032
+      },
+      {
+        "id": "queen_annes",
+        "name": "Queen Anne's County",
+        "rate": 0.032
+      },
+      {
+        "id": "st_marys",
+        "name": "St. Mary's County",
+        "rate": 0.032
+      },
+      {
+        "id": "somerset",
+        "name": "Somerset County",
+        "rate": 0.032
+      },
+      {
+        "id": "talbot",
+        "name": "Talbot County",
+        "rate": 0.024
+      },
+      {
+        "id": "washington",
+        "name": "Washington County",
+        "rate": 0.0295
+      },
+      {
+        "id": "wicomico",
+        "name": "Wicomico County",
+        "rate": 0.032
+      },
+      {
+        "id": "worcester",
+        "name": "Worcester County",
+        "rate": 0.0225
+      }
+    ],
+    "minimum_wage": 15,
+    "minimum_wage_note": "Statewide rate since Jan 1, 2025. Howard, Montgomery and Prince George's counties set higher local rates each Jul 1."
+  }
+}

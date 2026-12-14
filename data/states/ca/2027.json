@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "jurisdiction": "CA",
+    "topic": "California income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "EDD – 2027 Withholding Schedules, Method B (exact calculation)",
+        "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/27methb.pdf",
+        "revision": "2027 Withholding Schedules – Method B (PDF dated Nov 5, 2026)",
+        "kind": "official"
+      },
+      {
+        "title": "EDD – California Employer’s Guide (DE 44)",
+        "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "EDD – Employee’s Withholding Allowance Certificate (DE 4)",
+        "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de4.pdf",
+        "kind": "official"
+      },
+      {
+        "title": "California DIR – News Release 2026-66: 2027 minimum wage",
+        "url": "https://dir.ca.gov/DIRNews/2026/2026-66.html",
+        "revision": "Aug 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 Withholding Schedules – Method B (PDF dated Nov 5, 2026)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Method B rates are the withholding-schedule rates (1.1% to 14.63%) as printed by the EDD, which include the 1% Mental Health Services Tax above $1 million. California does not exclude HSA contributions from taxable wages. 401(k) deferrals and Section 125 deductions are excluded.",
+    "status": "verified"
+  },
+  "data": {
+    "low_income_exemption": {
+      "single": 19528,
+      "married_0_1": 19528,
+      "married_2plus": 39056,
+      "hoh": 39056
+    },
+    "estimated_deduction_per_allowance": 1000,
+    "standard_deduction": {
+      "single": 5900,
+      "married_0_1": 5900,
+      "married_2plus": 11800,
+      "hoh": 11800
+    },
+    "exemption_credit_per_allowance": 173.8,
+    "tables": {
+      "single": [
+        {
+          "over": 0,
+          "base": 0,
+          "rate": 0.011
+        },
+        {
+          "over": 11456,
+          "base": 126.02,
+          "rate": 0.022
+        },
+        {
+          "over": 27157,
+          "base": 471.44,
+          "rate": 0.044
+        },
+        {
+          "over": 42861,
+          "base": 1162.42,
+          "rate": 0.066
+        },
+        {
+          "over": 59498,
+          "base": 2260.46,
+          "rate": 0.088
+        },
+        {
+          "over": 75197,
+          "base": 3641.97,
+          "rate": 0.1023
+        },
+        {
+          "over": 384109,
+          "base": 35243.67,
+          "rate": 0.1133
+        },
+        {
+          "over": 460927,
+          "base": 43947.15,
+          "rate": 0.1243
+        },
+        {
+          "over": 768213,
+          "base": 82142.8,
+          "rate": 0.1353
+        },
+        {
+          "over": 1000000,
+          "base": 113503.58,
+          "rate": 0.1463
+        }
+      ],
+      "married": [
+        {
+          "over": 0,
+          "base": 0,
+          "rate": 0.011
+        },
+        {
+          "over": 22912,
+          "base": 252.03,
+          "rate": 0.022
+        },
+        {
+          "over": 54314,
+          "base": 942.87,
+          "rate": 0.044
+        },
+        {
+          "over": 85722,
+          "base": 2324.82,
+          "rate": 0.066
+        },
+        {
+          "over": 118996,
+          "base": 4520.9,
+          "rate": 0.088
+        },
+        {
+          "over": 150394,
+          "base": 7283.92,
+          "rate": 0.1023
+        },
+        {
+          "over": 768218,
+          "base": 70487.32,
+          "rate": 0.1133
+        },
+        {
+          "over": 921854,
+          "base": 87894.28,
+          "rate": 0.1243
+        },
+        {
+          "over": 1000000,
+          "base": 97607.83,
+          "rate": 0.1353
+        },
+        {
+          "over": 1536426,
+          "base": 170186.27,
+          "rate": 0.1463
+        }
+      ],
+      "hoh": [
+        {
+          "over": 0,
+          "base": 0,
+          "rate": 0.011
+        },
+        {
+          "over": 22927,
+          "base": 252.2,
+          "rate": 0.022
+        },
+        {
+          "over": 54316,
+          "base": 942.76,
+          "rate": 0.044
+        },
+        {
+          "over": 70018,
+          "base": 1633.65,
+          "rate": 0.066
+        },
+        {
+          "over": 86654,
+          "base": 2731.63,
+          "rate": 0.088
+        },
+        {
+          "over": 102356,
+          "base": 4113.41,
+          "rate": 0.1023
+        },
+        {
+          "over": 522385,
+          "base": 47082.38,
+          "rate": 0.1133
+        },
+        {
+          "over": 626864,
+          "base": 58919.85,
+          "rate": 0.1243
+        },
+        {
+          "over": 1000000,
+          "base": 105300.65,
+          "rate": 0.1353
+        },
+        {
+          "over": 1034000,
+          "base": 109900.85,
+          "rate": 0.1463
+        }
+      ]
+    },
+    "minimum_wage": 17.4,
+    "minimum_wage_note": "Statewide, all employers, from Jan 1, 2027. Some cities and industries have higher minimums."
+  }
+}

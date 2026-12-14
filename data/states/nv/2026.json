@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "jurisdiction": "NV",
+    "topic": "Nevada wage taxes and minimum wage 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Nevada Labor Commissioner – State of Nevada Minimum Wage 2025 Annual Bulletin",
+        "url": "https://www.labor.nv.gov/uploadedFiles/labornvgov/content/Wages/25.06.23%20-%202025%20Minimum%20Wage%20Bulletin(1).pdf",
+        "revision": "Posted June 23, 2025: $12.00 from July 1, 2025",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Labor Commissioner – State of Nevada Minimum Wage 2026 Annual Bulletin",
+        "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20-%202026%20Minimum%20Wage%20Bulletin.pdf",
+        "revision": "Posted June 29, 2026: $12.00 from July 1, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Nevada Labor Commissioner – State of Nevada Daily Overtime 2026 Annual Bulletin",
+        "url": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20Annual%20Bulletin%20-%20Daily%20Overtime.pdf",
+        "revision": "Posted June 29, 2026: daily overtime for employees earning less than $18.00 an hour",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Labor Commissioner minimum wage bulletins (June 23, 2025 and June 29, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Nevada has no state income tax on wages. Minimum wage $12.00 for all of 2026 (July 1, 2025 and July 1, 2026 bulletins). Daily overtime threshold $18.00 an hour.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 12.0,
+    "minimum_wage_note": "All employees, regardless of health benefits, all year (July 1, 2025 and July 1, 2026 bulletins).",
+    "tip_credit_allowed": false,
+    "daily_overtime_rate_below": 18.0,
+    "daily_overtime_after_hours": 8
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Full-time and part-time hours definitions",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "IRS – Identifying Full-time Employees (Affordable Care Act)", "url": "https://www.irs.gov/affordable-care-act/employers/identifying-full-time-employees", "revision": "Page updated 14 Sep 2026", "kind": "official" },
+      { "title": "IRS – Determining if an Employer is an Applicable Large Employer", "url": "https://www.irs.gov/affordable-care-act/employers/determining-if-an-employer-is-an-applicable-large-employer", "revision": "Page updated 8 Aug 2026", "kind": "official" },
+      { "title": "26 CFR 54.4980H-1 and 54.4980H-2 (employer shared responsibility)", "url": "https://www.law.cornell.edu/cfr/text/26/54.4980H-2", "revision": "Current regulation text", "kind": "official" },
+      { "title": "U.S. Bureau of Labor Statistics – CPS concepts and definitions (full- and part-time)", "url": "https://www.bls.gov/cps/definitions.htm", "revision": "Page modified 3 Nov 2026", "kind": "official" },
+      { "title": "U.S. Department of Labor – Full-Time Employment", "url": "https://www.dol.gov/general/topic/workhours/full-time", "kind": "official" }
+    ],
+    "source_revision": "Official pages read 13 Dec 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "The FLSA does not define full-time or part-time employment. ACA hours are hours of service, including paid leave.",
+    "status": "verified"
+  },
+  "data": {
+    "aca_weekly_hours": 30,
+    "aca_monthly_hours": 130,
+    "aca_fte_divisor_monthly": 120,
+    "aca_fte_cap_per_employee_monthly": 120,
+    "aca_ale_threshold_employees": 50,
+    "bls_full_time_weekly_hours": 35,
+    "flsa_defines_full_time": false
+  }
+}

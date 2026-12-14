@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "jurisdiction": "VA",
+    "topic": "Virginia income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Virginia Tax – Withholding table for wages paid Jan 1, 2027 to Dec 31, 2027",
+        "url": "https://www.tax.virginia.gov/sites/default/files/taxforms/withholding/any/employer-withholding-tables-january-2027-and-later-any.pdf",
+        "revision": "PDF dated Sep 29, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Virginia Tax – 2026 Legislative Summary (standard deduction for 2027–2029)",
+        "url": "https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf",
+        "revision": "Jul 6, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Virginia Tax – Employer Withholding Instructions",
+        "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf",
+        "revision": "Rev. 10/26 (still shows the older $8,750 formula)",
+        "kind": "official"
+      },
+      {
+        "title": "Code of Virginia §40.1-28.10 – Minimum wage",
+        "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-28.10/",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 withholding table; 2026 Appropriation Act",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Formula: (gross × periods) − [$9,200 + $930 × personal/dependent exemptions + $800 × age-65/blind exemptions] = taxable; apply 2/3/5/5.75%; divide by periods. Virginia uses 300 pay periods for daily pay. The Employer Withholding Instructions (Rev. 10/26) still print $8,750; the 2027 table and the legislative summary both give $9,200, so $9,200 is used. Minimum wage rises to $13.75 on Jan 1, 2027.",
+    "status": "verified"
+  },
+  "data": {
+    "standard_deduction": 9200,
+    "personal_exemption": 930,
+    "age_blind_exemption": 800,
+    "daily_periods": 300,
+    "brackets": [
+      {
+        "over": 0,
+        "base": 0,
+        "rate": 0.02
+      },
+      {
+        "over": 3000,
+        "base": 60,
+        "rate": 0.03
+      },
+      {
+        "over": 5000,
+        "base": 120,
+        "rate": 0.05
+      },
+      {
+        "over": 17000,
+        "base": 720,
+        "rate": 0.0575
+      }
+    ],
+    "minimum_wage": 13.75,
+    "minimum_wage_note": "From Jan 1, 2027 (Va. Code §40.1-28.10); $15.00 from Jan 1, 2028."
+  }
+}

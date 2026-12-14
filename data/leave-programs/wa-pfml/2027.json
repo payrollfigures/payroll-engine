@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "jurisdiction": "WA",
+    "topic": "Washington Paid Family & Medical Leave premium 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Washington ESD – Paid Family & Medical Leave premium rate increases to 1.2% in 2027",
+        "url": "https://esd.wa.gov/node/3525",
+        "revision": "News release, Oct 16, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Washington ESD – What to know about Paid Leave in 2027 (employer bulletin)",
+        "url": "https://content.govdelivery.com/accounts/WAESD/bulletins/433525e",
+        "revision": "Sent Nov 20, 2026: “The Social Security cap for 2027 will increase to $192,300.”",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "ESD news release Oct 16, 2026; ESD employer bulletin Nov 20, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Total premium 1.2% of gross wages (excluding tips), up to the Social Security cap. Employees pay 70.7% of the premium and employers 29.3%, so the employee deduction is 1.2% × 70.7% = 0.8484% of wages. Employers with fewer than 50 employees do not have to pay the employer share, but must still collect the employee share. 2SHB 2345 changes how premiums are split between the family and medical parts from 2027, but not the employer/employee split. The building spec's 1.13% / 71.43% are the 2026 figures.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "WA PFML",
+    "name": "Washington Paid Family & Medical Leave",
+    "total_rate": 0.012,
+    "employee_rate": 0.008484,
+    "wage_cap": 192300,
+    "employee_share": 0.707,
+    "employer_share": 0.293,
+    "small_employer_threshold": 50
+  }
+}

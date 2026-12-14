@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "jurisdiction": "IL",
+    "topic": "Illinois pay frequency and final pay",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Illinois Wage Payment and Collection Act (820 ILCS 115)",
+        "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2402&ChapterID=68",
+        "kind": "official"
+      },
+      {
+        "title": "Illinois Department of Labor – Wage Payment and Collection",
+        "url": "https://labor.illinois.gov/laws-rules/fls/wage-payment.html",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Statute text (current)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from the statutes; the wording has not yet been re-checked against the current statute text. Verify before relying on it.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "At least twice a month for most employees; executive, administrative and professional employees may be paid monthly.",
+    "final_pay": "Final pay, including earned vacation, is due by the next regular payday.",
+    "breaks": "A 20-minute meal period for shifts of 7.5 hours or more, starting no later than 5 hours into the shift (One Day Rest in Seven Act)."
+  }
+}

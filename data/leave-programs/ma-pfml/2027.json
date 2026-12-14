@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "jurisdiction": "MA",
+    "topic": "Massachusetts Paid Family and Medical Leave contributions 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Massachusetts DFML – Paid Family and Medical Leave employer contribution rates and calculator (2027 section)",
+        "url": "https://www.mass.gov/info-details/paid-family-and-medical-leave-employer-contribution-rates-and-calculator",
+        "revision": "Last updated Oct 1, 2026; reflects Chapter 101 of the Acts of 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DFML – Wage contributions & reporting for Paid Family and Medical Leave",
+        "url": "https://www.mass.gov/info-details/wage-contributions-reporting-for-paid-family-and-medical-leave",
+        "revision": "Last updated Oct 21, 2024: “Individual contributions are capped by the Social Security taxable maximum.”",
+        "kind": "official"
+      },
+      {
+        "title": "SSA – Contribution and Benefit Base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "2027 base $192,300",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "DFML contribution rates page, 2027 section (last updated Oct 1, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Chapter 101 of the Acts of 2026 moves the employer share from medical leave to family leave from Jan 1, 2027. Family leave 0.70% (employee up to 40% = 0.28%, employer 60% = 0.42% for 25+ covered individuals) and medical leave 0.18% (employee up to 100%), total 0.88%. The employee deduction stays 0.28% + 0.18% = 0.46% whatever the employer's size; employers with fewer than 25 covered individuals send an effective 0.46% because they need not pay the employer share of family leave. The 0.88% total is the sum of the DFML page's 2027 component rates. Capped at the Social Security wage base.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "MA PFML",
+    "name": "Massachusetts Paid Family and Medical Leave",
+    "total_rate": 0.0088,
+    "employee_rate": 0.0046,
+    "wage_cap": 192300,
+    "family_rate": 0.007,
+    "medical_rate": 0.0018,
+    "employee_family_rate": 0.0028,
+    "employee_medical_rate": 0.0018,
+    "employer_rate": 0.0042,
+    "small_employer_total_rate": 0.0046,
+    "small_employer_threshold": 25
+  }
+}

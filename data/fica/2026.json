@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Social Security and Medicare 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "SSA – Contribution and Benefit Base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "kind": "official",
+        "revision": "2026 base $184,500"
+      },
+      {
+        "title": "IRS Publication 15 (2026), Employer’s Tax Guide",
+        "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+        "revision": "Dec 15, 2025",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "SSA wage base 2026; Pub 15 (2026)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "",
+    "status": "verified"
+  },
+  "data": {
+    "social_security": {
+      "employee_rate": 0.062,
+      "employer_rate": 0.062,
+      "wage_base": 184500
+    },
+    "medicare": {
+      "employee_rate": 0.0145,
+      "employer_rate": 0.0145
+    },
+    "additional_medicare": {
+      "employee_rate": 0.009,
+      "withholding_threshold": 200000
+    }
+  }
+}

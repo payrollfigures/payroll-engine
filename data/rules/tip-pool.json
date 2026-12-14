@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "FLSA tipped employees and tip pools",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "U.S. DOL Wage and Hour Division – Fact Sheet #15: Tipped Employees Under the FLSA", "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa", "revision": "current web page", "kind": "official" },
+      { "title": "29 CFR 531.54 – Tip pooling", "url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-B/part-531/subpart-D/section-531.54", "revision": "85 FR 86789 (Dec. 30, 2020), as amended at 86 FR 52986 (Sept. 24, 2021)", "kind": "official" }
+    ],
+    "source_revision": "DOL Fact Sheet #15 and 29 CFR 531.54 read 13 Dec 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Federal figures only. Fact Sheet #15: tipped employees customarily and regularly receive more than $30 a month in tips; cash wage at least $2.13; maximum tip credit $5.12; federal minimum wage $7.25. 29 CFR 531.54: employers, managers and supervisors may not keep or receive pooled tips, whether or not a tip credit is taken; with a tip credit, a mandatory pool is limited to customarily and regularly tipped employees; without a tip credit (full minimum wage paid), non-tipped employees such as cooks and dishwashers may be included; no maximum contribution percentage; pooled tips must be paid out by the regular payday. Many states set a higher minimum wage or cash wage, or ban the tip credit; those are not modelled.",
+    "status": "verified"
+  },
+  "data": {
+    "federal_minimum_wage": 7.25,
+    "tipped_cash_wage_minimum": 2.13,
+    "max_tip_credit": 5.12,
+    "tipped_employee_monthly_tips_over": 30
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "jurisdiction": "CA",
+    "topic": "California State Disability Insurance 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "EDD – Rates and Withholding",
+        "url": "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding",
+        "kind": "official",
+        "revision": "2027 SDI rate 1.4%; no taxable wage limit since Jan 1, 2024"
+      }
+    ],
+    "source_revision": "EDD rates page (2027)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "SDI includes Paid Family Leave. Employee-paid, no wage cap. SDI wages include 401(k) deferrals but exclude Section 125 cafeteria-plan deductions.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "CA SDI",
+    "name": "California State Disability Insurance (incl. Paid Family Leave)",
+    "total_rate": 0.014,
+    "employee_rate": 0.014,
+    "wage_cap": null
+  }
+}

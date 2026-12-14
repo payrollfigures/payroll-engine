@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "jurisdiction": "CO",
+    "topic": "Colorado income tax withholding and occupational privilege taxes 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Colorado Department of Revenue – DR 1098, 2027 Colorado Withholding Worksheet for Employers",
+        "url": "https://tax.colorado.gov/sites/default/files/2026-11/DR_1098_2027.pdf",
+        "revision": "DR 1098 (11/17/26)",
+        "kind": "official"
+      },
+      {
+        "title": "Colorado Department of Revenue – DR 0004, 2027 Colorado Employee Withholding Certificate",
+        "url": "https://tax.colorado.gov/sites/default/files/2026-11/DR0004_2027.pdf",
+        "revision": "DR 0004 (11/13/26)",
+        "kind": "official"
+      },
+      {
+        "title": "Colorado Department of Revenue – Colorado Wage Withholding Tax Guide",
+        "url": "https://tax.colorado.gov/sites/tax/files/documents/Wage_Withholding_Tax_Guide_Jan_2026.pdf",
+        "revision": "Revised January 2026",
+        "kind": "official"
+      },
+      {
+        "title": "City of Greenwood Village – Occupational Privilege Tax (OPT)",
+        "url": "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
+        "revision": "Checked Dec 13, 2026 (page undated)",
+        "kind": "official"
+      },
+      {
+        "title": "City of Glendale – Occupational Privilege Tax",
+        "url": "https://www.glendale.co.us/355/Occupational-Privilege-Tax",
+        "revision": "Checked Dec 13, 2026 (page undated)",
+        "kind": "official"
+      },
+      {
+        "title": "City of Sheridan – Occupational Privilege Tax",
+        "url": "https://ci.sheridan.co.us/288/Occupational-Privilege-Tax",
+        "revision": "Checked Dec 13, 2026 (page undated)",
+        "kind": "official"
+      },
+      {
+        "title": "City of Aurora – Occupational Privilege Tax (repealed)",
+        "url": "https://www.auroragov.org/business_services/taxes/occupational_privilege_tax",
+        "revision": "Checked Dec 13, 2026: repealed effective Jan 1, 2025",
+        "kind": "official"
+      },
+      {
+        "title": "City and County of Denver – Occupational Privilege Tax",
+        "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information/Occupational-Privilege-Tax",
+        "revision": "Not reachable on Dec 13, 2026; figures not re-verified",
+        "kind": "official"
+      },
+      {
+        "title": "Colorado Department of Labor and Employment – 2027 PAY CALC Order, 7 CCR 1103-14",
+        "url": "https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/adopted_2027_pay_calc_order_7_ccr_1103-14_11.5.2026.pdf",
+        "revision": "Adopted Nov 5, 2026; effective Jan 1, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Colorado Department of Labor and Employment – Press release: minimum wage will increase to $15.71/hour in 2027",
+        "url": "https://cdle.colorado.gov/press-releases/press-release-colorado-minimum-wage-will-increase-to-1571/hour-in-2027",
+        "revision": "Aug 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – State minimum wage laws (Colorado entry)",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "DR 1098 (11/17/26) and DR 0004 (11/13/26) for 2027 withholding; 2027 minimum wage from the CDLE PAY CALC Order and press release. Denver OPT carried from the city's long-standing rate without a fresh check.",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "For 2027 Colorado moves from the flat 4.40% rate to the graduated withholding table in the final DR 1098 (11/17/26), following the November 2026 ballot measure; press reports note pending litigation over the measure. The DR 1098 bracket table is used exactly as printed: Line 2b subtracts the Column B amount ('Taxable Wages are at least', e.g. $25,001) from Line 1e, so each bracket starts $1 above the previous bracket's ceiling. The W-4 default allowance now has a separate head-of-household amount ($8,500), and DR 0004 Line 3 (Tax Credit Allowance) is subtracted from annual tentative withholding. The 2027 statewide minimum wage is $15.71 (CDLE PAY CALC Order, Nov 5, 2026); tipped employees $12.69. The Denver OPT page was unreachable, so the Denver entry carries verified: false and the page says so. Aurora repealed its OPT effective Jan 1, 2025. Sheridan's page states no monthly wage threshold, so none is applied.",
+    "status": "verified"
+  },
+  "data": {
+    "method": "graduated",
+    "brackets": [
+      { "over": 0, "base": 0, "rate": 0.037 },
+      { "over": 25001, "base": 925, "rate": 0.042 },
+      { "over": 100001, "base": 4075, "rate": 0.044 },
+      { "over": 500001, "base": 21675, "rate": 0.074 },
+      { "over": 750001, "base": 40175, "rate": 0.079 },
+      { "over": 1000001, "base": 59925, "rate": 0.084 }
+    ],
+    "allowance": { "single": 5500, "mfj": 11000, "hoh": 8500 },
+    "tax_credit_allowance": true,
+    "minimum_wage": 15.71,
+    "minimum_wage_note": "Statewide rate from Jan 1, 2027 (CDLE 2027 PAY CALC Order; press release Aug 13, 2026). Tipped employees $12.69. Denver, Boulder and some other cities set higher local minimums.",
+    "opt": [
+      {
+        "key": "denver",
+        "name": "Denver",
+        "employee_monthly": 5.75,
+        "employer_monthly": 4,
+        "monthly_threshold": 500,
+        "threshold_test": "at_least",
+        "active": true,
+        "verified": false,
+        "source_url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information/Occupational-Privilege-Tax",
+        "note": "Denver's long-standing employee OPT; not re-verified on 13 Dec 2026 because the city's site was unreachable."
+      },
+      {
+        "key": "aurora",
+        "name": "Aurora",
+        "employee_monthly": 0,
+        "employer_monthly": 0,
+        "monthly_threshold": null,
+        "threshold_test": "none",
+        "active": false,
+        "verified": true,
+        "source_url": "https://www.auroragov.org/business_services/taxes/occupational_privilege_tax",
+        "note": "Aurora repealed its OPT effective 1 Jan 2025 (it was $2 a month each for employee and employer on wages of $250 or more a month)."
+      },
+      {
+        "key": "greenwood_village",
+        "name": "Greenwood Village",
+        "employee_monthly": 2,
+        "employer_monthly": 2,
+        "monthly_threshold": 250,
+        "threshold_test": "at_least",
+        "active": true,
+        "verified": true,
+        "source_url": "https://www.greenwoodvillage.com/1220/Occupational-Privilege-Tax-OPT",
+        "note": "Applies when $250 or more is earned in a calendar month."
+      },
+      {
+        "key": "sheridan",
+        "name": "Sheridan",
+        "employee_monthly": 3,
+        "employer_monthly": 3,
+        "monthly_threshold": null,
+        "threshold_test": "none",
+        "active": true,
+        "verified": true,
+        "source_url": "https://ci.sheridan.co.us/288/Occupational-Privilege-Tax",
+        "note": "The city's page states no monthly wage threshold, so the tax is applied to all wages."
+      },
+      {
+        "key": "glendale",
+        "name": "Glendale",
+        "employee_monthly": 5,
+        "employer_monthly": 5,
+        "monthly_threshold": 750,
+        "threshold_test": "more_than",
+        "active": true,
+        "verified": true,
+        "source_url": "https://www.glendale.co.us/355/Occupational-Privilege-Tax",
+        "note": "Applies to employees who earn more than $750 in a calendar month."
+      }
+    ]
+  }
+}

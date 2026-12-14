@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Federal income tax withholding and brackets 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      { "title": "IRS Publication 15-T (2027), Federal Income Tax Withholding Methods", "url": "https://www.irs.gov/pub/irs-pdf/p15t.pdf", "revision": "Dec 2, 2026", "kind": "official" },
+      { "title": "IRS Rev. Proc. 2026-35 (IRB 2026-48), 2027 inflation adjustments", "url": "https://www.irs.gov/irb/2026-48_irb", "revision": "IRB 2026-48, Nov 23, 2026", "kind": "official" },
+      { "title": "IRS news release IR-2026-133: tax year 2027 inflation adjustments", "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts", "revision": "Nov 5, 2026", "kind": "official" },
+      { "title": "IRS Publication 15 (2027) – draft", "url": "https://www.irs.gov/pub/irs-dft/p15--dft.pdf", "revision": "Draft, Dec 8, 2026", "kind": "official" },
+      { "title": "Schedule 1-A (Form 1040) – tips and overtime deduction phase-out", "url": "https://www.irs.gov/pub/irs-pdf/f1040s1a.pdf", "revision": "2026 form, created 6/16/26", "kind": "official" },
+      { "title": "Form W-4 (2027) – draft", "url": "https://www.irs.gov/pub/irs-dft/fw4--dft.pdf", "revision": "Draft, created 12/9/26", "kind": "official" }
+    ],
+    "source_revision": "Pub 15-T (2027) Dec 2, 2026; Rev. Proc. 2026-35",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Percentage-method rows copied from the Pub 15-T (2027) annual tables for automated payroll systems (Worksheet 1A). The supplemental rates come from the draft 2027 Pub 15; the final edition is not out yet. The tips/overtime phase-out is $100 for each full $1,000 of MAGI over the threshold (Schedule 1-A, Treas. Reg. §1.224-1(b)(2)). Married filing separately cannot claim the tips or overtime deduction.",
+    "status": "verified"
+  },
+  "data": {
+    "standard_deduction": { "single": 16600, "mfj": 33200, "hoh": 24925, "mfs": 16600 },
+    "brackets": {
+      "single": [
+        { "over": 0, "rate": 0.10 }, { "over": 12800, "rate": 0.12 }, { "over": 52025, "rate": 0.22 }, { "over": 109125, "rate": 0.24 },
+        { "over": 208325, "rate": 0.32 }, { "over": 264550, "rate": 0.35 }, { "over": 661375, "rate": 0.37 }
+      ],
+      "mfj": [
+        { "over": 0, "rate": 0.10 }, { "over": 25600, "rate": 0.12 }, { "over": 104050, "rate": 0.22 }, { "over": 218250, "rate": 0.24 },
+        { "over": 416650, "rate": 0.32 }, { "over": 529100, "rate": 0.35 }, { "over": 793650, "rate": 0.37 }
+      ],
+      "hoh": [
+        { "over": 0, "rate": 0.10 }, { "over": 18250, "rate": 0.12 }, { "over": 69650, "rate": 0.22 }, { "over": 109100, "rate": 0.24 },
+        { "over": 208300, "rate": 0.32 }, { "over": 264550, "rate": 0.35 }, { "over": 661350, "rate": 0.37 }
+      ]
+    },
+    "worksheet_1a": { "line_1g": { "mfj": 12900, "other": 8600 } },
+    "percentage_method_annual": {
+      "standard": {
+        "mfj": [
+          { "over": 0, "base": 0, "rate": 0 }, { "over": 20300, "base": 0, "rate": 0.10 }, { "over": 45900, "base": 2560, "rate": 0.12 },
+          { "over": 124350, "base": 11974, "rate": 0.22 }, { "over": 238550, "base": 37098, "rate": 0.24 }, { "over": 436950, "base": 84714, "rate": 0.32 },
+          { "over": 549400, "base": 120698, "rate": 0.35 }, { "over": 813950, "base": 213290.5, "rate": 0.37 }
+        ],
+        "single": [
+          { "over": 0, "base": 0, "rate": 0 }, { "over": 8000, "base": 0, "rate": 0.10 }, { "over": 20800, "base": 1280, "rate": 0.12 },
+          { "over": 60025, "base": 5987, "rate": 0.22 }, { "over": 117125, "base": 18549, "rate": 0.24 }, { "over": 216325, "base": 42357, "rate": 0.32 },
+          { "over": 272550, "base": 60349, "rate": 0.35 }, { "over": 669375, "base": 199237.75, "rate": 0.37 }
+        ],
+        "hoh": [
+          { "over": 0, "base": 0, "rate": 0 }, { "over": 16325, "base": 0, "rate": 0.10 }, { "over": 34575, "base": 1825, "rate": 0.12 },
+          { "over": 85975, "base": 7993, "rate": 0.22 }, { "over": 125425, "base": 16672, "rate": 0.24 }, { "over": 224625, "base": 40480, "rate": 0.32 },
+          { "over": 280875, "base": 58480, "rate": 0.35 }, { "over": 677675, "base": 197360, "rate": 0.37 }
+        ]
+      },
+      "step2_checkbox": {
+        "mfj": [
+          { "over": 0, "base": 0, "rate": 0 }, { "over": 16600, "base": 0, "rate": 0.10 }, { "over": 29400, "base": 1280, "rate": 0.12 },
+          { "over": 68625, "base": 5987, "rate": 0.22 }, { "over": 125725, "base": 18549, "rate": 0.24 }, { "over": 224925, "base": 42357, "rate": 0.32 },
+          { "over": 281150, "base": 60349, "rate": 0.35 }, { "over": 413425, "base": 106645.25, "rate": 0.37 }
+        ],
+        "single": [
+          { "over": 0, "base": 0, "rate": 0 }, { "over": 8300, "base": 0, "rate": 0.10 }, { "over": 14700, "base": 640, "rate": 0.12 },
+          { "over": 34313, "base": 2993.5, "rate": 0.22 }, { "over": 62863, "base": 9274.5, "rate": 0.24 }, { "over": 112463, "base": 21178.5, "rate": 0.32 },
+          { "over": 140575, "base": 30174.5, "rate": 0.35 }, { "over": 338988, "base": 99618.88, "rate": 0.37 }
+        ],
+        "hoh": [
+          { "over": 0, "base": 0, "rate": 0 }, { "over": 12463, "base": 0, "rate": 0.10 }, { "over": 21588, "base": 912.5, "rate": 0.12 },
+          { "over": 47288, "base": 3996.5, "rate": 0.22 }, { "over": 67013, "base": 8336, "rate": 0.24 }, { "over": 116613, "base": 20240, "rate": 0.32 },
+          { "over": 144738, "base": 29240, "rate": 0.35 }, { "over": 343138, "base": 98680, "rate": 0.37 }
+        ]
+      }
+    },
+    "pre2020": { "allowance_value": 4300 },
+    "supplemental": { "flat_rate": 0.22, "over_threshold_rate": 0.37, "threshold": 1000000 },
+    "obbba": {
+      "first_year": 2025,
+      "last_year": 2028,
+      "tips_cap": 25000,
+      "overtime_cap": { "single": 12500, "mfj": 25000 },
+      "phaseout_start": { "single": 150000, "mfj": 300000 },
+      "phaseout_per_1000": 100
+    }
+  }
+}

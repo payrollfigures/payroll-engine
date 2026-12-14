@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "jurisdiction": "CO",
+    "topic": "Colorado daily overtime",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "U.S. DOL – State labor law summary (overtime)", "url": "https://www.dol.gov/agencies/whd/minimum-wage/state", "kind": "official" }
+    ],
+    "source_revision": "COMPS Order (scope not yet verified)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "1.5× over 12 hours in a workday or 40 in a workweek. The COMPS Order also covers 12 consecutive hours regardless of workday; its full scope and exemptions are not yet verified against the Colorado Division of Labor Standards.",
+    "status": "pending"
+  },
+  "data": {
+    "weekly_overtime_after_hours": 40,
+    "daily_overtime_after_hours": 12,
+    "daily_double_time_after_hours": null,
+    "seventh_day_rule": false
+  }
+}

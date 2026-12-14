@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "jurisdiction": "FL",
+    "topic": "Florida pay frequency, final pay, breaks and employee payroll deductions",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "U.S. Department of Labor – State Payday Requirements (footnote 1: “Alabama and Florida. No regulations or not specified.”)",
+        "url": "https://www.dol.gov/agencies/whd/state/payday",
+        "revision": "Updated Jan 1, 2023",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Last Paycheck",
+        "url": "https://www.dol.gov/general/topic/wages/lastpaycheck",
+        "revision": "Checked Dec 13, 2026: federal law does not require immediate payment of a final paycheck",
+        "kind": "official"
+      },
+      {
+        "title": "Florida Statutes s. 450.081 – Hours of work in certain occupations (minors' meal periods)",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/450.081",
+        "revision": "2026 Florida Statutes",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Paid Rest Period Requirements Under State Law",
+        "url": "https://www.dol.gov/agencies/whd/state/rest-periods",
+        "revision": "Revised Jan 1, 2023: Florida not listed (“States not listed do not require paid rest periods”)",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Length of Meal Period Required under State Law",
+        "url": "https://www.dol.gov/agencies/whd/state/meal-breaks",
+        "revision": "Revised Jan 1, 2023: Florida listed only for minors",
+        "kind": "official"
+      },
+      {
+        "title": "Florida Statutes s. 448.01 – Legal day's work (manual labor)",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/448.01",
+        "revision": "2026 Florida Statutes: 10 hours a legal day's work for manual labor without a written contract; extra pay, no rate set",
+        "kind": "official"
+      },
+      {
+        "title": "Florida Statutes s. 443.131 – Contributions (reemployment assistance)",
+        "url": "https://www.flsenate.gov/Laws/Statutes/2026/443.131",
+        "revision": "2026 Florida Statutes: contributions are payable by each employer and may not be deducted from employees' wages",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "US DOL state tables (Jan 1, 2023); ss. 443.131 and 450.081 F.S. (2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Florida has no general statute on pay frequency for private employers, and we found none setting a final-paycheck deadline. Meal periods are required only for minors (s. 450.081(4)), with exemptions in s. 450.081(5). FloridaCommerce and Florida Department of Revenue pages could not be loaded from our network on Dec 13, 2026, so the statutes and US DOL pages are cited instead.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "Florida law does not set how often private employers must pay; the U.S. Department of Labor lists no Florida payday rule. Your employer sets the schedule.",
+    "final_pay": "We found no Florida law setting a deadline for a final paycheck, and federal law does not require it to be paid immediately. Ask your employer which payday it will be on.",
+    "breaks": "No break requirement for adults. Minors aged 15 or younger may not work more than 4 hours in a row without a 30-minute meal break; the same applies to 16- and 17-year-olds on days they work 8 hours or more (high school graduates and some other 16- and 17-year-olds are exempt).",
+    "employee_payroll_taxes": "None. Florida's constitution rules out a tax on personal income, and reemployment (unemployment) tax is paid by employers: the law forbids deducting it from wages."
+  }
+}

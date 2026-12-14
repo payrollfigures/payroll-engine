@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "jurisdiction": "GA",
+    "topic": "Georgia income tax withholding 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Georgia Department of Revenue – 2026 Employer’s Withholding Tax Guide",
+        "url": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-september-2026/download",
+        "revision": "Revised September 2026 (Percentage Method Tables E and F, p. 51–52; What’s New for 2026, p. 3)",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Revenue – Form G-4 Employee’s Withholding Allowance Certificate",
+        "url": "https://dor.georgia.gov/document/form/tsdemployeeswithholdingallowancecertificateg-4pdf/download",
+        "revision": "G-4 (Rev. 06/03/26)",
+        "kind": "official"
+      },
+      {
+        "title": "Georgia Department of Labor – Minimum Wage",
+        "url": "https://dol.georgia.gov/minimum-wage",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2026 Employer’s Withholding Tax Guide, revised September 2026 (HB 463 rates)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "HB 463 (signed May 11, 2026) cut the rate from 5.19% to 4.99% retroactive to Jan 1, 2026, raised the standard deduction to $15,000 (single, HoH, MFS) / $30,000 (MFJ) and the dependent allowance to $5,000. Employers withheld at 5.19% until May 11, 2026 and could switch to 4.99% from that date; this file models the 4.99% tables the guide now publishes. The guide no longer has a personal allowance: the percentage method subtracts the Table E standard deduction for the G-4 letter and $5,000 a year (per-period figure from Table E column 4) for each allowance (G-4 Line 4 dependents plus Line 5 Georgia adjustments allowances). Bonuses: withheld at the income tax rate in effect when paid (O.C.G.A. 48-7-101(f)(5)), so the supplemental rate equals the flat rate. 401(k) deferrals are excluded (guide p. 27, “Georgia follows the federal guidelines”); HSA and Section 125 follow federal treatment under Georgia’s IRC conformity (HB 1199). No G-4: single with zero allowances. Minimum wage: Georgia DOL.",
+    "status": "verified"
+  },
+  "data": {
+    "rate": 0.0499,
+    "supplemental_rate": 0.0499,
+    "standard_deduction_annual": {
+      "single": 15000,
+      "mfj_one_income": 30000,
+      "mfs_or_mfj_both": 15000,
+      "hoh": 15000
+    },
+    "allowance_annual": 5000,
+    "table_e": {
+      "weekly": {
+        "mfj": 576.92,
+        "single_hoh": 288.46,
+        "mfs": 288.46,
+        "allowance": 96.15
+      },
+      "biweekly": {
+        "mfj": 1153.85,
+        "single_hoh": 576.92,
+        "mfs": 576.92,
+        "allowance": 192.31
+      },
+      "semimonthly": {
+        "mfj": 1250,
+        "single_hoh": 625,
+        "mfs": 625,
+        "allowance": 208.33
+      },
+      "monthly": {
+        "mfj": 2500,
+        "single_hoh": 1250,
+        "mfs": 1250,
+        "allowance": 416.67
+      },
+      "quarterly": {
+        "mfj": 7500,
+        "single_hoh": 3750,
+        "mfs": 3750,
+        "allowance": 1250
+      },
+      "semiannual": {
+        "mfj": 15000,
+        "single_hoh": 7500,
+        "mfs": 7500,
+        "allowance": 2500
+      },
+      "annual": {
+        "mfj": 30000,
+        "single_hoh": 15000,
+        "mfs": 15000,
+        "allowance": 5000
+      },
+      "daily": {
+        "mfj": 82.19,
+        "single_hoh": 41.1,
+        "mfs": 41.1,
+        "allowance": 13.7
+      }
+    },
+    "rate_before_change": 0.0519,
+    "rate_change_withholding_date": "2026-05-11",
+    "minimum_wage": 5.15,
+    "flsa_minimum_wage": 7.25,
+    "minimum_wage_note": "Georgia’s own minimum wage is $5.15 an hour (O.C.G.A. 34-4-3), but with limited exceptions the federal $7.25 applies, so most Georgia workers must be paid at least $7.25."
+  }
+}

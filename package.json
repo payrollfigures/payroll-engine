@@ -1,0 +1,42 @@
+{
+  "name": "@payrollfigures/engine",
+  "version": "0.1.0",
+  "description": "The open source US payroll withholding engine behind PayrollFigures: IRS Pub 15-T federal withholding, FICA, state income tax, paid-leave programs, overtime and time cards, with every rate linked to its official source.",
+  "license": "MIT",
+  "author": "PayrollFigures (https://payrollfigures.com)",
+  "homepage": "https://payrollfigures.github.io/payroll-engine/",
+  "repository": { "type": "git", "url": "git+https://github.com/payrollfigures/payroll-engine.git" },
+  "bugs": { "url": "https://github.com/payrollfigures/payroll-engine/issues" },
+  "funding": "https://payrollfigures.com",
+  "keywords": ["payroll", "paycheck", "withholding", "pub 15-t", "w-4", "fica", "income tax", "state tax", "overtime", "time card", "take-home pay", "irs"],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs" },
+    "./tools/*": { "types": "./dist/tools/*.d.ts", "import": "./dist/tools/*.js", "require": "./dist/tools/*.cjs" },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "data", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsup",
+    "prepare": "tsup",
+    "test": "vitest run",
+    "test:json": "vitest run --reporter=default --reporter=json --outputFile=site/test-results.json",
+    "typecheck": "tsc --noEmit",
+    "checksums": "node scripts/verify-checksums.mjs",
+    "site": "node site/build.mjs",
+    "site:dev": "npm run build && npm run test:json && npm run site && npx --yes serve _site",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

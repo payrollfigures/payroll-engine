@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "jurisdiction": "VA",
+    "topic": "Virginia pay frequency and final pay",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Code of Virginia §40.1-29 – Time and medium of payment",
+        "url": "https://law.lis.virginia.gov/vacode/title40.1/chapter3/section40.1-29/",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Statute text (current)",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Summarised from the statutes; the wording has not yet been re-checked against the current statute text. Verify before relying on it.",
+    "status": "pending"
+  },
+  "data": {
+    "pay_frequency": "Salaried employees at least once a month; hourly employees at least every two weeks or twice a month.",
+    "final_pay": "Final wages are due on or before the next regular payday.",
+    "breaks": "Virginia has no general meal or rest break law for adults; federal rules on paid short breaks apply."
+  }
+}

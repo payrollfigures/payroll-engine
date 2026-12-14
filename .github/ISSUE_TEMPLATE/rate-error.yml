@@ -1,0 +1,31 @@
+name: Rate or result error
+description: A figure in data/ or a calculated result does not match the official source.
+title: "Rate error: "
+labels: ["rate-error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Rate errors are our top priority: confirmed errors are fixed in the engine and on https://payrollfigures.com, and logged publicly at https://payrollfigures.com/corrections.
+        Please do not include your own salary, SSN or anything that identifies you.
+  - type: input
+    id: file
+    attributes:
+      label: Data file or function
+      placeholder: data/states/ca/2027.json, or calculatePaycheck
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What the official source says
+      description: Quote the figure and link the agency document (IRS, SSA, DOL or the state agency), with its revision date.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the engine has or returns
+      description: For a calculation, give example inputs (made up is fine) and the result you got.
+    validations:
+      required: true

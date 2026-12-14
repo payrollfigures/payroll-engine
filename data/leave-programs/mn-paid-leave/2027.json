@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "jurisdiction": "MN",
+    "topic": "Minnesota Paid Leave premium 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Minnesota DEED – Paid Leave Premium Rate Unchanged for 2027",
+        "url": "https://content.govdelivery.com/accounts/MNDEED/bulletins/422fdf7",
+        "revision": "Jul 31, 2026: 0.88% of covered wages for 2027; employers can collect up to 0.44% from employees; small employers pay as little as 0.22%",
+        "kind": "official"
+      },
+      {
+        "title": "Minnesota Statutes § 268B.14 (premiums; wage cap; small employer rate)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/268B.14",
+        "revision": "Subd. 4: maximum wages subject to premium equal the maximum earnings subject to Social Security (OASDI); subd. 5a: small employer rate is 75% of the annual rate",
+        "kind": "official"
+      },
+      {
+        "title": "SSA – Contribution and Benefit Base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "2027 base $192,300",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "DEED bulletin Jul 31, 2026; Minn. Stat. 268B.14",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Standard premium 0.88% (0.27% family + 0.61% medical). Employers may deduct up to half of the standard rate, 0.44%, from employees. Eligible small employers (30 or fewer employees, average wage at or below 150% of the state average) pay a reduced total of 0.66%, but the employee share is still at most 0.44%, so the employee deduction is the same. The deduction is optional for the employer; the calculator lets the user turn it off. Premium wages here are Social Security wages; Minnesota Paid Leave uses unemployment-insurance wages, which can also include cafeteria-plan amounts.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "MN Paid Leave",
+    "name": "Minnesota Paid Leave premium (employee share)",
+    "total_rate": 0.0088,
+    "employee_rate": 0.0044,
+    "wage_cap": 192300
+  }
+}

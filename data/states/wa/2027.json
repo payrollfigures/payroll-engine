@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "jurisdiction": "WA",
+    "topic": "Washington wage taxes and minimum wage 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Washington L&I – Washington’s minimum wage rises to $17.73 an hour in 2027 (news release 26-17)",
+        "url": "https://www.lni.wa.gov/news-events/article/26-17",
+        "revision": "Released Sep 30, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Seattle Office of Labor Standards – Minimum Wage",
+        "url": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+        "revision": "Checked Dec 13, 2026: 2027 minimum wage $22.14",
+        "kind": "official"
+      },
+      {
+        "title": "Washington L&I – Paycheck deductions (workers’ compensation employee share)",
+        "url": "https://lni.wa.gov/workers-rights/wages/getting-paid/paycheck-deductions",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Washington L&I – How L&I calculates the premium rate for an individual business",
+        "url": "https://lni.wa.gov/insurance/rates-risk-classes/rates-for-workers-compensation/calculating-premium-rates",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Washington L&I – 2027 workers’ compensation rates",
+        "url": "https://lni.wa.gov/2027Rates",
+        "revision": "Adopted 2027 rates; average increase 4.9%",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "L&I news release 26-17 (Sep 30, 2026); Seattle OLS minimum wage page",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Washington has no state income tax on wages, so nothing is withheld for income tax. The 2027 state minimum wage is $17.73 for workers 16 and older (14–15-year-olds may be paid 85%, $15.07). Seattle's 2027 minimum wage is $22.14. Workers' compensation: employers may deduct the worker's share (one-half of the Medical Aid Fund portion) per hour worked, but the hourly rate depends on the employer's risk classification and experience factor, so it is not modelled.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 17.73,
+    "minimum_wage_note": "Workers 16 and older, statewide from Jan 1, 2027. Workers aged 14–15 may be paid 85% of the minimum ($15.07). Several cities set higher local minimums.",
+    "youth_minimum_wage": 15.07,
+    "seattle_minimum_wage": 22.14,
+    "seattle_minimum_wage_note": "All Seattle employers regardless of size, from Jan 1, 2027 (Seattle Office of Labor Standards)."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "jurisdiction": "TN",
+    "topic": "Tennessee wage taxes and minimum wage 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "U.S. Department of Labor – State Minimum Wage Laws (Tennessee)",
+        "url": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+        "revision": "Last updated Nov 5, 2026: no state minimum wage law; FLSA employers pay the federal $7.25",
+        "kind": "official"
+      },
+      {
+        "title": "U.S. Department of Labor – Minimum Wages for Tipped Employees",
+        "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+        "revision": "Last revised Nov 5, 2026: Tennessee cash wage $2.13, maximum tip credit $5.12",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "US DOL state minimum wage and tipped minimum wage tables (Nov 5, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Tennessee has no state income tax on wages, so nothing is withheld for state income tax. Tennessee has no state minimum wage law; employers covered by the FLSA pay the federal $7.25. Tennessee agency pages (tn.gov) could not be loaded from our network on Dec 13, 2026; the figures here were confirmed on the U.S. Department of Labor tables.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 7.25,
+    "minimum_wage_note": "Tennessee has no minimum wage law of its own; the federal minimum applies to employers covered by the FLSA. No increase is scheduled for 2027.",
+    "tipped_cash_wage": 2.13,
+    "max_tip_credit": 5.12
+  }
+}

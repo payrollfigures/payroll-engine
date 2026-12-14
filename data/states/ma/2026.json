@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "jurisdiction": "MA",
+    "topic": "Massachusetts income tax withholding 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Massachusetts DOR – Circular M: Income Tax Withholding Tables at 5.0% Effective January 1, 2026 (percentage method, p. 12–13)",
+        "url": "https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download",
+        "revision": "Rev. 12/25; percentage method tables updated to include the 4% surtax",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – Form M-4, Employee’s Withholding Exemption Certificate",
+        "url": "https://www.mass.gov/doc/form-m-4-massachusetts-employees-withholding-exemption-certificate/download",
+        "revision": "Rev. 3/24",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – 4% surtax on taxable income",
+        "url": "https://www.mass.gov/info-details/massachusetts-4-surtax-on-taxable-income",
+        "revision": "Updated June 1, 2026: “Tax year 2026 is $1,107,750”",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts DOR – Tax treatment of non-government pensions (401(k) elective deferrals excluded)",
+        "url": "https://www.mass.gov/info-details/tax-treatment-of-non-government-pensions",
+        "revision": "Updated April 3, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "830 CMR 62B.2.1 – Withholding of taxes on wages and other payments",
+        "url": "https://www.mass.gov/regulations/830-CMR-62B21-withholding-of-taxes-on-wages-and-other-payments",
+        "kind": "official"
+      },
+      {
+        "title": "Massachusetts Attorney General – Pay and recordkeeping (minimum wage)",
+        "url": "https://www.mass.gov/guides/pay-and-recordkeeping",
+        "revision": "Checked Dec 13, 2026: “For most employees, the minimum wage is: $15.00 per hour”",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Circular M (Rev. 12/25), effective Jan 1, 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Circular M percentage method: (1) subtract Social Security, Medicare and MA/US/railroad retirement deductions, at most $2,000 a year; (2) subtract the exemption factor for the pay period; (3) multiply by the number of pay periods; (4) tax 5% up to $1,107,750 and 9% (5% + 4% surtax) above; (5) divide by pay periods; (6) subtract the head-of-household tax value; (7) subtract the blindness tax value. Do not withhold from employees claiming one or more exemptions whose wages are below the low-wage threshold. Supplemental wages: 5% (section G), or 9% on the part that takes annualised wages over the surtax threshold.",
+    "status": "verified"
+  },
+  "data": {
+    "rate": 0.05,
+    "surtax_rate": 0.04,
+    "surtax_threshold": 1107750,
+    "fica_deduction_cap": 2000,
+    "exemption_factors": {
+      "weekly": { "one": 85, "per": 19, "plus": 66 },
+      "biweekly": { "one": 169, "per": 38, "plus": 131 },
+      "semimonthly": { "one": 183, "per": 42, "plus": 141 },
+      "monthly": { "one": 367, "per": 83, "plus": 284 },
+      "daily": { "one": 12, "per": 3, "plus": 9 },
+      "annual": { "one": 4400, "per": 1000, "plus": 3400 }
+    },
+    "hoh_tax_value": { "weekly": 2.31, "biweekly": 4.62, "semimonthly": 5, "monthly": 10, "daily": 0.33, "annual": 120 },
+    "blind_tax_value": { "weekly": 2.12, "biweekly": 4.23, "semimonthly": 4.58, "monthly": 9.17, "daily": 0.3, "annual": 110 },
+    "no_withholding_below": { "weekly": 154, "biweekly": 308, "semimonthly": 333, "monthly": 667, "daily": 22, "annual": 8000 },
+    "supplemental_rate": 0.05,
+    "minimum_wage": 15,
+    "minimum_wage_note": "Most employees. Tipped service employees may be paid the lower service rate if tips bring them to at least the minimum wage."
+  }
+}

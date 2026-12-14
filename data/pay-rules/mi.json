@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "jurisdiction": "MI",
+    "topic": "Michigan pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Michigan LEO Wage and Hour – Payment of Wages and Fringe Benefits Act, Public Act 390 of 1978",
+        "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/payment-of-wages-and-fringe-benefits-act-public-act-390-of-1978",
+        "revision": "Web page, read 13 Dec 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan LEO Wage and Hour FAQs – “When does my last paycheck have to be paid to me?”",
+        "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/frequently-asked-questions/wage-and-hour/deductions",
+        "revision": "Web page, read 13 Dec 2026 (cites Admin. Rule R408.9007)",
+        "kind": "official"
+      },
+      {
+        "title": "Michigan LEO Wage and Hour FAQs – Breaks, Meal and Rest Periods",
+        "url": "https://www.michigan.gov/leo/bureaus-agencies/ber/wage-and-hour/frequently-asked-questions/wage-and-hour/breaks-meal-and-rest-periods",
+        "revision": "Web page, read 13 Dec 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Michigan Department of Labor and Economic Opportunity, Wage and Hour Division web pages (read 13 Dec 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Pay frequency summarises LEO’s description of PA 390 (MCL 408.472); the statute’s exact payday deadlines were not re-read because legislature.mi.gov could not be reached.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "Wages must be paid on regular paydays: weekly, every two weeks, twice a month or monthly (Payment of Wages and Fringe Benefits Act, PA 390 of 1978). Each payday comes with a pay statement showing hours, gross pay and deductions.",
+    "final_pay": "Final pay is due on the next regularly scheduled payday, whether you quit or are let go. Hand-harvest crop workers must be paid within 1 working day.",
+    "breaks": "No meal or rest breaks are required for workers 18 and older. Workers under 18 may not work more than 5 hours without a documented 30-minute uninterrupted break."
+  }
+}

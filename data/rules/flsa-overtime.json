@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "FLSA overtime and the regular rate of pay",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      { "title": "U.S. DOL Wage and Hour Division – Fact Sheet #23: Overtime Pay Requirements of the FLSA", "url": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay", "revision": "Revised October 2019", "kind": "official" },
+      { "title": "U.S. DOL Wage and Hour Division – Fact Sheet #56C: Bonuses under the FLSA", "url": "https://www.dol.gov/agencies/whd/fact-sheets/56c-bonuses", "revision": "December 2019", "kind": "official" }
+    ],
+    "source_revision": "DOL fact sheets read 13 Dec 2026",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Regular rate = total remuneration for the workweek (less statutory exclusions) ÷ total hours worked. Overtime due on a bonus-included regular rate is the half-time premium for hours over 40, on top of straight time already paid. Fact Sheet #56C Example A: $10/hr, $50 bonus, 43 hours → $11.16 regular rate, $16.74 extra overtime due, $496.74 total.",
+    "status": "verified"
+  },
+  "data": {
+    "overtime_multiplier": 1.5,
+    "weekly_threshold_hours": 40,
+    "workweek_hours": 168,
+    "requires_daily_overtime": false,
+    "requires_weekend_holiday_premium": false,
+    "dol_example_a": { "rate": 10, "bonus": 50, "hours": 43, "regular_rate": 11.16, "overtime_due": 16.74, "total": 496.74 }
+  }
+}

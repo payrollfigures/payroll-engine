@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "jurisdiction": "IN",
+    "topic": "Indiana pay frequency, final pay and breaks",
+    "tax_year": null,
+    "effective_from": null,
+    "effective_to": null,
+    "source_urls": [
+      {
+        "title": "Indiana Code § 22-2-5-1 – Payment; voluntarily leaving employment",
+        "url": "https://iga.in.gov/laws/2026/ic/titles/22#22-2-5-1",
+        "revision": "2026 Indiana Code (as amended by P.L.51-2007)",
+        "kind": "official"
+      },
+      {
+        "title": "Indiana Code § 22-2-9-2 – Discharge of employee; unpaid wages",
+        "url": "https://iga.in.gov/laws/2026/ic/titles/22#22-2-9-2",
+        "revision": "2026 Indiana Code",
+        "kind": "official"
+      },
+      {
+        "title": "IN.gov FAQ (Department of Labor) – Does my employer have to give me a break during my work shift?",
+        "url": "https://faqs.in.gov/hc/en-us/articles/115005216148-Does-my-employer-have-to-give-me-a-break-during-my-work-shift",
+        "revision": "FAQ article, read 13 Dec 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Indiana Code § 22-2-18.1-27 – Employment of minors: rules; rest breaks",
+        "url": "https://iga.in.gov/laws/2026/ic/titles/22#22-2-18.1-27",
+        "revision": "2026 Indiana Code (as amended by P.L.91-2026)",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "Indiana Code 2026 edition and Indiana Department of Labor FAQ (read 13 Dec 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "IC 22-2-18.1-27 (as amended in 2026) lets the Department of Labor set rest-break recommendations for minors; the page states only that adult breaks are not required.",
+    "status": "verified"
+  },
+  "data": {
+    "pay_frequency": "At least twice a month, or every two weeks if the employee asks, with pay covering wages earned up to no more than 10 business days before payday (IC 22-2-5-1).",
+    "final_pay": "Final wages are due on the next regular payday for the pay period in which employment ended, whether you quit or were let go (IC 22-2-5-1, IC 22-2-9-2).",
+    "breaks": "Indiana law does not require meal or rest breaks for workers 18 and over. Break rules for workers under 18 are set by the Indiana Department of Labor under the youth employment law (IC 22-2-18.1)."
+  }
+}

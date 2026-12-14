@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "jurisdiction": "MD",
+    "topic": "Maryland Family and Medical Leave Insurance (FAMLI) contributions 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Maryland Department of Labor, FAMLI Division – Make contributions",
+        "url": "https://paidleave.maryland.gov/employers/make-contributions/",
+        "revision": "Checked Dec 13, 2026: 0.9% of wages up to the Social Security wage cap, split 0.45% / 0.45%, for wages paid Jan 1 – Dec 31, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Maryland Department of Labor – FAMLI Frequently Asked Contribution Questions",
+        "url": "https://paidleave.maryland.gov/files/famli-faqs-contributions-april-2026.pdf",
+        "revision": "April 2026: payroll deductions begin Jan 1, 2027; first quarterly payment due Apr 30, 2027",
+        "kind": "official"
+      },
+      {
+        "title": "Social Security Administration – Contribution and benefit base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "revision": "Announced Oct 2026: $192,300 for 2027",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "MD Labor FAMLI contribution guidance (FAQ April 2026; Make contributions page checked Dec 13, 2026)",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "State Plan rate 0.9% of wages up to the Social Security wage base ($192,300 in 2027), split equally. Employers may withhold up to half (0.45%) from employees; small employers (fewer than 15 employees) remit only that employee half and may still withhold it. Employers may choose to pay the employee share. Benefits begin in January 2028. Wages are defined as for unemployment insurance and the cap applies per job.",
+    "status": "verified"
+  },
+  "data": {
+    "short_name": "MD FAMLI",
+    "name": "Maryland Family and Medical Leave Insurance (employee share)",
+    "total_rate": 0.009,
+    "employee_rate": 0.0045,
+    "wage_cap": 192300
+  }
+}

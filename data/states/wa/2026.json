@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "jurisdiction": "WA",
+    "topic": "Washington wage taxes and minimum wage 2026",
+    "tax_year": 2026,
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
+    "source_urls": [
+      {
+        "title": "Washington L&I – Higher wages, new tower crane rules in store for 2026 (news release 25-36)",
+        "url": "https://www.lni.wa.gov/news-events/article/25-36",
+        "revision": "2026 minimum wage $17.13",
+        "kind": "official"
+      },
+      {
+        "title": "Washington L&I – Washington’s minimum wage rises to $17.73 an hour in 2027 (news release 26-17)",
+        "url": "https://www.lni.wa.gov/news-events/article/26-17",
+        "revision": "Released Sep 30, 2026; gives the current 2026 rates ($17.13; $14.56 for ages 14–15)",
+        "kind": "official"
+      },
+      {
+        "title": "Seattle Office of Labor Standards – Minimum Wage",
+        "url": "https://www.seattle.gov/laborstandards/ordinances/minimum-wage",
+        "revision": "Checked Dec 13, 2026: 2026 minimum wage $21.30",
+        "kind": "official"
+      },
+      {
+        "title": "Washington L&I – Paycheck deductions (workers’ compensation employee share)",
+        "url": "https://lni.wa.gov/workers-rights/wages/getting-paid/paycheck-deductions",
+        "revision": "Checked Dec 13, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "L&I minimum wage releases 25-36 and 26-17; Seattle OLS minimum wage page",
+    "verified_on": "2026-12-13",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Washington has no state income tax on wages. The 2026 state minimum wage is $17.13 for workers 16 and older ($14.56 for 14–15-year-olds). Seattle's 2026 minimum wage is $21.30. The workers' compensation employee share is employer-specific (risk class and experience factor) and is not modelled.",
+    "status": "verified"
+  },
+  "data": {
+    "minimum_wage": 17.13,
+    "minimum_wage_note": "Workers 16 and older, statewide in 2026. Workers aged 14–15 may be paid 85% of the minimum ($14.56).",
+    "youth_minimum_wage": 14.56,
+    "seattle_minimum_wage": 21.3,
+    "seattle_minimum_wage_note": "All Seattle employers regardless of size, 2026 (Seattle Office of Labor Standards)."
+  }
+}

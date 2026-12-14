@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "jurisdiction": "US",
+    "topic": "Social Security and Medicare 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "SSA – Contribution and Benefit Base",
+        "url": "https://www.ssa.gov/oact/cola/cbb.html",
+        "kind": "official",
+        "revision": "Announced Oct 2026: \"For earnings in 2027, this base is $192,300.\""
+      },
+      {
+        "title": "IRS Publication 15 (2027) – draft",
+        "url": "https://www.irs.gov/pub/irs-dft/p15--dft.pdf",
+        "revision": "Draft, Dec 8, 2026",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "SSA wage base 2027; Pub 15 (2027) draft",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "Additional Medicare Tax is withheld on wages over $200,000 in a calendar year regardless of filing status; the employee settles the true amount on Form 8959.",
+    "status": "verified"
+  },
+  "data": {
+    "social_security": {
+      "employee_rate": 0.062,
+      "employer_rate": 0.062,
+      "wage_base": 192300
+    },
+    "medicare": {
+      "employee_rate": 0.0145,
+      "employer_rate": 0.0145
+    },
+    "additional_medicare": {
+      "employee_rate": 0.009,
+      "withholding_threshold": 200000
+    }
+  }
+}

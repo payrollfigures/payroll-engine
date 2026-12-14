@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "jurisdiction": "IL",
+    "topic": "Illinois income tax withholding 2027",
+    "tax_year": 2027,
+    "effective_from": "2027-01-01",
+    "effective_to": "2027-12-31",
+    "source_urls": [
+      {
+        "title": "Illinois Department of Revenue – Booklet IL-700-T (2026)",
+        "url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
+        "revision": "R-12/25, effective Jan 1, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Illinois Department of Revenue – Withholding tax draft forms (2027 IL-700-T “coming soon”)",
+        "url": "https://tax.illinois.gov/taxprofessionals/draft-forms/withholding-tax-draft-forms.html",
+        "revision": "Checked Dec 12, 2026",
+        "kind": "official"
+      },
+      {
+        "title": "Illinois Department of Labor – Minimum Wage Law",
+        "url": "https://labor.illinois.gov/laws-rules/fls/minimum-wage-law.html",
+        "kind": "official"
+      }
+    ],
+    "source_revision": "2027 IL-700-T not yet published; 2026 allowance used",
+    "verified_on": "2026-12-12",
+    "verified_by": "PayrollFigures data team",
+    "reviewed_by": "Shannon Rigali, CPA",
+    "reviewed_on": "2026-12-13",
+    "notes": "The 4.95% rate is unchanged, but the 2027 Line 1 allowance amount has not been published (IDOR lists the 2027 IL-700-T as “coming soon”). Until it is, the 2026 amount of $2,925 is used. Update this file when the 2027 booklet is out. No 2027 change to the $15.00 minimum wage was found.",
+    "status": "pending"
+  },
+  "data": {
+    "rate": 0.0495,
+    "basic_allowance": 2925,
+    "additional_allowance": 1000,
+    "minimum_wage": 15,
+    "minimum_wage_note": "Workers 18 and over; no 2027 change announced as of Dec 12, 2026."
+  }
+}
